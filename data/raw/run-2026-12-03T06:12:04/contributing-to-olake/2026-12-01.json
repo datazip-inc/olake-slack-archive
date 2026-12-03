@@ -1,0 +1,86 @@
+[
+  {
+    "client_msg_id": "88d769b9-e7cd-4fb1-9a95-52226e7b7413",
+    "type": "message",
+    "user": "U0CN2SMSHC7",
+    "text": "Hey everyone :wave: I’m Subham, just started contributing to OLake.\n\nWhile setting up the dev environment I hit a bug where an interrupted DB2 clidriver download leaves a broken install that make prepare.db2 keeps reusing, so builds fail with cannot find -ldb2. I reported it and opened a small fix:\nIssue: \u003chttps://github.com/datazip-inc/olake-go/issues/1507|github.com/datazip-inc/olake-go/issues/1507\u003e\nPR: \u003chttps://github.com/datazip-inc/olake-go/pull/1508|github.com/datazip-inc/olake-go/pull/1508\u003e\n\nLooking forward to contributing more. Happy to pick up whatever’s most useful!",
+    "ts": "1796156852.284909",
+    "thread_ts": "1796156852.284909",
+    "reply_count": 1,
+    "reply_users": [
+      "U0CN2SMSHC7"
+    ],
+    "replies": [
+      {
+        "user": "U0CN2SMSHC7",
+        "ts": "1796228775.653519"
+      }
+    ],
+    "latest_reply": "1796228775.653519",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "uK/7b",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hey everyone "
+              },
+              {
+                "type": "emoji",
+                "name": "wave",
+                "unicode": "1f44b"
+              },
+              {
+                "type": "text",
+                "text": " I’m Subham, just started contributing to OLake.\n\nWhile setting up the dev environment I hit a bug where an interrupted DB2 clidriver download leaves a broken install that make prepare.db2 keeps reusing, so builds fail with cannot find -ldb2. I reported it and opened a small fix:\nIssue: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/issues/1507",
+                "text": "github.com/datazip-inc/olake-go/issues/1507"
+              },
+              {
+                "type": "text",
+                "text": "\nPR: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/pull/1508",
+                "text": "github.com/datazip-inc/olake-go/pull/1508"
+              },
+              {
+                "type": "text",
+                "text": "\n\nLooking forward to contributing more. Happy to pick up whatever’s most useful!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-12-01/12760998072373_f804e1719a4f458aac99_72.png",
+      "first_name": "Subham",
+      "real_name": "Subham Shah",
+      "display_name": "Subham Shah",
+      "team": "T0820LGJGRF",
+      "name": "shahsubham1402",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 1
+  }
+]
