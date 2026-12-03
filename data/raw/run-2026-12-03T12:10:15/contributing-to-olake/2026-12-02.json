@@ -1,0 +1,56 @@
+[
+  {
+    "client_msg_id": "b99b13f1-c20c-4bb7-a510-6f9aad562275",
+    "type": "message",
+    "user": "U0CN2SMSHC7",
+    "text": "Update: this got merged. Thanks Mihir for the quick review.\nI’d like to pick up something next. \u003c@U09BK0WKBQR\u003e if there’s anything higher priority you’d like help with, I’m happy to take it on.",
+    "ts": "1796228775.653519",
+    "thread_ts": "1796156852.284909",
+    "parent_user_id": "U0CN2SMSHC7",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "6UiJJ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Update: this got merged. Thanks Mihir for the quick review.\nI’d like to pick up something next. "
+              },
+              {
+                "type": "user",
+                "user_id": "U09BK0WKBQR"
+              },
+              {
+                "type": "text",
+                "text": " if there’s anything higher priority you’d like help with, I’m happy to take it on."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-12-01/12760998072373_f804e1719a4f458aac99_72.png",
+      "first_name": "Subham",
+      "real_name": "Subham Shah",
+      "display_name": "Subham Shah",
+      "team": "T0820LGJGRF",
+      "name": "shahsubham1402",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
