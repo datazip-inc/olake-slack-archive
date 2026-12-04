@@ -1,0 +1,175 @@
+[
+  {
+    "client_msg_id": "35019258-dd8f-465d-8687-5194a6143dfc",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "Hi \u003c@U0BCLRYDUQK\u003e \u003c@U082APQJZNC\u003e We are getting one serious issue in data consumption from Mongo to GBQ\nCan anyone join a call?\n\u003chttps://meet.google.com/wuh-zwru-wvb\u003e",
+    "ts": "1796385451.277969",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/wuh-zwru-wvb",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/wuh-zwru-wvb",
+        "original_url": "https://meet.google.com/wuh-zwru-wvb",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "6V+kJ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " We are getting one serious issue in data consumption from Mongo to GBQ\nCan anyone join a call?\n"
+              },
+              {
+                "type": "link",
+                "url": "https://meet.google.com/wuh-zwru-wvb"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ddd09c79-5e8c-426a-be10-b06fc71b60f8",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Give me 30mins",
+    "ts": "1796385489.661019",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Rx/xS",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Give me 30mins"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fe1b4b18-6e39-4e00-a2f8-fbd855ae408a",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "I have joined",
+    "ts": "1796385836.017749",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "/OEXp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I have joined"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
