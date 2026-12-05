@@ -1,0 +1,645 @@
+[
+  {
+    "client_msg_id": "ee5ab58e-84e7-4440-906d-8efc206a6270",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nCan we add some feature like if we add a table from dataset and if it is a huge table and oplog window is less, So instead of only doing backfill, We can run the incremental as well along with the backfill so that by the time backfill gets complete we do not get the error of checkpoint expired?\n\u003c@U082APQJZNC\u003e \u003c@U08S0TP9R3P\u003e \u003c@U0BRSG8EMC6\u003e",
+    "ts": "1796193514.154559",
+    "thread_ts": "1796193514.154559",
+    "reply_count": 3,
+    "reply_users": [
+      "U0BCLRYDUQK",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796193993.561399"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796194036.361429"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1796194550.104989"
+      }
+    ],
+    "latest_reply": "1796194550.104989",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "KJmbh",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nCan we add some feature like if we add a table from dataset and if it is a huge table and oplog window is less, So instead of only doing backfill, We can run the incremental as well along with the backfill so that by the time backfill gets complete we do not get the error of checkpoint expired?\n"
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U08S0TP9R3P"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "233f59d4-5110-4111-8015-048f1fe77e5a",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U082APQJZNC\u003e It could be serious issue. Can we have a call to discuss the same?",
+    "ts": "1796193671.947109",
+    "thread_ts": "1796193671.947109",
+    "reply_count": 27,
+    "reply_users": [
+      "U08CR7HUWDC",
+      "U0BCLRYDUQK",
+      "U0BRSG8EMC6",
+      "U0BTUQGHDDF",
+      "U0CL0QSS929"
+    ],
+    "replies": [
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796194510.318449"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796194534.508299"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1796195826.341949"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796195840.033239"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796385451.277969"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796385489.661019"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796385836.017749"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796388334.514629"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796389346.303099"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796389512.762579"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796389588.310249"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796389699.512139"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796389707.775409"
+      },
+      {
+        "user": "U08CR7HUWDC",
+        "ts": "1796390429.505399"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796391080.101009"
+      },
+      {
+        "user": "U08CR7HUWDC",
+        "ts": "1796400304.172899"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796403006.911879"
+      },
+      {
+        "user": "U08CR7HUWDC",
+        "ts": "1796403056.901489"
+      },
+      {
+        "user": "U0CL0QSS929",
+        "ts": "1796403073.747229"
+      },
+      {
+        "user": "U08CR7HUWDC",
+        "ts": "1796403078.322769"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796404068.215129"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796404181.279549"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1796404193.913439"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796404241.120609"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1796404264.752669"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1796405251.474759"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1796405289.827729"
+      }
+    ],
+    "latest_reply": "1796405289.827729",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "EeSR2",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " It could be serious issue. Can we have a call to discuss the same?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 5
+  },
+  {
+    "client_msg_id": "fe26302f-4c88-46c7-89cf-886b1f85b978",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BTUQGHDDF\u003e is there a reason that oplog window can’t be increased? It does come in our recommended settings as of today…",
+    "ts": "1796193993.561399",
+    "thread_ts": "1796193514.154559",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "BQOsP",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " is there a reason that oplog window can’t be increased? It does come in our recommended settings as of today…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4134d2c4-9c5a-4e14-b433-f487788123c9",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Also what is the current oplog time and what is the time the sync takes before it fails?",
+    "ts": "1796194036.361429",
+    "thread_ts": "1796193514.154559",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "6Jd3m",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Also what is the current oplog time and what is the time the sync takes before it fails?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a814b78a-0455-4f42-a104-e1e361e310c4",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003chttps://meet.google.com/kbm-ojkn-xfg|meet.google.com/kbm-ojkn-xfg\u003e",
+    "ts": "1796194510.318449",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/kbm-ojkn-xfg",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/kbm-ojkn-xfg",
+        "original_url": "https://meet.google.com/kbm-ojkn-xfg",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "KIYPC",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "link",
+                "url": "https://meet.google.com/kbm-ojkn-xfg",
+                "text": "meet.google.com/kbm-ojkn-xfg"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ddd3ac08-8f00-4c4b-86d8-51a66d3b0a2a",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BRSG8EMC6\u003e \u003c@U0BTUQGHDDF\u003e \u003c@U082APQJZNC\u003e you can join here",
+    "ts": "1796194534.508299",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "2GNmA",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " you can join here"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c2396bc0-2575-4c84-8476-43f62aedce59",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "As per our DBA oplog window depends on size as well, If the data traffic is huge it will start deleting.",
+    "ts": "1796194550.104989",
+    "thread_ts": "1796193514.154559",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "/aqT2",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "As per our DBA oplog window depends on size as well, If the data traffic is huge it will start deleting."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3197d5e9-0729-444e-9563-2dcb8acc43a5",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi \u003c@U0BCLRYDUQK\u003e,\nCan we connect on this link again?",
+    "ts": "1796195826.341949",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "dSaoj",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": ",\nCan we connect on this link again?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "63791263-5f5a-4e01-a5c0-bf566c809d85",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "sure",
+    "ts": "1796195840.033239",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "isGtt",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "sure"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
