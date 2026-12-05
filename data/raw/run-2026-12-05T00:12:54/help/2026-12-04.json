@@ -1,0 +1,1603 @@
+[
+  {
+    "client_msg_id": "35019258-dd8f-465d-8687-5194a6143dfc",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "Hi \u003c@U0BCLRYDUQK\u003e \u003c@U082APQJZNC\u003e We are getting one serious issue in data consumption from Mongo to GBQ\nCan anyone join a call?\n\u003chttps://meet.google.com/wuh-zwru-wvb\u003e",
+    "ts": "1796385451.277969",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/wuh-zwru-wvb",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/wuh-zwru-wvb",
+        "original_url": "https://meet.google.com/wuh-zwru-wvb",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "6V+kJ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " We are getting one serious issue in data consumption from Mongo to GBQ\nCan anyone join a call?\n"
+              },
+              {
+                "type": "link",
+                "url": "https://meet.google.com/wuh-zwru-wvb"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ddd09c79-5e8c-426a-be10-b06fc71b60f8",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Give me 30mins",
+    "ts": "1796385489.661019",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Rx/xS",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Give me 30mins"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fe1b4b18-6e39-4e00-a2f8-fbd855ae408a",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "I have joined",
+    "ts": "1796385836.017749",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "/OEXp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I have joined"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "46d5a2d8-fd87-47be-aec9-70864ff4d35a",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BCLRYDUQK\u003e\nLog file",
+    "ts": "1796388334.514629",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "files": [
+      {
+        "id": "F0CQCD7K400",
+        "created": 1796388296,
+        "timestamp": 1796388296,
+        "name": "olake_lk-prod-juno-matlas-config-00-00.bnsbcf.mongodb.net_2026-11-28T00_00_00_2026-12-03T23_00_00_MONGODB.log.gz",
+        "title": "olake_lk-prod-juno-matlas-config-00-00.bnsbcf.mongodb.net_2026-11-28T00_00_00_2026-12-03T23_00_00_MONGODB.log.gz",
+        "mimetype": "application/x-gzip",
+        "image_exif_rotation": 0,
+        "filetype": "gzip",
+        "pretty_type": "Gzip",
+        "user": "U0BRSG8EMC6",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 29233165,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CQCD7K400/olake_lk-prod-juno-matlas-config-00-00.bnsbcf.mongodb.net_2026-11-28t00_00_00_2026-12-03t23_00_00_mongodb.log.gz",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CQCD7K400/download/olake_lk-prod-juno-matlas-config-00-00.bnsbcf.mongodb.net_2026-11-28t00_00_00_2026-12-03t23_00_00_mongodb.log.gz",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CQCD7K400/olake_lk-prod-juno-matlas-config-00-00.bnsbcf.mongodb.net_2026-11-28t00_00_00_2026-12-03t23_00_00_mongodb.log.gz",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CQCD7K400-8cefcb5525",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U08CR7HUWDC"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "+zChW",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": "\nLog file"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "a7e725a1-b0b7-4ca8-9849-f39a27311daf",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BCLRYDUQK\u003e \u003c@U082APQJZNC\u003e sample queries\nPlease let us know whenever possible to connect asap",
+    "ts": "1796389346.303099",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "files": [
+      {
+        "id": "F0CPMT9UN12",
+        "created": 1796389327,
+        "timestamp": 1796389327,
+        "name": "Olake Sample Query - Sheet1.csv",
+        "title": "Olake Sample Query - Sheet1.csv",
+        "mimetype": "text/csv",
+        "image_exif_rotation": 0,
+        "filetype": "csv",
+        "pretty_type": "CSV",
+        "user": "U0BRSG8EMC6",
+        "mode": "snippet",
+        "editable": true,
+        "is_external": false,
+        "external_type": "",
+        "size": 27031,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CPMT9UN12/olake_sample_query_-_sheet1.csv",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CPMT9UN12/download/olake_sample_query_-_sheet1.csv",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CPMT9UN12/olake_sample_query_-_sheet1.csv",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CPMT9UN12-1617598064",
+        "edit_link": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CPMT9UN12/olake_sample_query_-_sheet1.csv/edit",
+        "preview": "rank,ns,type,op,query_hash,count,total_ms,avg_ms,p95_ms,max_ms,keys_examined,docs_examined,returned,bytes_returned,plan_summary,source_users,audit_users,nodes,shape,first_seen,last_seen,full_query\r\n3,juno_v2_prod_order.order_v2,CDC change-stream,getMore,B8D97EF1,93706,28452525,303.6,374,19411,2651514,1812921518,55340692,,COLLSCAN,,test_gcp_user(93706),shard-00-00;shard-00-01;shard-00-02;shard-01-00;shard-01-01;shard-01-02;shard-02-00;shard-02-01;shard-02-02,getMore coll[order_v2],2026-11-28T00:00:10.089+00:00,2026-12-03T19:05:42.355+00:00,\"{\"\"getMore\"\": {\"\"getMore\"\": 5875815952232635210, \"\"collection\"\": \"\"order_v2\"\", \"\"maxTimeMS\"\": 1000}, \"\"originating_op\"\": \"\"aggregate\"\", \"\"originating_query\"\": {\"\"aggregate\"\": \"\"order_v2\"\", \"\"pipeline\"\": [{\"\"$_internalChangeStreamOplogMatch\"\": {\"\"filter\"\": {\"\"$and\"\": [{\"\"ts\"\": {\"\"$gte\"\": {\"\"$timestamp\"\": {\"\"t\"\": 1795823706, \"\"i\"\": 175}}}}, {\"\"fromMigrate\"\": {\"\"$not\"\": {\"\"$eq\"\": true}}}, {\"\"$or\"\": [{\"\"$and\"\": [{\"\"$or\"\": [{\"\"$and\"\": [{\"\"ns\"\": {\"\"$regex\"\": \"\"^juno_v2_prod_order...",
+        "preview_highlight": "\u003cdiv class=\"CodeMirror cm-s-default CodeMirrorServer cm-csv-tsv-wrapper\"\u003e\n\u003cdiv class=\"CodeMirror-code\"\u003e\n\u003cdiv class=\"cm-row cm-hide-line-num\"\u003e\u003cdiv class=\"cm-col\"\u003erank\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ens\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003etype\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eop\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003equery_hash\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ecount\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003etotal_ms\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eavg_ms\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ep95_ms\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003emax_ms\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ekeys_examined\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003edocs_examined\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ereturned\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ebytes_returned\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eplan_summary\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003esource_users\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eaudit_users\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003enodes\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eshape\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003efirst_seen\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003elast_seen\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003efull_query\u003c/div\u003e\u003c/div\u003e\u003cdiv class=\"cm-row cm-hide-line-num\"\u003e\u003cdiv class=\"cm-col cm-num\"\u003e3\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ejuno_v2_prod_order.order_v2\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eCDC change-stream\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003egetMore\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eB8D97EF1\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e93706\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e28452525\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e303.6\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e374\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e19411\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e2651514\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e1812921518\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e55340692\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eCOLLSCAN\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003etest_gcp_user(93706)\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eshard-00-00;shard-00-01;shard-00-02;shard-01-00;shard-01-01;shard-01-02;shard-02-00;shard-02-01;shard-02-02\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003egetMore coll[order_v2]\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e2026-11-28T00:00:10.089+00:00\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e2026-12-03T19:05:42.355+00:00\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e{\u0026quot;getMore\u0026quot;: {\u0026quot;getMore\u0026quot;: 5875815952232635210, \u0026quot;collection\u0026quot;: \u0026quot;order_v2\u0026quot;, \u0026quot;maxTimeMS\u0026quot;: 1000}, \u0026quot;originating_op\u0026quot;: \u0026quot;aggregate\u0026quot;, \u0026quot;originating_query\u0026quot;: {\u0026quot;aggregate\u0026quot;: \u0026quot;order_v2\u0026quot;, \u0026quot;pipeline\u0026quot;: [{\u0026quot;$_internalChangeStreamOplogMatch\u0026quot;: {\u0026quot;filter\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;ts\u0026quot;: {\u0026quot;$gte\u0026quot;: {\u0026quot;$timestamp\u0026quot;: {\u0026quot;t\u0026quot;: 1795823706, \u0026quot;i\u0026quot;: 175}}}}, {\u0026quot;fromMigrate\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;, \u0026quot;u\u0026quot;]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.commitIndexBuild\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.dropIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.collMod\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.\\\\$cmd$\u0026quot;}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.dropDatabase\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_order.order_v2\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;order_v2\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_order.order_v2\u0026quot;}}]}, {\u0026quot;ns\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_order.$cmd\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o2.migrateChunkToNewShard\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.refineCollectionShardKey\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardBegin\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardDoneCatchUp\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.shardCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;n\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o.applyOps\u0026quot;: {\u0026quot;$elemMatch\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}]}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.\\\\$cmd$\u0026quot;}}]}}}, {\u0026quot;prevOpTime\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: {\u0026quot;ts\u0026quot;: {\u0026quot;$timestamp\u0026quot;: {\u0026quot;t\u0026quot;: 0, \u0026quot;i\u0026quot;: 0}}, \u0026quot;t\u0026quot;: -1}}}}, {\u0026quot;o.applyOps.ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.partialTxn\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;o.prepare\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;o.applyOps\u0026quot;: {\u0026quot;$type\u0026quot;: [4]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;o.commitTransaction\u0026quot;: {\u0026quot;$eq\u0026quot;: 1}}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;n\u0026quot;}}, {\u0026quot;o2.endOfTransaction\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}]}]}]}}}, {\u0026quot;$_internalChangeStreamUnwindTransaction\u0026quot;: {\u0026quot;filter\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;, \u0026quot;u\u0026quot;]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.commitIndexBuild\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.order_v2$\u0026quot;}}, {\u0026quot;o.dropIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}, {\u0026quot;o.collMod\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^order_v2$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_order\\\\.\\\\$cmd$\u0026quot;}}]}]}, {\u0026quot;fromMigrate\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.dropDatabase\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}]}}}, {\u0026quot;$_internalChangeStreamTransform\u0026quot;: {\u0026quot;resumeAfter\u0026quot;: {\u0026quot;_data\u0026quot;: \u0026quot;826B0A185A000000AF2B042C0100296E5A1004481005C8642F4A0A95FF180CDAF34493463C6F7065726174696F6E54797065003C7265706C6163650046646F63756D656E744B657900461E5F6964002EA1F76AB4000004\u0026quot;, \u0026quot;_typeBits\u0026quot;: {\u0026quot;$binary\u0026quot;: {\u0026quot;base64\u0026quot;: \u0026quot;ggAB\u0026quot;, \u0026quot;subType\u0026quot;: \u0026quot;0\u0026quot;}}}, \u0026quot;fullDocument\u0026quot;: \u0026quot;updateLookup\u0026quot;, \u0026quot;fullDocumentBeforeChange\u0026quot;: \u0026quot;whenAvailable\u0026quot;}}, {\u0026quot;$_internalChangeStreamCheckInvalidate\u0026quot;: {}}, {\u0026quot;$_internalChangeStreamCheckResumability\u0026quot;: {\u0026quot;resumeToken\u0026quot;: {\u0026quot;_data\u0026quot;: \u0026quot;826B0A185A000000AF2B042C0100296E5A1004481005C8642F4A0A95FF180CDAF34493463C6F7065726174696F6E54797065003C7265706C6163650046646F63756D656E744B657900461E5F6964002EA1F76AB4000004\u0026quot;, \u0026quot;_typeBits\u0026quot;: {\u0026quot;$binary\u0026quot;: {\u0026quot;base64\u0026quot;: \u0026quot;ggAB\u0026quot;, \u0026quot;subType\u0026quot;: \u0026quot;0\u0026quot;}}}}}, {\u0026quot;$_internalChangeStreamCheckTopologyChange\u0026quot;: {}}, {\u0026quot;$match\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;operationType\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;delete\u0026quot;, \u0026quot;drop\u0026quot;, \u0026quot;dropDatabase\u0026quot;, \u0026quot;insert\u0026quot;, \u0026quot;invalidate\u0026quot;, \u0026quot;migrateChunkToNewShard\u0026quot;, \u0026quot;rename\u0026quot;, \u0026quot;replace\u0026quot;, \u0026quot;reshardBegin\u0026quot;, \u0026quot;reshardDoneCatchUp\u0026quot;, \u0026quot;update\u0026quot;]}}, {\u0026quot;operationType\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;insert\u0026quot;, \u0026quot;update\u0026quot;, \u0026quot;replace\u0026quot;, \u0026quot;delete\u0026quot;]}}]}}, {\u0026quot;$_internalChangeStreamAddPreImage\u0026quot;: {\u0026quot;fullDocumentBeforeChange\u0026quot;: \u0026quot;whenAvailable\u0026quot;}}, {\u0026quot;$_internalChangeStreamAddPostImage\u0026quot;: {\u0026quot;fullDocument\u0026quot;: \u0026quot;updateLookup\u0026quot;}}], \u0026quot;cursor\u0026quot;: {\u0026quot;batchSize\u0026quot;: 0}, \u0026quot;collation\u0026quot;: {\u0026quot;locale\u0026quot;: \u0026quot;simple\u0026quot;}, \u0026quot;let\u0026quot;: {}, \u0026quot;readConcern\u0026quot;: {\u0026quot;level\u0026quot;: \u0026quot;majority\u0026quot;}, \u0026quot;$readPreference\u0026quot;: {\u0026quot;mode\u0026quot;: \u0026quot;secondaryPreferred\u0026quot;}}}\u003c/div\u003e\u003c/div\u003e\u003cdiv class=\"cm-row cm-hide-line-num\"\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003c/div\u003e\u003cdiv class=\"cm-row cm-hide-line-num\"\u003e\u003cdiv class=\"cm-col cm-num\"\u003e18\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003ejuno_v2_prod_customer.customer_face_attributes\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eCDC change-stream\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003egetMore\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eB8D97EF1\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e4993\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e9783323\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e1959.4\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e4227\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e20257\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e242420\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e1763017925\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e3397482\u003c/div\u003e\u003cdiv class=\"cm-col cm-num\"\u003e17261482431\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eCOLLSCAN\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003etest_gcp_user(4993)\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003eshard-00-00;shard-00-01;shard-00-02;shard-01-00;shard-01-01;shard-01-02;shard-02-00;shard-02-01;shard-02-02\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003egetMore coll[customer_face_attributes]\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e2026-11-27T23:55:42.462+00:00\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e2026-12-03T19:00:59.381+00:00\u003c/div\u003e\u003cdiv class=\"cm-col\"\u003e{\u0026quot;getMore\u0026quot;: {\u0026quot;getMore\u0026quot;: 988122014252345486, \u0026quot;collection\u0026quot;: \u0026quot;customer_face_attributes\u0026quot;, \u0026quot;maxTimeMS\u0026quot;: 1000}, \u0026quot;originating_op\u0026quot;: \u0026quot;aggregate\u0026quot;, \u0026quot;originating_query\u0026quot;: {\u0026quot;aggregate\u0026quot;: \u0026quot;customer_face_attributes\u0026quot;, \u0026quot;pipeline\u0026quot;: [{\u0026quot;$_internalChangeStreamOplogMatch\u0026quot;: {\u0026quot;filter\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;ts\u0026quot;: {\u0026quot;$gte\u0026quot;: {\u0026quot;$timestamp\u0026quot;: {\u0026quot;t\u0026quot;: 1795823742, \u0026quot;i\u0026quot;: 98}}}}, {\u0026quot;fromMigrate\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;, \u0026quot;u\u0026quot;]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.collMod\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.commitIndexBuild\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.dropIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.\\\\$cmd$\u0026quot;}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.dropDatabase\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_customer.customer_face_attributes\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;customer_face_attributes\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_customer.customer_face_attributes\u0026quot;}}]}, {\u0026quot;ns\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;juno_v2_prod_customer.$cmd\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o2.migrateChunkToNewShard\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.refineCollectionShardKey\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardBegin\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.reshardDoneCatchUp\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}, {\u0026quot;o2.shardCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;n\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o.applyOps\u0026quot;: {\u0026quot;$elemMatch\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}]}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.\\\\$cmd$\u0026quot;}}]}}}, {\u0026quot;prevOpTime\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: {\u0026quot;ts\u0026quot;: {\u0026quot;$timestamp\u0026quot;: {\u0026quot;t\u0026quot;: 0, \u0026quot;i\u0026quot;: 0}}, \u0026quot;t\u0026quot;: -1}}}}, {\u0026quot;o.applyOps.ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.partialTxn\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;o.prepare\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;o.applyOps\u0026quot;: {\u0026quot;$type\u0026quot;: [4]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;o.commitTransaction\u0026quot;: {\u0026quot;$eq\u0026quot;: 1}}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;n\u0026quot;}}, {\u0026quot;o2.endOfTransaction\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}]}]}]}}}, {\u0026quot;$_internalChangeStreamUnwindTransaction\u0026quot;: {\u0026quot;filter\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}, {\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;, \u0026quot;u\u0026quot;]}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;$or\u0026quot;: [{\u0026quot;$and\u0026quot;: [{\u0026quot;o.to\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;o.createIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.create\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.collMod\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.commitIndexBuild\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.dropIndexes\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^customer_face_attributes$\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.customer_face_attributes$\u0026quot;}}]}, {\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;ns\u0026quot;: {\u0026quot;$regex\u0026quot;: \u0026quot;^juno_v2_prod_customer\\\\.\\\\$cmd$\u0026quot;}}]}]}, {\u0026quot;fromMigrate\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$eq\u0026quot;: true}}}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.drop\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.dropDatabase\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;c\u0026quot;}}, {\u0026quot;o.renameCollection\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}, {\u0026quot;$or\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;d\u0026quot;, \u0026quot;i\u0026quot;]}}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}]}, {\u0026quot;$and\u0026quot;: [{\u0026quot;op\u0026quot;: {\u0026quot;$eq\u0026quot;: \u0026quot;u\u0026quot;}}, {\u0026quot;o._id\u0026quot;: {\u0026quot;$not\u0026quot;: {\u0026quot;$exists\u0026quot;: true}}}]}]}]}}}, {\u0026quot;$_internalChangeStreamTransform\u0026quot;: {\u0026quot;resumeAfter\u0026quot;: {\u0026quot;_data\u0026quot;: \u0026quot;826B0A187E000000622B0429296E1404\u0026quot;}, \u0026quot;fullDocument\u0026quot;: \u0026quot;updateLookup\u0026quot;, \u0026quot;fullDocumentBeforeChange\u0026quot;: \u0026quot;whenAvailable\u0026quot;}}, {\u0026quot;$_internalChangeStreamCheckInvalidate\u0026quot;: {}}, {\u0026quot;$_internalChangeStreamCheckResumability\u0026quot;: {\u0026quot;resumeToken\u0026quot;: {\u0026quot;_data\u0026quot;: \u0026quot;826B0A187E000000622B0429296E1404\u0026quot;}}}, {\u0026quot;$_internalChangeStreamCheckTopologyChange\u0026quot;: {}}, {\u0026quot;$match\u0026quot;: {\u0026quot;$and\u0026quot;: [{\u0026quot;operationType\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;delete\u0026quot;, \u0026quot;drop\u0026quot;, \u0026quot;dropDatabase\u0026quot;, \u0026quot;insert\u0026quot;, \u0026quot;invalidate\u0026quot;, \u0026quot;migrateChunkToNewShard\u0026quot;, \u0026quot;rename\u0026quot;, \u0026quot;replace\u0026quot;, \u0026quot;reshardBegin\u0026quot;, \u0026quot;reshardDoneCatchUp\u0026quot;, \u0026quot;update\u0026quot;]}}, {\u0026quot;operationType\u0026quot;: {\u0026quot;$in\u0026quot;: [\u0026quot;insert\u0026quot;, \u0026quot;update\u0026quot;, \u0026quot;replace\u0026quot;, \u0026quot;delete\u0026quot;]}}]}}, {\u0026quot;$_internalChangeStreamAddPreImage\u0026quot;: {\u0026quot;fullDocumentBeforeChange\u0026quot;: \u0026quot;whenAvailable\u0026quot;}}, {\u0026quot;$_internalChangeStreamAddPostImage\u0026quot;: {\u0026quot;fullDocument\u0026quot;: \u0026quot;updateLookup\u0026quot;}}], \u0026quot;cursor\u0026quot;: {\u0026quot;batchSize\u0026quot;: 0}, \u0026quot;collation\u0026quot;: {\u0026quot;locale\u0026quot;: \u0026quot;simple\u0026quot;}, \u0026quot;let\u0026quot;: {}, \u0026quot;readConcern\u0026quot;: {\u0026quot;level\u0026quot;: \u0026quot;majority\u0026quot;}, \u0026quot;$readPreference\u0026quot;: {\u0026quot;mode\u0026quot;: \u0026quot;secondaryPreferred\u0026quot;}}}\u003c/div\u003e\u003c/div\u003e\u003c/div\u003e\n\u003c/div\u003e\n",
+        "lines": 6,
+        "lines_more": 4,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U08CR7HUWDC"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "2sQa4",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " sample queries\nPlease let us know whenever possible to connect asap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bdb000dd-c312-4912-b636-bcf013e3361e",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Yes we can connect",
+    "ts": "1796389512.762579",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "qfR4k",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Yes we can connect"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bcb756e0-3095-4750-bf58-725e9802f813",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003chttps://meet.google.com/wuh-zwru-wvb|meet.google.com/wuh-zwru-wvb\u003e\nplease join here",
+    "ts": "1796389588.310249",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/wuh-zwru-wvb",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/wuh-zwru-wvb",
+        "original_url": "https://meet.google.com/wuh-zwru-wvb",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "4Ji8S",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "link",
+                "url": "https://meet.google.com/wuh-zwru-wvb",
+                "text": "meet.google.com/wuh-zwru-wvb"
+              },
+              {
+                "type": "text",
+                "text": "\nplease join here"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "1aa4caf6-8285-459d-8f8f-f7266cfc4c88",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "Are you joining now or later?",
+    "ts": "1796389699.512139",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "iS/d8",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Are you joining now or later?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b316499c-b767-4406-aebb-fb1f6ed0fff6",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BCLRYDUQK\u003e",
+    "ts": "1796389707.775409",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "O/YNz",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "5e2c19fa-edab-41ca-8fc2-c169de07a21e",
+    "type": "message",
+    "user": "U08CR7HUWDC",
+    "text": "\u003chttps://www.mongodb.com/docs/manual/reference/method/cursor.tailable|mongodb.com/docs/…/cursor.tailable\u003e",
+    "ts": "1796390429.505399",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "cursor.tailable() (mongosh method) - Database Manual - MongoDB Docs",
+        "id": 1,
+        "title": "cursor.tailable() (mongosh method) - Database Manual - MongoDB Docs",
+        "title_link": "https://www.mongodb.com/docs/manual/reference/method/cursor.tailable",
+        "text": "Use `cursor.tailable()` to keep a cursor open on a capped collection, allowing it to await new data even after exhausting current results.",
+        "service_name": "mongodb.com",
+        "service_icon": "https://www.mongodb.com/docs/docs_static_manual/_next/static/images/favicon.ico",
+        "from_url": "https://www.mongodb.com/docs/manual/reference/method/cursor.tailable",
+        "original_url": "https://www.mongodb.com/docs/manual/reference/method/cursor.tailable",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "WJixx",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "link",
+                "url": "https://www.mongodb.com/docs/manual/reference/method/cursor.tailable",
+                "text": "mongodb.com/docs/…/cursor.tailable"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-02-12/8442403966164_648365f959467ae5ae55_72.png",
+      "first_name": "VIKASH",
+      "real_name": "VIKASH CHOUDHARY",
+      "display_name": "VIKASH CHOUDHARY",
+      "team": "T0820LGJGRF",
+      "name": "vikash",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bf4bf491-e80a-44f9-a69e-45fe7f23bd48",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BRSG8EMC6\u003e `db.getCollectionInfos({ name: \"\u0026lt;collection_name\u0026gt;\" })[0].options`",
+    "ts": "1796391080.101009",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "OP3OH",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "db.getCollectionInfos({ name: \"\u003ccollection_name\u003e\" })[0].options",
+                "style": {
+                  "code": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "35a8a9ed-b971-4efe-85fd-6c20c466488e",
+    "type": "message",
+    "user": "U08CR7HUWDC",
+    "text": "hey \u003c@U0BTUQGHDDF\u003e \u003c@U0BRSG8EMC6\u003e\nOlake *doesn’t* make any extra queries, only bytes fetched from mongo are the oplogs itself\n• OLake asks MongoDB for the bare minimum data which is same as Debezium’s default mode\n• Debezium has a setting where it fetches only updates it the oplogs, but it has no merge step, so Iceberg has to read and merge every row which will *considerably* degrade performance. We can do this in Olake as well as we have index but that will also have the same performance trade off\n• OLake received *10.6% fewer bytes* and made *3.5x fewer* `getMore` *calls* in our benchmark.\nFor more details, refer to the benchmark report.",
+    "ts": "1796400304.172899",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "files": [
+      {
+        "id": "F0CPDPB2C03",
+        "created": 1796399864,
+        "timestamp": 1796399864,
+        "name": "OLake vs Debezium MongoDB CDC benchmark.pdf",
+        "title": "OLake vs Debezium MongoDB CDC benchmark.pdf",
+        "mimetype": "application/pdf",
+        "image_exif_rotation": 0,
+        "filetype": "pdf",
+        "pretty_type": "PDF",
+        "user": "U08CR7HUWDC",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 235903,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CPDPB2C03/olake_vs_debezium_mongodb_cdc_benchmark.pdf",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CPDPB2C03/download/olake_vs_debezium_mongodb_cdc_benchmark.pdf",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CPDPB2C03/olake_vs_debezium_mongodb_cdc_benchmark.pdf",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CPDPB2C03-e048dd1a85",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "u2o3z",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "hey "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": "\nOlake "
+              },
+              {
+                "type": "text",
+                "text": "doesn’t ",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "make any extra queries, only bytes fetched from mongo are the oplogs itself\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "OLake asks MongoDB for the bare minimum data which is same as Debezium’s default mode"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Debezium has a setting where it fetches only updates it the oplogs, but it has no merge step, so Iceberg has to read and merge every row which will "
+                  },
+                  {
+                    "type": "text",
+                    "text": "considerably ",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "degrade performance. We can do this in Olake as well as we have index but that will also have the same performance trade off"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "OLake received "
+                  },
+                  {
+                    "type": "text",
+                    "text": "10.6% fewer bytes",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " and made "
+                  },
+                  {
+                    "type": "text",
+                    "text": "3.5x fewer ",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "getMore",
+                    "style": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " calls",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " in our benchmark."
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "For more details, refer to the benchmark report."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-02-12/8442403966164_648365f959467ae5ae55_72.png",
+      "first_name": "VIKASH",
+      "real_name": "VIKASH CHOUDHARY",
+      "display_name": "VIKASH CHOUDHARY",
+      "team": "T0820LGJGRF",
+      "name": "vikash",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c7ce98eb-b4ae-4699-8b62-c9fa4fe16afe",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BCLRYDUQK\u003e \u003c@U08CR7HUWDC\u003e Could you please share some ETA to release compression option as we discussed in the call for instant fix and then we would be able to monitor the same in our system and we have to perform testing on mongo 8. Please let us know for any call with us. Thanks\ncc \u003c@U082APQJZNC\u003e",
+    "ts": "1796403006.911879",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "+3Kjc",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U08CR7HUWDC"
+              },
+              {
+                "type": "text",
+                "text": " Could you please share some ETA to release compression option as we discussed in the call for instant fix and then we would be able to monitor the same in our system and we have to perform testing on mongo 8. Please let us know for any call with us. Thanks\ncc "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6b641232-59b3-4197-bcf7-d7e05e8f5bdf",
+    "type": "message",
+    "user": "U08CR7HUWDC",
+    "text": "\u003c@U0BRSG8EMC6\u003e on it , releasing in few minutes",
+    "ts": "1796403056.901489",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "jmwJp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": " on it , releasing in few minutes"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-02-12/8442403966164_648365f959467ae5ae55_72.png",
+      "first_name": "VIKASH",
+      "real_name": "VIKASH CHOUDHARY",
+      "display_name": "VIKASH CHOUDHARY",
+      "team": "T0820LGJGRF",
+      "name": "vikash",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "bc5ae272-2e5f-4855-aea6-1d55930552cb",
+    "type": "message",
+    "user": "U0CL0QSS929",
+    "text": "zstd right \u003c@U08CR7HUWDC\u003e",
+    "ts": "1796403073.747229",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "o7OzJ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "zstd right "
+              },
+              {
+                "type": "user",
+                "user_id": "U08CR7HUWDC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-11-23/12714508405824_0b2081bb86002b0b2a4d_72.png",
+      "first_name": "Ajeet",
+      "real_name": "Ajeet Singh",
+      "display_name": "Ajeet Singh",
+      "team": "T0820LGJGRF",
+      "name": "ajeet.singh",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "dc0569ec-05cf-426e-901d-259e88800824",
+    "type": "message",
+    "user": "U08CR7HUWDC",
+    "text": "yeah",
+    "ts": "1796403078.322769",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "FKAR/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "yeah"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-02-12/8442403966164_648365f959467ae5ae55_72.png",
+      "first_name": "VIKASH",
+      "real_name": "VIKASH CHOUDHARY",
+      "display_name": "VIKASH CHOUDHARY",
+      "team": "T0820LGJGRF",
+      "name": "vikash",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c6a9dd63-7be8-454d-8cbb-a3e6141ae7bf",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BRSG8EMC6\u003e \u003c@U0BRSG8EMC6\u003e we have released the patch for zstd compression in olake-go `v1.2.6`",
+    "ts": "1796404068.215129",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "bq6t1",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": " we have released the patch for zstd compression in olake-go "
+              },
+              {
+                "type": "text",
+                "text": "v1.2.6",
+                "style": {
+                  "code": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0ef8e203-92cb-4bc5-a2d0-35e1d16dc5a1",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "In UI update the source version with following pair in Additional Params\n```  Key: compressors\n  Value: zstd```\n",
+    "ts": "1796404181.279549",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "udD/2",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "In UI update the source version with following pair in Additional Params\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "  Key: compressors\n  Value: zstd"
+              }
+            ],
+            "border": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4800f1d4-2b18-4e75-95ad-1c41c2b86304",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "We can also get on a call if you wish",
+    "ts": "1796404193.913439",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "qUc2K",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "We can also get on a call if you wish"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "43abe8d7-97ac-4350-a3b9-cd3fe0535816",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "Yes",
+    "ts": "1796404241.120609",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ZHR45",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Yes"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2d49058f-bf2d-408f-bd7a-457d4af27372",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "Lets connect here\n\u003chttps://meet.google.com/wuh-zwru-wvb|meet.google.com/wuh-zwru-wvb\u003e",
+    "ts": "1796404264.752669",
+    "thread_ts": "1796193671.947109",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/wuh-zwru-wvb",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/wuh-zwru-wvb",
+        "original_url": "https://meet.google.com/wuh-zwru-wvb",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "js5hC",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Lets connect here\n"
+              },
+              {
+                "type": "link",
+                "url": "https://meet.google.com/wuh-zwru-wvb",
+                "text": "meet.google.com/wuh-zwru-wvb"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7ba9dbe6-cb7c-4f12-9244-304d00e9b3ef",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi \u003c@U0BCLRYDUQK\u003e",
+    "ts": "1796405251.474759",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "IMymF",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3d281b8c-7d82-4639-8490-55ca88e90f2f",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Sorry my bad, It worked",
+    "ts": "1796405289.827729",
+    "thread_ts": "1796193671.947109",
+    "parent_user_id": "U0BRSG8EMC6",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "5ynMp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Sorry my bad, It worked"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
