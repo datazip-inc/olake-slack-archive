@@ -1,0 +1,672 @@
+[
+  {
+    "client_msg_id": "c0943199-cc10-488d-9d65-b09bb5d74ee5",
+    "type": "message",
+    "user": "U0A6088AMM3",
+    "text": "Hi Team,\n\nI have run into an error. Fusion catalog creation fails with NoSuchMethodError: BoundedInputStream.builder() when the REST catalog server compresses responses with zstd\n\n  Setup:\n  - Cluster: AWS EKS (arn:aws:eks:ap-south-1:896018808862:cluster/starrocks), namespace olake\n  - Helm chart: olake/olake 0.0.38\n  - Fusion image: olakego/fusion:v0.2.2 (also currently latest)\n  - global.logFileStorageMode: s3 (Fusion’s S3-mode support, added in chart 0.0.37 / image v0.2.2)\n  - Destination catalog: self-hosted Lakekeeper (Iceberg REST catalog), S3 storage backend with remote signing enabled\n\nRoot cause (as far as we can tell): our Lakekeeper REST catalog responds with Content-Encoding: zstd. Fusion’s bundled commons-compress zstd decoder calls BoundedInputStream.builder(), a method only added in commons-io 2.12+. The commons-io jar actually bundled in the v0.2.2 image is older and doesn’t have it — looks like a dependency-version mismatch baked into that image, not something on our end (we checked Lakekeeper’s own docs for a way to disable response compression — no such option exists).\n\nThis should affect anyone running Fusion in S3 mode against any Iceberg REST catalog that compresses responses with zstd, not just our Lakekeeper setup.\nThis error happens specifically when adding a catalog under the Maintenance tab (Fusion)\n\nError below:\n\nfailed to create catalog kapture_s3_cdc_catalog_ind: Test Connection unsuccessful: NoSuchMethodError: ‘\u003chttp://org.apache.commons.io|org.apache.commons.io\u003e.input.BoundedInputStream$Builder \u003chttp://org.apache.commons.io|org.apache.commons.io\u003e.input.BoundedInputStream.builder()’\norg.apache.iceberg.exceptions.RESTException: Failed to convert HTTP response body to string\n\tat org.apache.iceberg.rest.HTTPClient.extractResponseBodyAsString(HTTPClient.java:145)\n\tat org.apache.iceberg.rest.HTTPClient.execute(HTTPClient.java:319)\n\tat org.apache.iceberg.rest.HTTPClient.execute(HTTPClient.java:262)\n\tat org.apache.iceberg.rest.HTTPClient.get(HTTPClient.java:358)\n\tat org.apache.iceberg.rest.RESTSessionCatalog.fetchConfig(RESTSessionCatalog.java:1045)\n\tat org.apache.iceberg.rest.RESTSessionCatalog.initialize(RESTSessionCatalog.java:254)\n\tat org.apache.iceberg.rest.RESTCatalog.initialize(RESTCatalog.java:78)\n\tat org.apache.iceberg.CatalogUtil.loadCatalog(CatalogUtil.java:274)\n\tat org.apache.iceberg.CatalogUtil.buildIcebergCatalog(CatalogUtil.java:328)\n\tat org.apache.amoro.server.catalog.CatalogConnectionTester.lambda$runTestConnection$0(CatalogConnectionTester.java:86)\n\tat org.apache.amoro.table.TableMetaStore.call(TableMetaStore.java:277)\n\tat org.apache.amoro.table.TableMetaStore.doAs(TableMetaStore.java:250)\n\tat org.apache.amoro.server.catalog.CatalogConnectionTester.runTestConnection(CatalogConnectionTester.java:83)\n\tat org.apache.amoro.server.catalog.DefaultCatalogManager.validateCatalogConnection(DefaultCatalogManager.java:288)\n\tat org.apache.amoro.server.catalog.DefaultCatalogManager.createCatalog(DefaultCatalogManager.java:192)\n\tat org.apache.amoro.server.dashboard.controller.CatalogController.createCatalog(CatalogController.java:625)\n\tat io.javalin.core.security.SecurityUtil.noopAccessManager(SecurityUtil.kt:20)\n\tat io.javalin.http.JavalinServlet.addHandler$lambda-0(JavalinServlet.kt:96)\n\tat io.javalin.http.JavalinServlet$lifecycle$2$1$1.invoke(JavalinServlet.kt:43)\n\tat io.javalin.http.JavalinServlet$lifecycle$2$1$1.invoke(JavalinServlet.kt:43)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:99)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask$lambda-11$lambda-10(JavalinServletHandler.kt:119)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyNow(CompletableFuture.java:684)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyStage(CompletableFuture.java:662)\n\tat java.base/java.util.concurrent.CompletableFuture.thenApply(CompletableFuture.java:2168)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:119)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask$lambda-11$lambda-10(JavalinServletHandler.kt:119)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyNow(CompletableFuture.java:684)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyStage(CompletableFuture.java:662)\n\tat java.base/java.util.concurrent.CompletableFuture.thenApply(CompletableFuture.java:2168)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:119)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServlet.service(JavalinServlet.kt:89)\n\tat javax.servlet.http.HttpServlet.service(HttpServlet.java:590)\n\tat io.javalin.jetty.JavalinJettyServlet.service(JavalinJettyServlet.kt:58)\n\tat javax.servlet.http.HttpServlet.service(HttpServlet.java:590)\n\tat org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)\n\tat org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:554)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)\n\tat org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1624)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)\n\tat io.javalin.jetty.JettyServer$start$wsAndHttpHandler$1.doHandle(JettyServer.kt:52)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)\n\tat org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:505)\n\tat org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1594)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)\n\tat org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1355)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)\n\tat org.eclipse.jetty.server.handler.StatisticsHandler.handle(StatisticsHandler.java:181)\n\tat org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)\n\tat org.eclipse.jetty.server.Server.handle(Server.java:516)\n\tat org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:487)\n\tat org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:732)\n\tat org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:479)\n\tat org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)\n\tat \u003chttp://org.eclipse.jetty.io|org.eclipse.jetty.io\u003e.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)\n\tat \u003chttp://org.eclipse.jetty.io|org.eclipse.jetty.io\u003e.FillInterest.fillable(FillInterest.java:105)\n\tat \u003chttp://org.eclipse.jetty.io|org.eclipse.jetty.io\u003e.ChannelEndPoint$1.run(ChannelEndPoint.java:104)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)\n\tat org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:409)\n\tat org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)\n\tat org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)\n\tat java.base/java.lang.Thread.run(Thread.java:840)\nCaused by: java.io.IOException: Unable to decode Content-Encoding ‘zstd’\n\tat org.apache.hc.client5.http.entity.compress.CommonsCompressCodecFactory.lambda$decoder$0(CommonsCompressCodecFactory.java:96)\n\tat org.apache.hc.client5.http.entity.compress.DecompressingEntity$LazyDecompressingInputStream.getDecompressedStream(DecompressingEntity.java:121)\n\tat org.apache.hc.client5.http.entity.compress.DecompressingEntity$LazyDecompressingInputStream.read(DecompressingEntity.java:138)\n\tat java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:287)\n\tat java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:330)\n\tat java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:190)\n\tat java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)\n\tat java.base/java.io.Reader.read(Reader.java:250)\n\tat \u003chttp://org.apache.hc.core5.http.io|org.apache.hc.core5.http.io\u003e.entity.EntityUtils.toCharArrayBuffer(EntityUtils.java:188)\n\tat \u003chttp://org.apache.hc.core5.http.io|org.apache.hc.core5.http.io\u003e.entity.EntityUtils.toString(EntityUtils.java:231)\n\tat \u003chttp://org.apache.hc.core5.http.io|org.apache.hc.core5.http.io\u003e.entity.EntityUtils.toString(EntityUtils.java:292)\n\tat \u003chttp://org.apache.hc.core5.http.io|org.apache.hc.core5.http.io\u003e.entity.EntityUtils.toString(EntityUtils.java:253)\n\tat org.apache.iceberg.rest.HTTPClient.extractResponseBodyAsString(HTTPClient.java:143)\n\t... 76 more\nCaused by: java.lang.NoSuchMethodError: ‘\u003chttp://org.apache.commons.io|org.apache.commons.io\u003e.input.BoundedInputStream$Builder \u003chttp://org.apache.commons.io|org.apache.commons.io\u003e.input.BoundedInputStream.builder()’\n\tat org.apache.commons.compress.compressors.zstandard.ZstdCompressorInputStream.\u0026lt;init\u0026gt;(ZstdCompressorInputStream.java:42)\n\tat org.apache.commons.compress.compressors.CompressorStreamFactory.createCompressorInputStream(CompressorStreamFactory.java:565)\n\tat org.apache.commons.compress.compressors.CompressorStreamFactory.createCompressorInputStream(CompressorStreamFactory.java:527)\n\tat org.apache.hc.client5.http.entity.compress.CommonsCompressCodecFactory.lambda$decoder$0(CommonsCompressCodecFactory.java:94)\n\t... 88 more",
+    "ts": "1797243158.182529",
+    "thread_ts": "1797243158.182529",
+    "reply_count": 3,
+    "reply_users": [
+      "U0817E9CGRM",
+      "U0A6088AMM3"
+    ],
+    "replies": [
+      {
+        "user": "U0817E9CGRM",
+        "ts": "1797251716.962409"
+      },
+      {
+        "user": "U0A6088AMM3",
+        "ts": "1797252408.587139"
+      },
+      {
+        "user": "U0A6088AMM3",
+        "ts": "1797323570.701429"
+      }
+    ],
+    "latest_reply": "1797323570.701429",
+    "files": [
+      {
+        "id": "F0CT5NKFBHN",
+        "created": 1797243097,
+        "timestamp": 1797243097,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0A6088AMM3",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 245891,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CT5NKFBHN/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CT5NKFBHN/download/image.png",
+        "original_h": 1500,
+        "original_w": 3024,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 179,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 238,
+        "thumb_720": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_720.png",
+        "thumb_720_w": 720,
+        "thumb_720_h": 357,
+        "thumb_960": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_960.png",
+        "thumb_960_w": 960,
+        "thumb_960_h": 476,
+        "thumb_1024": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CT5NKFBHN-e0c4b405ee/image_1024.png",
+        "thumb_1024_w": 1024,
+        "thumb_1024_h": 508,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CT5NKFBHN/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CT5NKFBHN-49bcfdf81e",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      },
+      {
+        "id": "F0CRW0FA18F",
+        "created": 1797243118,
+        "timestamp": 1797243118,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0A6088AMM3",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 275467,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CRW0FA18F/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CRW0FA18F/download/image.png",
+        "original_h": 1506,
+        "original_w": 3022,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 179,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 239,
+        "thumb_720": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_720.png",
+        "thumb_720_w": 720,
+        "thumb_720_h": 359,
+        "thumb_960": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_960.png",
+        "thumb_960_w": 960,
+        "thumb_960_h": 478,
+        "thumb_1024": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CRW0FA18F-499d4df7cf/image_1024.png",
+        "thumb_1024_w": 1024,
+        "thumb_1024_h": 510,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CRW0FA18F/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CRW0FA18F-292b57de6c",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U0817E9CGRM",
+          "U081MTF4GHZ",
+          "U0BF1NS2UJ0"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "2X4Ug",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\n\nI have run into an error. Fusion catalog creation fails with NoSuchMethodError: BoundedInputStream.builder() when the REST catalog server compresses responses with zstd\n\n  Setup:\n  - Cluster: AWS EKS (arn:aws:eks:ap-south-1:896018808862:cluster/starrocks), namespace olake\n  - Helm chart: olake/olake 0.0.38\n  - Fusion image: olakego/fusion:v0.2.2 (also currently latest)\n  - global.logFileStorageMode: s3 (Fusion’s S3-mode support, added in chart 0.0.37 / image v0.2.2)\n  - Destination catalog: self-hosted Lakekeeper (Iceberg REST catalog), S3 storage backend with remote signing enabled\n\nRoot cause (as far as we can tell): our Lakekeeper REST catalog responds with Content-Encoding: zstd. Fusion’s bundled commons-compress zstd decoder calls BoundedInputStream.builder(), a method only added in commons-io 2.12+. The commons-io jar actually bundled in the v0.2.2 image is older and doesn’t have it — looks like a dependency-version mismatch baked into that image, not something on our end (we checked Lakekeeper’s own docs for a way to disable response compression — no such option exists).\n\nThis should affect anyone running Fusion in S3 mode against any Iceberg REST catalog that compresses responses with zstd, not just our Lakekeeper setup.\nThis error happens specifically when adding a catalog under the Maintenance tab (Fusion)\n\nError below:\n\nfailed to create catalog kapture_s3_cdc_catalog_ind: Test Connection unsuccessful: NoSuchMethodError: ‘"
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.commons.io",
+                "text": "org.apache.commons.io"
+              },
+              {
+                "type": "text",
+                "text": ".input.BoundedInputStream$Builder "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.commons.io",
+                "text": "org.apache.commons.io"
+              },
+              {
+                "type": "text",
+                "text": ".input.BoundedInputStream.builder()’\norg.apache.iceberg.exceptions.RESTException: Failed to convert HTTP response body to string\n\tat org.apache.iceberg.rest.HTTPClient.extractResponseBodyAsString(HTTPClient.java:145)\n\tat org.apache.iceberg.rest.HTTPClient.execute(HTTPClient.java:319)\n\tat org.apache.iceberg.rest.HTTPClient.execute(HTTPClient.java:262)\n\tat org.apache.iceberg.rest.HTTPClient.get(HTTPClient.java:358)\n\tat org.apache.iceberg.rest.RESTSessionCatalog.fetchConfig(RESTSessionCatalog.java:1045)\n\tat org.apache.iceberg.rest.RESTSessionCatalog.initialize(RESTSessionCatalog.java:254)\n\tat org.apache.iceberg.rest.RESTCatalog.initialize(RESTCatalog.java:78)\n\tat org.apache.iceberg.CatalogUtil.loadCatalog(CatalogUtil.java:274)\n\tat org.apache.iceberg.CatalogUtil.buildIcebergCatalog(CatalogUtil.java:328)\n\tat org.apache.amoro.server.catalog.CatalogConnectionTester.lambda$runTestConnection$0(CatalogConnectionTester.java:86)\n\tat org.apache.amoro.table.TableMetaStore.call(TableMetaStore.java:277)\n\tat org.apache.amoro.table.TableMetaStore.doAs(TableMetaStore.java:250)\n\tat org.apache.amoro.server.catalog.CatalogConnectionTester.runTestConnection(CatalogConnectionTester.java:83)\n\tat org.apache.amoro.server.catalog.DefaultCatalogManager.validateCatalogConnection(DefaultCatalogManager.java:288)\n\tat org.apache.amoro.server.catalog.DefaultCatalogManager.createCatalog(DefaultCatalogManager.java:192)\n\tat org.apache.amoro.server.dashboard.controller.CatalogController.createCatalog(CatalogController.java:625)\n\tat io.javalin.core.security.SecurityUtil.noopAccessManager(SecurityUtil.kt:20)\n\tat io.javalin.http.JavalinServlet.addHandler$lambda-0(JavalinServlet.kt:96)\n\tat io.javalin.http.JavalinServlet$lifecycle$2$1$1.invoke(JavalinServlet.kt:43)\n\tat io.javalin.http.JavalinServlet$lifecycle$2$1$1.invoke(JavalinServlet.kt:43)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:99)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask$lambda-11$lambda-10(JavalinServletHandler.kt:119)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyNow(CompletableFuture.java:684)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyStage(CompletableFuture.java:662)\n\tat java.base/java.util.concurrent.CompletableFuture.thenApply(CompletableFuture.java:2168)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:119)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask$lambda-11$lambda-10(JavalinServletHandler.kt:119)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyNow(CompletableFuture.java:684)\n\tat java.base/java.util.concurrent.CompletableFuture.uniApplyStage(CompletableFuture.java:662)\n\tat java.base/java.util.concurrent.CompletableFuture.thenApply(CompletableFuture.java:2168)\n\tat io.javalin.http.JavalinServletHandler.executeNextTask(JavalinServletHandler.kt:119)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$lambda-1(JavalinServletHandler.kt:85)\n\tat java.base/java.util.concurrent.CompletableFuture.uniComposeStage(CompletableFuture.java:1187)\n\tat java.base/java.util.concurrent.CompletableFuture.thenCompose(CompletableFuture.java:2309)\n\tat io.javalin.http.JavalinServletHandler.queueNextTaskOrFinish$javalin(JavalinServletHandler.kt:85)\n\tat io.javalin.http.JavalinServlet.service(JavalinServlet.kt:89)\n\tat javax.servlet.http.HttpServlet.service(HttpServlet.java:590)\n\tat io.javalin.jetty.JavalinJettyServlet.service(JavalinJettyServlet.kt:58)\n\tat javax.servlet.http.HttpServlet.service(HttpServlet.java:590)\n\tat org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)\n\tat org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:554)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)\n\tat org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1624)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)\n\tat io.javalin.jetty.JettyServer$start$wsAndHttpHandler$1.doHandle(JettyServer.kt:52)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)\n\tat org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:505)\n\tat org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1594)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)\n\tat org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1355)\n\tat org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)\n\tat org.eclipse.jetty.server.handler.StatisticsHandler.handle(StatisticsHandler.java:181)\n\tat org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)\n\tat org.eclipse.jetty.server.Server.handle(Server.java:516)\n\tat org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:487)\n\tat org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:732)\n\tat org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:479)\n\tat org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.eclipse.jetty.io",
+                "text": "org.eclipse.jetty.io"
+              },
+              {
+                "type": "text",
+                "text": ".AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.eclipse.jetty.io",
+                "text": "org.eclipse.jetty.io"
+              },
+              {
+                "type": "text",
+                "text": ".FillInterest.fillable(FillInterest.java:105)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.eclipse.jetty.io",
+                "text": "org.eclipse.jetty.io"
+              },
+              {
+                "type": "text",
+                "text": ".ChannelEndPoint$1.run(ChannelEndPoint.java:104)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)\n\tat org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)\n\tat org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:409)\n\tat org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)\n\tat org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)\n\tat java.base/java.lang.Thread.run(Thread.java:840)\nCaused by: java.io.IOException: Unable to decode Content-Encoding ‘zstd’\n\tat org.apache.hc.client5.http.entity.compress.CommonsCompressCodecFactory.lambda$decoder$0(CommonsCompressCodecFactory.java:96)\n\tat org.apache.hc.client5.http.entity.compress.DecompressingEntity$LazyDecompressingInputStream.getDecompressedStream(DecompressingEntity.java:121)\n\tat org.apache.hc.client5.http.entity.compress.DecompressingEntity$LazyDecompressingInputStream.read(DecompressingEntity.java:138)\n\tat java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:287)\n\tat java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:330)\n\tat java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:190)\n\tat java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)\n\tat java.base/java.io.Reader.read(Reader.java:250)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.hc.core5.http.io",
+                "text": "org.apache.hc.core5.http.io"
+              },
+              {
+                "type": "text",
+                "text": ".entity.EntityUtils.toCharArrayBuffer(EntityUtils.java:188)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.hc.core5.http.io",
+                "text": "org.apache.hc.core5.http.io"
+              },
+              {
+                "type": "text",
+                "text": ".entity.EntityUtils.toString(EntityUtils.java:231)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.hc.core5.http.io",
+                "text": "org.apache.hc.core5.http.io"
+              },
+              {
+                "type": "text",
+                "text": ".entity.EntityUtils.toString(EntityUtils.java:292)\n\tat "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.hc.core5.http.io",
+                "text": "org.apache.hc.core5.http.io"
+              },
+              {
+                "type": "text",
+                "text": ".entity.EntityUtils.toString(EntityUtils.java:253)\n\tat org.apache.iceberg.rest.HTTPClient.extractResponseBodyAsString(HTTPClient.java:143)\n\t... 76 more\nCaused by: java.lang.NoSuchMethodError: ‘"
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.commons.io",
+                "text": "org.apache.commons.io"
+              },
+              {
+                "type": "text",
+                "text": ".input.BoundedInputStream$Builder "
+              },
+              {
+                "type": "link",
+                "url": "http://org.apache.commons.io",
+                "text": "org.apache.commons.io"
+              },
+              {
+                "type": "text",
+                "text": ".input.BoundedInputStream.builder()’\n\tat org.apache.commons.compress.compressors.zstandard.ZstdCompressorInputStream.\u003cinit\u003e(ZstdCompressorInputStream.java:42)\n\tat org.apache.commons.compress.compressors.CompressorStreamFactory.createCompressorInputStream(CompressorStreamFactory.java:565)\n\tat org.apache.commons.compress.compressors.CompressorStreamFactory.createCompressorInputStream(CompressorStreamFactory.java:527)\n\tat org.apache.hc.client5.http.entity.compress.CommonsCompressCodecFactory.lambda$decoder$0(CommonsCompressCodecFactory.java:94)\n\t... 88 more"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-30/10205672920838_9348da909b29f70dd9f5_72.png",
+      "first_name": "Avinash",
+      "real_name": "Avinash Kumar 2",
+      "display_name": "Avinash Kumar 2",
+      "team": "T0820LGJGRF",
+      "name": "avinash.kumar2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "6121952c-6680-452f-a5d6-b9bc05b632a7",
+    "type": "message",
+    "user": "U0817E9CGRM",
+    "text": "hi \u003c@U0A6088AMM3\u003e we have released a version 0.3.0 for fusion that was in pending state from long time. Can you please upgrade it and check again?\n\nThanks",
+    "ts": "1797251716.962409",
+    "thread_ts": "1797243158.182529",
+    "parent_user_id": "U0A6088AMM3",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "8wXYc",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0A6088AMM3"
+              },
+              {
+                "type": "text",
+                "text": " we have released a version 0.3.0 for fusion that was in pending state from long time. Can you please upgrade it and check again?\n\nThanks"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-09-30/9606512168950_ed2d7b26a22de8ef4376_72.png",
+      "first_name": "Ankit",
+      "real_name": "Ankit Sharma",
+      "display_name": "Ankit Sharma",
+      "team": "T0820LGJGRF",
+      "name": "ankit",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9a5ffab7-9a9c-4880-a9b4-f1256b3ae3ce",
+    "type": "message",
+    "user": "U0A6088AMM3",
+    "text": "Hi \u003c@U0817E9CGRM\u003e,\nSure, will try it out and let you know.",
+    "ts": "1797252408.587139",
+    "thread_ts": "1797243158.182529",
+    "parent_user_id": "U0A6088AMM3",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U0817E9CGRM"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "f6omB",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0817E9CGRM"
+              },
+              {
+                "type": "text",
+                "text": ",\nSure, will try it out and let you know."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-30/10205672920838_9348da909b29f70dd9f5_72.png",
+      "first_name": "Avinash",
+      "real_name": "Avinash Kumar 2",
+      "display_name": "Avinash Kumar 2",
+      "team": "T0820LGJGRF",
+      "name": "avinash.kumar2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ea5d85df-3c7d-4767-ac72-ce54e8836ded",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nFacing one issue,\nDuring backfill and after backfill the timezone is getting changed?\nWhat needs to be done here?",
+    "ts": "1797318085.995019",
+    "thread_ts": "1797318085.995019",
+    "reply_count": 4,
+    "reply_users": [
+      "U08S5BR47GA",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797324270.257469"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797325254.052929"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797326754.964449"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797333334.689029"
+      }
+    ],
+    "latest_reply": "1797333334.689029",
+    "files": [
+      {
+        "id": "F0CSGNWRVPV",
+        "created": 1797318019,
+        "timestamp": 1797318019,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 44910,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSGNWRVPV/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSGNWRVPV/download/image.png",
+        "original_h": 252,
+        "original_w": 1416,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 64,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 85,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSGNWRVPV/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSGNWRVPV-6ecb86c466",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      },
+      {
+        "id": "F0CSHM3AUBX",
+        "created": 1797318055,
+        "timestamp": 1797318055,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 18247,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSHM3AUBX/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSHM3AUBX/download/image.png",
+        "original_h": 168,
+        "original_w": 532,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 266,
+        "thumb_360_h": 84,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSHM3AUBX/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSHM3AUBX-1a86a7517d",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 5,
+        "users": [
+          "U0817E9CGRM",
+          "U081MTF4GHZ",
+          "U0BEF84EZ6V",
+          "U08S5BR47GA",
+          "U0820LSJZRP"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Jvvj3",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nFacing one issue,\nDuring backfill and after backfill the timezone is getting changed?\nWhat needs to be done here?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  }
+]

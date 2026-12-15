@@ -1,0 +1,222 @@
+[
+  {
+    "client_msg_id": "ba71bd38-6a26-450a-8553-a869e5e2a1ae",
+    "type": "message",
+    "user": "U09BK0WKBQR",
+    "text": ":rotating_light: OLake Go v1.2.7 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-go/releases/tag/v1.2.7|github.com/datazip-inc/olake-go/…/v1.2.7\u003e\n*What’s New*\n• chore: added-new-datatypes by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1477|#1477\u003e\n• feat: include memory benchmarks checking in ci by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1376|#1376\u003e\n• chore: route AI agents to load OLake skills by \u003c@U0BEF84EZ6V\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1563|#1563\u003e\n• test: retry the multi-table commit failure after 1 s instead of 60 s by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1562|#1562\u003e\n• feat(iceberg): add SeaweedFS as a REST catalog option by @pingqui in \u003chttps://github.com/datazip-inc/olake-go/pull/1281|#1281\u003e\n• chore: added-datatypes-check by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1570|#1570\u003e\nThanks for the contribution!",
+    "ts": "1797243563.125349",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "BfIqx",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake Go v1.2.7 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/releases/tag/v1.2.7",
+                "text": "github.com/datazip-inc/olake-go/…/v1.2.7"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: added-new-datatypes by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1477",
+                    "text": "#1477"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: include memory benchmarks checking in ci by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1376",
+                    "text": "#1376"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: route AI agents to load OLake skills by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BEF84EZ6V"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1563",
+                    "text": "#1563"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "test: retry the multi-table commit failure after 1 s instead of 60 s by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1562",
+                    "text": "#1562"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat(iceberg): add SeaweedFS as a REST catalog option by @pingqui in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1281",
+                    "text": "#1281"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: added-datatypes-check by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1570",
+                    "text": "#1570"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\nThanks for the contribution!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-08-20/9393030902353_a60c2150c1725a86dec8_72.png",
+      "first_name": "Nayan",
+      "real_name": "Nayan Joshi",
+      "display_name": "Nayan Joshi",
+      "team": "T0820LGJGRF",
+      "name": "nayan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
