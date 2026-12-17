@@ -1,0 +1,427 @@
+[
+  {
+    "client_msg_id": "ea5d85df-3c7d-4767-ac72-ce54e8836ded",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nFacing one issue,\nDuring backfill and after backfill the timezone is getting changed?\nWhat needs to be done here?",
+    "ts": "1797318085.995019",
+    "thread_ts": "1797318085.995019",
+    "reply_count": 52,
+    "reply_users": [
+      "U082APQJZNC",
+      "U08S5BR47GA",
+      "U0BCLRYDUQK",
+      "U0BRSG8EMC6",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797324270.257469"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797325254.052929"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797326754.964449"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797333334.689029"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797336550.144559"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797336630.434199"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797336911.816749"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797337062.686899"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797337131.297289"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797337150.144389"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797341556.333749"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797342414.412719"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797342432.075769"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797403417.826539"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797413175.168019"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797413307.648899"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797413351.743439"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797413428.243969"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797414150.763799"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797414262.991249"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797421179.528839"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797421240.623529"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797421253.614039"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797421298.503849"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797421323.926779"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797421476.314979"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797421540.351559"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797421551.760349"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797421728.831059"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797421840.855369"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797423276.210159"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797423296.403269"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797423355.362299"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797439930.052509"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797440710.037139"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797441071.734819"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797442266.521119"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797481717.188569"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797482734.443979"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797485032.262979"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797492352.409219"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797492720.213009"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1797492810.463569"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797492836.393729"
+      },
+      {
+        "user": "U08S5BR47GA",
+        "ts": "1797496494.154459"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797500183.036309"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797500212.521559"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797500222.615619"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797504979.642279"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797504999.498009"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797505144.935469"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797516684.852459"
+      }
+    ],
+    "latest_reply": "1797516684.852459",
+    "files": [
+      {
+        "id": "F0CSGNWRVPV",
+        "created": 1797318019,
+        "timestamp": 1797318019,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 44910,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSGNWRVPV/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSGNWRVPV/download/image.png",
+        "original_h": 252,
+        "original_w": 1416,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 64,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSGNWRVPV-ead4255433/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 85,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSGNWRVPV/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSGNWRVPV-6ecb86c466",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      },
+      {
+        "id": "F0CSHM3AUBX",
+        "created": 1797318055,
+        "timestamp": 1797318055,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 18247,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSHM3AUBX/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSHM3AUBX/download/image.png",
+        "original_h": 168,
+        "original_w": 532,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSHM3AUBX-3b86fd0b39/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 266,
+        "thumb_360_h": 84,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSHM3AUBX/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSHM3AUBX-1a86a7517d",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 5,
+        "users": [
+          "U0817E9CGRM",
+          "U081MTF4GHZ",
+          "U0BEF84EZ6V",
+          "U08S5BR47GA",
+          "U0820LSJZRP"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Jvvj3",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nFacing one issue,\nDuring backfill and after backfill the timezone is getting changed?\nWhat needs to be done here?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 5
+  }
+]
