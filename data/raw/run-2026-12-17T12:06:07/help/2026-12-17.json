@@ -1,0 +1,541 @@
+[
+  {
+    "client_msg_id": "004eac8c-3032-4274-b30c-439955870dbb",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "\u003c@U0BTUQGHDDF\u003e \u003c@U0BRSG8EMC6\u003e\nWe have fixed this in olake mysql v1.3.0 , you try that out.",
+    "ts": "1797496494.154459",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": [
+          "U082APQJZNC",
+          "U0BRSG8EMC6"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "EOYLQ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": "\nWe have fixed this in olake mysql v1.3.0 , you try that out."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "90672e42-fd96-47fb-ae52-c960186519a3",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "If we use this do we have to pass any additional settings as well?",
+    "ts": "1797500183.036309",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "fXqdn",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "If we use this do we have to pass any additional settings as well?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "26C156CF-321D-4550-8C54-9F47CB460F69",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "No additional settings needed",
+    "ts": "1797500212.521559",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "AIo/Z",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "No additional settings needed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0b2701e4-674d-41fd-aa9c-2c4bbe0d80de",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "ok",
+    "ts": "1797500222.615619",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "luWBi",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "ok"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ee9be7a1-b551-42d3-9c7f-e0325dbdbcc5",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nFacing one issue,\nSELECT\nMAX_BY(CAST(_olake_id AS STRING), BYTE_LENGTH(data)) AS largest_olake_id,\nMAX_BY(_olake_timestamp, BYTE_LENGTH(data)) AS row_timestamp,\nMAX(BYTE_LENGTH(data)) AS largest_bytes,\nROUND(MAX(BYTE_LENGTH(data)) / 1024 / 1024, 2) AS largest_mb\nFROM analytics-dataplatform-457708.analytics-dataplatform-457708-olake-lake.cosmos_states_cosmos_states.order_state\nFOR SYSTEM_TIME AS OF TIMESTAMP ‘2026-12-17 09:44:40.909454+00’\nWHERE _FILE_NAME = ‘\u003cgs://analytics-dataplatform-457708-olake-lake/cosmos_states_cosmos_states/order_state/imai06glwzizbd5e/data/_olake_timestamp_month=2026-12/20261216-1-56784fab-2b08-43d2-940d-39432430c360-00001.parquet\u003e’;\nRow\tlargest_olake_id\trow_timestamp\tlargest_bytes\tlargest_mb\n1\t6b22bb319e88a82cadf4fdd0\t2026-12-16 21:05:13.668562 UTC\t8820761\t8.41\nThe largest document is 8.41 MB which is very large for one JSON record, With 190 large records, the Parquet data expands heavily in BigQuery memory.\nBecause of which our pipeline to move data to silver layer is breaking.\n\nWhat can we do here?",
+    "ts": "1797503600.907519",
+    "thread_ts": "1797503600.907519",
+    "reply_count": 2,
+    "reply_users": [
+      "U0BEF84EZ6V",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797507656.242849"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797508403.183039"
+      }
+    ],
+    "latest_reply": "1797508403.183039",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0BEF84EZ6V"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "hArvO",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nFacing one issue,\nSELECT\nMAX_BY(CAST(_olake_id AS STRING), BYTE_LENGTH(data)) AS largest_olake_id,\nMAX_BY(_olake_timestamp, BYTE_LENGTH(data)) AS row_timestamp,\nMAX(BYTE_LENGTH(data)) AS largest_bytes,\nROUND(MAX(BYTE_LENGTH(data)) / 1024 / 1024, 2) AS largest_mb\nFROM analytics-dataplatform-457708.analytics-dataplatform-457708-olake-lake.cosmos_states_cosmos_states.order_state\nFOR SYSTEM_TIME AS OF TIMESTAMP ‘2026-12-17 09:44:40.909454+00’\nWHERE _FILE_NAME = ‘"
+              },
+              {
+                "type": "link",
+                "url": "gs://analytics-dataplatform-457708-olake-lake/cosmos_states_cosmos_states/order_state/imai06glwzizbd5e/data/_olake_timestamp_month=2026-12/20261216-1-56784fab-2b08-43d2-940d-39432430c360-00001.parquet"
+              },
+              {
+                "type": "text",
+                "text": "’;\nRow\tlargest_olake_id\trow_timestamp\tlargest_bytes\tlargest_mb\n1\t6b22bb319e88a82cadf4fdd0\t2026-12-16 21:05:13.668562 UTC\t8820761\t8.41\nThe largest document is 8.41 MB which is very large for one JSON record, With 190 large records, the Parquet data expands heavily in BigQuery memory.\nBecause of which our pipeline to move data to silver layer is breaking.\n\nWhat can we do here?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "74c8f86b-f1a5-49c1-9a18-8e99d7234147",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "If system time is IST,\nThen in CDC what will we get after this?",
+    "ts": "1797504979.642279",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "04F3f",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "If system time is IST,\nThen in CDC what will we get after this?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ba0c6416-1d3d-46e6-a8df-a1c27ad899a3",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "IST or UTC",
+    "ts": "1797504999.498009",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "z78Ep",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "IST or UTC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "09036a99-5872-4525-961b-2260d2ec6eb3",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Basically we push timestamp to iceberg which is an epoch so it should be correct for any timezone your query engine shows\n\nWe can come on a call to clear the doubts: \u003chttps://meet.google.com/zam-kuyb-dow?authuser=0|meet.google.com/zam-kuyb-dow?authuser=0\u003e",
+    "ts": "1797505144.935469",
+    "thread_ts": "1797318085.995019",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/zam-kuyb-dow?authuser=0",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/zam-kuyb-dow?authuser=0",
+        "original_url": "https://meet.google.com/zam-kuyb-dow?authuser=0",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "08wCv",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Basically we push timestamp to iceberg which is an epoch so it should be correct for any timezone your query engine shows\n\nWe can come on a call to clear the doubts: "
+              },
+              {
+                "type": "link",
+                "url": "https://meet.google.com/zam-kuyb-dow?authuser=0",
+                "text": "meet.google.com/zam-kuyb-dow?authuser=0"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "55e23a4a-dabf-43ff-a2de-cc3ab16f410a",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e\nOlake doesn’t add anything to your documents. With normalization off the data column holds each MongoDB document written as JSON text. 8.41 MB record is about size of source document.",
+    "ts": "1797507656.242849",
+    "thread_ts": "1797503600.907519",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "CZ3b4",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": "\nOlake doesn’t add anything to your documents. With normalization off the data column holds each MongoDB document written as JSON text. 8.41 MB record is about size of source document."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e1fa7c4f-b3e6-47fd-9b2f-ee3fc95c2739",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "I want to atleast see the mongo _id so that I can raise it to our tech team.\nHow can we do that?",
+    "ts": "1797508403.183039",
+    "thread_ts": "1797503600.907519",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "IctA/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I want to atleast see the mongo _id so that I can raise it to our tech team.\nHow can we do that?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
