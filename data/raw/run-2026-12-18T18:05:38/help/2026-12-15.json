@@ -1,0 +1,133 @@
+[
+  {
+    "client_msg_id": "229729cd-549d-467e-88d1-45492aea34de",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nWhat is the use of this query,\nIt is running from Olake.\n```SELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u0026gt; 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u0026gt; '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u0026gt; 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u0026gt; 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u0026gt; 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery```\n",
+    "ts": "1797392746.956519",
+    "thread_ts": "1797392746.956519",
+    "reply_count": 1,
+    "reply_users": [
+      "U0BEF84EZ6V"
+    ],
+    "replies": [
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797396920.322659"
+      }
+    ],
+    "latest_reply": "1797396920.322659",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U0BEF84EZ6V",
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "kR2AN",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nWhat is the use of this query,\nIt is running from Olake.\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "SELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u003e 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u003e '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u003e 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u003e 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u003e 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery"
+              }
+            ],
+            "border": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 1
+  },
+  {
+    "client_msg_id": "8b0aa1d0-266c-4f8f-8da8-296feed184c4",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e\nThis query is part of OLake’s backfill planning. It only finds where each chunk starts and ends. It does not copy any data.\nBefore the first full load, OLake splits the table into chunks of about 2 GB. Then it can read them in parallel and resume a failed load from where it stopped.\nThe query runs only during this planning step: table size ÷ 2 GB. It stops before the data copy begins. In CDC or incremental mode it does not run again after the first load.",
+    "ts": "1797396920.322659",
+    "thread_ts": "1797392746.956519",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "q702/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": "\nThis query is part of OLake’s backfill planning. It only finds where each chunk starts and ends. It does not copy any data.\nBefore the first full load, OLake splits the table into chunks of about 2 GB. Then it can read them in parallel and resume a failed load from where it stopped.\nThe query runs only during this planning step: table size ÷ 2 GB. It stops before the data copy begins. In CDC or incremental mode it does not run again after the first load."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

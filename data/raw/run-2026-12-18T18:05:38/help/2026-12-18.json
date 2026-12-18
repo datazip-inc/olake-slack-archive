@@ -1,0 +1,98 @@
+[
+  {
+    "client_msg_id": "8c295d17-8600-4427-8a11-34709ea57cd3",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e We’ve found the cause. Olake was planning the backfill chunks without following your primary key’s column order, so the DB couldn’t read the rows straight from the index and had to sort them on disk. We’re changing the chunking to follow the primary key order, which removes that sort. The fix will be released in patch, and we’ll let you know as soon as it’s available.",
+    "ts": "1797590149.523829",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "8FZNx",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " We’ve found the cause. Olake was planning the backfill chunks without following your primary key’s column order, so the DB couldn’t read the rows straight from the index and had to sort them on disk. We’re changing the chunking to follow the primary key order, which removes that sort. The fix will be released in patch, and we’ll let you know as soon as it’s available."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "B29969A3-4386-428C-93EB-91600886CA37",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Okay",
+    "ts": "1797597208.754329",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "HMYXF",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Okay"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
