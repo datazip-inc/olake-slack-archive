@@ -1,0 +1,1666 @@
+[
+  {
+    "client_msg_id": "e64065f5-047f-4485-9302-f5c1d17d284e",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "hi \u003c@U0BTUQGHDDF\u003e, we are checking this. will get back to you soon.",
+    "ts": "1797324270.257469",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "TsiYZ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ", we are checking this. will get back to you soon."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "865c6d92-c5b9-41a8-a470-88d896fb6c37",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "\u003c@U0BTUQGHDDF\u003e, can you share the following\n1. logs of last full load sync.\n2. output of this query\n```SELECT @@session.time_zone, @@global.time_zone, @@system_time_zone, TIMEDIFF(NOW(), UTC_TIMESTAMP());```",
+    "ts": "1797325254.052929",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "LYbv8",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ", can you share the following\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "logs of last full load sync."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "output of this query"
+                  }
+                ]
+              }
+            ],
+            "style": "ordered",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "SELECT @@session.time_zone, @@global.time_zone, @@system_time_zone, TIMEDIFF(NOW(), UTC_TIMESTAMP());"
+              }
+            ],
+            "border": 0
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6797e253-e8fe-4af4-9ad5-722751fd23e9",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "ts": "1797326754.964449",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "files": [
+      {
+        "id": "F0CSQ5N80PL",
+        "created": 1797326742,
+        "timestamp": 1797326742,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 70635,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSQ5N80PL/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSQ5N80PL/download/image.png",
+        "original_h": 306,
+        "original_w": 1798,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 61,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 82,
+        "thumb_720": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CSQ5N80PL-21791a2c2e/image_720.png",
+        "thumb_720_w": 720,
+        "thumb_720_h": 123,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSQ5N80PL/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSQ5N80PL-ba3a932c6a",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      },
+      {
+        "id": "F0CSK2C6HPX",
+        "created": 1797326751,
+        "timestamp": 1797326751,
+        "name": "job-80-logs-2026-12-15-09-18-10.tar.gz",
+        "title": "job-80-logs-2026-12-15-09-18-10.tar.gz",
+        "mimetype": "application/x-gzip",
+        "image_exif_rotation": 0,
+        "filetype": "gzip",
+        "pretty_type": "Gzip",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 14428,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSK2C6HPX/job-80-logs-2026-12-15-09-18-10.tar.gz",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSK2C6HPX/download/job-80-logs-2026-12-15-09-18-10.tar.gz",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSK2C6HPX/job-80-logs-2026-12-15-09-18-10.tar.gz",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSK2C6HPX-7dc4aa40e1",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U08S5BR47GA"
+        ]
+      },
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": null,
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "89354c4e-3b80-41eb-a75d-5843a9267aad",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Any update?",
+    "ts": "1797333334.689029",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "UVCCO",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Any update?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "26efb24b-d366-49bc-96cb-c7b9921d8f00",
+    "type": "message",
+    "user": "U0A6088AMM3",
+    "text": "Hi Team,\n\nBug/Question: Kafka source sync pod OOMKills regardless of memory limit — logs show zero actual Iceberg commits during the run, just continuous in-memory accumulation\n\nWhat we found digging into the actual connector logs (not just the worker-level summary) — downloaded via Job Logs \u0026amp; History → Download Logs:\n\n• 5 Kafka partitions → 5 reader threads, streaming from latest (no backfill), nothing unusual there.\n• Sustained throughput is very high — roughly 50,000–68,000 records/sec across the 5 threads. In the 2m40s before the 8Gi OOM, we counted 1,027 “successfully wrote 10000 records” log lines = over 10.27 million records processed.\n• But across that entire run, there is exactly one real Iceberg write/commit event logged (IcebergTableOperator - Successfully wrote 1 events for thread: shared across 0 files) — and that’s the one-time schema-registration record at startup, not a commit of the actual topic data. Zero real Iceberg/S3 commits happen for the stream itself before the pod dies.\n• The write-rate per 10-second bucket stayed roughly constant (56→75) right up to the kill — it wasn’t backpressure/slowdown, the consumer was still going fine when memory ran out.\nSo it looks like every record this sync processes is held in memory with no periodic flush to Iceberg, which will exhaust any memory limit given enough volume — not a sizing problem, an accumulation problem.\n\nIs there a setting that controls how often the Iceberg writer commits/flushes mid-sync for a high-throughput stream like this?",
+    "ts": "1797334967.042049",
+    "thread_ts": "1797334967.042049",
+    "reply_count": 2,
+    "reply_users": [
+      "U0A6088AMM3",
+      "U0BEF84EZ6V"
+    ],
+    "replies": [
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797342390.920629"
+      },
+      {
+        "user": "U0A6088AMM3",
+        "ts": "1797404799.594889"
+      }
+    ],
+    "latest_reply": "1797404799.594889",
+    "files": [
+      {
+        "id": "F0CSA8EGTNK",
+        "created": 1797334837,
+        "timestamp": 1797334837,
+        "name": "job-1-logs-2026-12-15-11-00-00.tar.gz",
+        "title": "job-1-logs-2026-12-15-11-00-00.tar.gz",
+        "mimetype": "application/x-gzip",
+        "image_exif_rotation": 0,
+        "filetype": "gzip",
+        "pretty_type": "Gzip",
+        "user": "U0A6088AMM3",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 12334,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSA8EGTNK/job-1-logs-2026-12-15-11-00-00.tar.gz",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CSA8EGTNK/download/job-1-logs-2026-12-15-11-00-00.tar.gz",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CSA8EGTNK/job-1-logs-2026-12-15-11-00-00.tar.gz",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CSA8EGTNK-8a810faf6f",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0BEF84EZ6V"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "4EkWK",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\n\nBug/Question: Kafka source sync pod OOMKills regardless of memory limit — logs show zero actual Iceberg commits during the run, just continuous in-memory accumulation\n\nWhat we found digging into the actual connector logs (not just the worker-level summary) — downloaded via Job Logs \u0026 History → Download Logs:\n\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "5 Kafka partitions → 5 reader threads, streaming from latest (no backfill), nothing unusual there."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Sustained throughput is very high — roughly 50,000–68,000 records/sec across the 5 threads. In the 2m40s before the 8Gi OOM, we counted 1,027 “successfully wrote 10000 records” log lines = over 10.27 million records processed."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "But across that entire run, there is exactly one real Iceberg write/commit event logged (IcebergTableOperator - Successfully wrote 1 events for thread: shared across 0 files) — and that’s the one-time schema-registration record at startup, not a commit of the actual topic data. Zero real Iceberg/S3 commits happen for the stream itself before the pod dies."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "The write-rate per 10-second bucket stayed roughly constant (56→75) right up to the kill — it wasn’t backpressure/slowdown, the consumer was still going fine when memory ran out."
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\nSo it looks like every record this sync processes is held in memory with no periodic flush to Iceberg, which will exhaust any memory limit given enough volume — not a sizing problem, an accumulation problem.\n\nIs there a setting that controls how often the Iceberg writer commits/flushes mid-sync for a high-throughput stream like this?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-30/10205672920838_9348da909b29f70dd9f5_72.png",
+      "first_name": "Avinash",
+      "real_name": "Avinash Kumar 2",
+      "display_name": "Avinash Kumar 2",
+      "team": "T0820LGJGRF",
+      "name": "avinash.kumar2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "2f6d44b3-9e02-45df-82c8-62d364ae352d",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "Hi \u003c@U0BTUQGHDDF\u003e,\n\nWe have figured out the issue. It occurs because we fall back to UTC when the timezone is not specified in the IANA format, as `IST` can refer to multiple time zones, such as India, Israel, or Ireland.\n\nWe are working on a solution to detect and handle this automatically, without requiring manual configuration in the JDBC parameters. We will try to release a fix by EOD.\n\nIf we are unable to release the fix by EOD, you can use the following workaround: specify the timezone through the JDBC parameters.\n\u003chttps://olake.io/docs/connectors/mysql/#5-failed-to-load-mysql-timezone-location|olake.io/docs/connectors/mysql#…\u003e",
+    "ts": "1797336550.144559",
+    "thread_ts": "1797318085.995019",
+    "attachments": [
+      {
+        "fallback": "OLake: OLake Go MySQL Connector: Setup and Sync Modes | OLake",
+        "id": 1,
+        "title": "OLake Go MySQL Connector: Setup and Sync Modes | OLake",
+        "title_link": "https://olake.io/docs/connectors/mysql/#5-failed-to-load-mysql-timezone-location",
+        "text": "Configure the OLake Go MySQL connector for full refresh, CDC; learn prerequisites, connection setup, data type mapping, and common troubleshooting tips",
+        "image_url": "https://olake.io/img/logo/olake-og-card.png",
+        "image_bytes": 39569,
+        "image_height": 630,
+        "image_width": 1200,
+        "service_name": "OLake",
+        "from_url": "https://olake.io/docs/connectors/mysql/#5-failed-to-load-mysql-timezone-location",
+        "original_url": "https://olake.io/docs/connectors/mysql/#5-failed-to-load-mysql-timezone-location",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "kXes2",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ",\n\nWe have figured out the issue. It occurs because we fall back to UTC when the timezone is not specified in the IANA format, as "
+              },
+              {
+                "type": "text",
+                "text": "IST",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " can refer to multiple time zones, such as India, Israel, or Ireland.\n\nWe are working on a solution to detect and handle this automatically, without requiring manual configuration in the JDBC parameters. We will try to release a fix by EOD.\n\nIf we are unable to release the fix by EOD, you can use the following workaround: specify the timezone through the JDBC parameters.\n"
+              },
+              {
+                "type": "link",
+                "url": "https://olake.io/docs/connectors/mysql/#5-failed-to-load-mysql-timezone-location",
+                "text": "olake.io/docs/connectors/mysql#…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3d29a486-284a-457f-95a6-65d1669f3952",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "So we will have to reload this data again?",
+    "ts": "1797336630.434199",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "w0bHh",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "So we will have to reload this data again?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "19be1e1a-ba56-4ace-8044-d4c5704b6960",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "\u003c@U0BTUQGHDDF\u003e. Yes, we need to do full refresh again. as there is mismatch between timezone of backfill and cdc syncs.",
+    "ts": "1797336911.816749",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "RwCI0",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ". Yes, we need to do full refresh again. as there is mismatch between timezone of backfill and cdc syncs."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3c0aa11d-8bec-499e-81d4-805581d9307d",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U082APQJZNC\u003e Could you please expedite this release due to prod issue?",
+    "ts": "1797337062.686899",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "SBMWa",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " Could you please expedite this release due to prod issue?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6c483697-9711-4952-a610-76837a93aa18",
+    "type": "message",
+    "user": "U082APQJZNC",
+    "text": "sure \u003c@U0BRSG8EMC6\u003e. \u003c@U0BCLRYDUQK\u003e \u003c@U08S5BR47GA\u003e please see how we can launch it by EOD",
+    "ts": "1797337131.297289",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 2,
+        "users": [
+          "U08S5BR47GA",
+          "U0BRSG8EMC6"
+        ]
+      },
+      {
+        "name": "ok",
+        "count": 1,
+        "users": [
+          "U09BK0WKBQR"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "hdQnV",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "sure "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": ". "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U08S5BR47GA"
+              },
+              {
+                "type": "text",
+                "text": " please see how we can launch it by EOD"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2024-11-20/8041478224599_fd6b11e4cda793c78c1f_72.jpg",
+      "first_name": "shubham",
+      "real_name": "shubham",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "shubham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "82f06da1-e17a-4a74-ae6d-b1fea02f5735",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "thanks \u003c@U082APQJZNC\u003e",
+    "ts": "1797337150.144389",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "UUWBp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "thanks "
+              },
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "b9540158-9d44-4fd4-b976-1a308f1d014e",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "\u003c@U0BTUQGHDDF\u003e can we connect at 7:15 ?\n\nor please let us know the time when you will be free for a call to discuss the fix.\n\n\u003chttps://meet.google.com/oun-cqpg-pfz|meet.google.com/oun-cqpg-pfz\u003e",
+    "ts": "1797341556.333749",
+    "thread_ts": "1797318085.995019",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/oun-cqpg-pfz",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/oun-cqpg-pfz",
+        "original_url": "https://meet.google.com/oun-cqpg-pfz",
+        "blocks": null
+      }
+    ],
+    "edited": {
+      "user": "U08S5BR47GA",
+      "ts": "1797341767.000000"
+    },
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ehb6b",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " can we connect at 7:15 ?\n\nor please let us know the time when you will be free for a call to discuss the fix.\n\n"
+              },
+              {
+                "type": "link",
+                "url": "https://meet.google.com/oun-cqpg-pfz",
+                "text": "meet.google.com/oun-cqpg-pfz"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e9f337a6-a25f-4b85-b7e2-93e65324409a",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0A6088AMM3\u003e\nThis is expected behaviour for this setup, and it can be fixed with a config change. The OOM comes from the pod size and writer settings for this first run.\n1. Kafka sync is a bounded sync and commits only at the end. Each run reads up to latest offsets it sees when it starts, then commits once. There’s no commit or flush setting during the run.\n2. The first run reads from the earliest offset. This was a new consumer group, so it started at the earliest retained offset and had to read the whole topic before committing.\n3. Memory grows per reader with Arrow writes. There are 5 readers, one per partition and each one builds files in memory and uploads it at 512MB. For 5 readers doing this at once, 8Gi ran out before the first upload.\nWe recommend:\n• Raise the pod memory to either 16-20Gi\n• Use fewer readers",
+    "ts": "1797342390.920629",
+    "thread_ts": "1797334967.042049",
+    "edited": {
+      "user": "U0BEF84EZ6V",
+      "ts": "1797342498.000000"
+    },
+    "parent_user_id": "U0A6088AMM3",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "1XBim",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0A6088AMM3"
+              },
+              {
+                "type": "text",
+                "text": "\nThis is expected behaviour for this setup, and it can be fixed with a config change. The OOM comes from the pod size and writer settings for this first run.\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Kafka sync is a bounded sync and commits only at the end. Each run reads up to latest offsets it sees when it starts, then commits once. There’s no commit or flush setting during the run."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "The first run reads from the earliest offset. This was a new consumer group, so it started at the earliest retained offset and had to read the whole topic before committing."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Memory grows per reader with Arrow writes. There are 5 readers, one per partition and each one builds files in memory and uploads it at 512MB. For 5 readers doing this at once, 8Gi ran out before the first upload."
+                  }
+                ]
+              }
+            ],
+            "style": "ordered",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "We recommend:\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Raise the pod memory to either 16-20Gi"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Use fewer readers"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8ee7b51c-65b8-4d40-8153-25b316005aed",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "I have joined the call",
+    "ts": "1797342414.412719",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Wrc1M",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I have joined the call"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "047d948f-ae6e-4730-ac0b-7778edf8f8bb",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "I am also waiting in call only",
+    "ts": "1797342432.075769",
+    "thread_ts": "1797318085.995019",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "yU4a7",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I am also waiting in call only"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "229729cd-549d-467e-88d1-45492aea34de",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nWhat is the use of this query,\nIt is running from Olake.\n```SELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u0026gt; 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u0026gt; '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u0026gt; 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u0026gt; 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u0026gt; 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery```\n",
+    "ts": "1797392746.956519",
+    "thread_ts": "1797392746.956519",
+    "reply_count": 1,
+    "reply_users": [
+      "U0BEF84EZ6V"
+    ],
+    "replies": [
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797396920.322659"
+      }
+    ],
+    "latest_reply": "1797396920.322659",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U0BEF84EZ6V",
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "kR2AN",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nWhat is the use of this query,\nIt is running from Olake.\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "SELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u003e 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u003e '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u003e 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u003e 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u003e 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery"
+              }
+            ],
+            "border": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 1
+  },
+  {
+    "client_msg_id": "8b0aa1d0-266c-4f8f-8da8-296feed184c4",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e\nThis query is part of OLake’s backfill planning. It only finds where each chunk starts and ends. It does not copy any data.\nBefore the first full load, OLake splits the table into chunks of about 2 GB. Then it can read them in parallel and resume a failed load from where it stopped.\nThe query runs only during this planning step: table size ÷ 2 GB. It stops before the data copy begins. In CDC or incremental mode it does not run again after the first load.",
+    "ts": "1797396920.322659",
+    "thread_ts": "1797392746.956519",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "q702/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": "\nThis query is part of OLake’s backfill planning. It only finds where each chunk starts and ends. It does not copy any data.\nBefore the first full load, OLake splits the table into chunks of about 2 GB. Then it can read them in parallel and resume a failed load from where it stopped.\nThe query runs only during this planning step: table size ÷ 2 GB. It stops before the data copy begins. In CDC or incremental mode it does not run again after the first load."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "066f915c-4f04-44f0-b2f3-3dba9fe0fed4",
+    "type": "message",
+    "user": "U08S5BR47GA",
+    "text": "Hi \u003c@U0BTUQGHDDF\u003e,\n\nWe have identified a few possible ways to correct the existing data. you can go through these, and let us know which approach works best for you Also, could you confirm which upsert type you are currently using?, with interactive elements",
+    "ts": "1797403417.826539",
+    "thread_ts": "1797318085.995019",
+    "edited": {
+      "user": "U08S5BR47GA",
+      "ts": "1797403479.000000"
+    },
+    "parent_user_id": "U0BTUQGHDDF",
+    "files": [
+      {
+        "id": "F0CTWLKLY1W",
+        "created": 1797403123,
+        "timestamp": 1797403123,
+        "name": "image.png",
+        "title": "image.png",
+        "mimetype": "image/png",
+        "image_exif_rotation": 0,
+        "filetype": "png",
+        "pretty_type": "PNG",
+        "user": "U08S5BR47GA",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 29866,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CTWLKLY1W/image.png",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CTWLKLY1W/download/image.png",
+        "original_h": 166,
+        "original_w": 800,
+        "thumb_64": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_64.png",
+        "thumb_80": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_80.png",
+        "thumb_160": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_160.png",
+        "thumb_360": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_360.png",
+        "thumb_360_gif": "",
+        "thumb_360_w": 360,
+        "thumb_360_h": 75,
+        "thumb_480": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_480.png",
+        "thumb_480_w": 480,
+        "thumb_480_h": 100,
+        "thumb_720": "https://files.slack.com/files-tmb/T0820LGJGRF-F0CTWLKLY1W-c01748e25a/image_720.png",
+        "thumb_720_w": 720,
+        "thumb_720_h": 149,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CTWLKLY1W/image.png",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CTWLKLY1W-0ce224de1f",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "zoq8p",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ",\n\nWe have identified a few possible ways to correct the existing data. you can go through these, and let us know which approach works best for you"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "block_id": "U0IBm",
+        "rows": [
+          [
+            {
+              "type": "raw_text",
+              "text": "Option"
+            },
+            {
+              "type": "raw_text",
+              "text": "What to do"
+            },
+            {
+              "type": "raw_text",
+              "text": "Downtime"
+            },
+            {
+              "type": "raw_text",
+              "text": "Cost"
+            },
+            {
+              "type": "raw_text",
+              "text": "Data history"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "1. Spark repair in place"
+            },
+            {
+              "type": "raw_text",
+              "text": "Pause the job. A Spark script finds the rows written by CDC before the fix and adds 5h30m to theirTIMESTAMP columns in the existing tables. Then resume the job; it continues CDC from where it stopped."
+            },
+            {
+              "type": "raw_text",
+              "text": "A few minutes per job"
+            },
+            {
+              "type": "raw_text",
+              "text": "Low: no backfill. Only the files that contain bad rows are rewritten."
+            },
+            {
+              "type": "raw_text",
+              "text": "Fully kept"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "2. New job, then swap tables"
+            },
+            {
+              "type": "raw_text",
+              "text": "Create a new job writing to a new database and let it catch up. Pause both jobs. A script renames the old tables to\u003cdb\u003e_old, moves the new tables to the original names, and points the new job at the original database. Then delete the old job and resume the new one."
+            },
+            {
+              "type": "raw_text",
+              "text": "None: old tables stay queryable during the backfill"
+            },
+            {
+              "type": "raw_text",
+              "text": "High: full backfill, plus double storage until the \u003cdb\u003e_old tables are dropped"
+            },
+            {
+              "type": "raw_text",
+              "text": "History from before the swap stays only in \u003cdb\u003e_old"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "3. Clear destination and resync"
+            },
+            {
+              "type": "raw_text",
+              "text": "In the OLake UI, clear the job's destination and run a full sync."
+            },
+            {
+              "type": "raw_text",
+              "text": "Tables are empty until the backfill finishes"
+            },
+            {
+              "type": "raw_text",
+              "text": "High: full backfill"
+            },
+            {
+              "type": "raw_text",
+              "text": "Change history and soft-deleted rows are lost"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "rich_text",
+        "block_id": "Cz4kv",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Also, could you confirm which upsert type you are currently using?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-05-12/8889399667842_330540a748c61e115e93_72.png",
+      "first_name": "Vaibhav",
+      "real_name": "Vaibhav Verma",
+      "display_name": "Vaibhav Verma",
+      "team": "T0820LGJGRF",
+      "name": "vaibhav",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4feaee98-ca5d-4299-bf6a-1bde14a00532",
+    "type": "message",
+    "user": "U0A6088AMM3",
+    "text": "\u003c@U0BEF84EZ6V\u003e Thanks!",
+    "ts": "1797404799.594889",
+    "thread_ts": "1797334967.042049",
+    "edited": {
+      "user": "U0A6088AMM3",
+      "ts": "1797404810.000000"
+    },
+    "parent_user_id": "U0A6088AMM3",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "tLLzb",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BEF84EZ6V"
+              },
+              {
+                "type": "text",
+                "text": " Thanks!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-30/10205672920838_9348da909b29f70dd9f5_72.png",
+      "first_name": "Avinash",
+      "real_name": "Avinash Kumar 2",
+      "display_name": "Avinash Kumar 2",
+      "team": "T0820LGJGRF",
+      "name": "avinash.kumar2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
