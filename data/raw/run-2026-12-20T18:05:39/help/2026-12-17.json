@@ -1,0 +1,758 @@
+[
+  {
+    "client_msg_id": "1688d11b-73ab-46cb-996c-733ba39d6613",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nGot this message from my DBA, when an olake job was running to this DB.\nWhat is this query doing?\n```the below mentioned query is long running on the server causing high disk usage. Kindly look into this. Please find the current disk status below.\n\n/dev/nvme2n1 1.5T 1.4T 112G 93% /mysqldata\n\nID\t: 361182775\nUSER\t: gcpmigration\nHOST\t: 10.120.4.107:32992\nDB\t: ceincentive\nCOMMAND\t: Execute\nTIME\t: 1106\nSTATE\t: Creating sort index\nINFO\tSELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u0026gt; 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u0026gt; '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u0026gt; 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u0026gt; 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u0026gt; 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery```",
+    "ts": "1797569946.654369",
+    "thread_ts": "1797569946.654369",
+    "reply_count": 7,
+    "reply_users": [
+      "U082APQJZNC",
+      "U0BEF84EZ6V",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U082APQJZNC",
+        "ts": "1797570079.691259"
+      },
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797571352.109279"
+      },
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797571657.851399"
+      },
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797573590.634859"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797577573.709439"
+      },
+      {
+        "user": "U0BEF84EZ6V",
+        "ts": "1797590149.523829"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797597208.754329"
+      }
+    ],
+    "latest_reply": "1797597208.754329",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0BEF84EZ6V"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "FBQGu",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nGot this message from my DBA, when an olake job was running to this DB.\nWhat is this query doing?\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "the below mentioned query is long running on the server causing high disk usage. Kindly look into this. Please find the current disk status below.\n\n/dev/nvme2n1 1.5T 1.4T 112G 93% /mysqldata\n\nID\t: 361182775\nUSER\t: gcpmigration\nHOST\t: 10.120.4.107:32992\nDB\t: ceincentive\nCOMMAND\t: Execute\nTIME\t: 1106\nSTATE\t: Creating sort index\nINFO\tSELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u003e 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u003e '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u003e 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u003e 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u003e 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery"
+              }
+            ],
+            "border": 0
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 3
+  },
+  {
+    "client_msg_id": "fbae0c1a-403b-49bf-bd92-0e013d65e70c",
+    "type": "message",
+    "user": "U082APQJZNC",
+    "text": "\u003c@U0BCLRYDUQK\u003e \u003c@U0BEF84EZ6V\u003e we need to check it slightly urgently as this might hamper the disk usage for the specified DB",
+    "ts": "1797570079.691259",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "31+Zp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BEF84EZ6V"
+              },
+              {
+                "type": "text",
+                "text": " we need to check it slightly urgently as this might hamper the disk usage for the specified DB"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2024-11-20/8041478224599_fd6b11e4cda793c78c1f_72.jpg",
+      "first_name": "shubham",
+      "real_name": "shubham",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "shubham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "0d464f8b-51e8-4f16-9976-cc8bb4ffc815",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e  We’re looking into this.\nCould you please stop the OLake job for now. It is in the backfill (initial full load) planning step, where it splits the table si_store_staff_points_datewise into chunks.\nIt is read-only, so no data loss, and the temp files are freed when it ends.",
+    "ts": "1797571352.109279",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U0BTUQGHDDF"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "KEpz/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": "  We’re looking into this.\nCould you please stop the OLake job for now. It is in the backfill (initial full load) planning step, where it splits the table si_store_staff_points_datewise into chunks.\nIt is read-only, so no data loss, and the temp files are freed when it ends."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "7bb1b6a4-96a7-40ab-b745-4eb4f38f88db",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e Could you please share the logs",
+    "ts": "1797571657.851399",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Vgz2F",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " Could you please share the logs"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "55b439bc-772c-4b54-b815-671bd7fce12d",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "Your DBA can safely kill query 361182775.\n```KILL QUERY 361182775;```\nCould you ask your DBA to run these queries and share the output:\n```SHOW CREATE TABLE ceincentive.si_store_staff_points_datewise;\nSELECT @@version, @@tmpdir, @@sort_buffer_size;\nSELECT TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH\nFROM INFORMATION_SCHEMA.TABLES\nWHERE TABLE_SCHEMA = 'ceincentive'\n  AND TABLE_NAME = 'si_store_staff_points_datewise';```",
+    "ts": "1797573590.634859",
+    "thread_ts": "1797569946.654369",
+    "edited": {
+      "user": "U0BEF84EZ6V",
+      "ts": "1797573776.000000"
+    },
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "zyg1R",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Your DBA can safely kill query 361182775.\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "KILL QUERY 361182775;"
+              }
+            ],
+            "border": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Could you ask your DBA to run these queries and share the output:\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "SHOW CREATE TABLE ceincentive.si_store_staff_points_datewise;\nSELECT @@version, @@tmpdir, @@sort_buffer_size;\nSELECT TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH\nFROM INFORMATION_SCHEMA.TABLES\nWHERE TABLE_SCHEMA = 'ceincentive'\n  AND TABLE_NAME = 'si_store_staff_points_datewise';"
+              }
+            ],
+            "border": 0
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "01d7bbb4-f442-4aae-9093-4e57f8ea8f05",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Database changed\nMariaDB [ceincentive]\u0026gt; SHOW CREATE TABLE ceincentive.si_store_staff_points_datewise;\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n| Table                          | Create Table                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n| si_store_staff_points_datewise | CREATE TABLE `si_store_staff_points_datewise` (\n`month` date NOT NULL DEFAULT date_format(`date`,‘%Y-%m-01’),\n`date` date NOT NULL,\n`store_code` varchar(255) NOT NULL,\n`oracle_id` varchar(255) NOT NULL,\n`formation_status` varchar(255) NOT NULL,\n`transation_type` varchar(255) NOT NULL,\n`role` varchar(255) NOT NULL,\n`transactions` decimal(10,2) NOT NULL,\n`points_per_transaction` decimal(10,2) NOT NULL,\n`points` decimal(10,2) NOT NULL,\n`transaction_type_sort` decimal(10,2) DEFAULT NULL,\nPRIMARY KEY (`month`,`date`,`store_code`,`oracle_id`,`formation_status`,`transation_type`,`role`),\nKEY `date` (`date`),\nKEY `store_code` (`store_code`),\nKEY `oracle_id` (`oracle_id`),\nKEY `formation_status` (`formation_status`),\nKEY `transation_type` (`transation_type`),\nKEY `role` (`role`)\n) ENGINE=InnoDB DEFAULT CHARSET=latin1 |\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n1 row in set (0.005 sec)\n\nMariaDB [ceincentive]\u0026gt; SELECT @@version, @@tmpdir, @@sort_buffer_size;\n+---------------------+---------------------+--------------------+\n| @@version           | @@tmpdir            | @@sort_buffer_size |\n+---------------------+---------------------+--------------------+\n| 10.2.24-MariaDB-log | /mysqldata/mysqltmp |            2097152 |\n+---------------------+---------------------+--------------------+\n1 row in set (0.003 sec)\n\nMariaDB [ceincentive]\u0026gt; SELECT TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH\n-\u0026gt; FROM INFORMATION_SCHEMA.TABLES\n-\u0026gt; WHERE TABLE_SCHEMA = ‘ceincentive’\n-\u0026gt;   AND TABLE_NAME = ‘si_store_staff_points_datewise’;\n+------------+-------------+--------------+\n| TABLE_ROWS | DATA_LENGTH | INDEX_LENGTH |\n+------------+-------------+--------------+\n|    6149516 |  1582284800 |   4703862784 |\n+------------+-------------+--------------+\n1 row in set (0.005 sec)\n\nMariaDB [ceincentive]\u0026gt;",
+    "ts": "1797577573.709439",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U0A9LUUNP43",
+          "U0BEF84EZ6V"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Tb5pb",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Database changed\nMariaDB [ceincentive]\u003e SHOW CREATE TABLE ceincentive.si_store_staff_points_datewise;\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n| Table                          | Create Table                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n| si_store_staff_points_datewise | CREATE TABLE "
+              },
+              {
+                "type": "text",
+                "text": "si_store_staff_points_datewise",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " (\n"
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " date NOT NULL DEFAULT date_format("
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ",‘%Y-%m-01’),\n"
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " date NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " varchar(255) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " varchar(255) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " varchar(255) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " varchar(255) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " varchar(255) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "transactions",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " decimal(10,2) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "points_per_transaction",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " decimal(10,2) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "points",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " decimal(10,2) NOT NULL,\n"
+              },
+              {
+                "type": "text",
+                "text": "transaction_type_sort",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " decimal(10,2) DEFAULT NULL,\nPRIMARY KEY ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ","
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "),\nKEY "
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": ")\n) ENGINE=InnoDB DEFAULT CHARSET=latin1 |\n+--------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+\n1 row in set (0.005 sec)\n\nMariaDB [ceincentive]\u003e SELECT @@version, @@tmpdir, @@sort_buffer_size;\n+---------------------+---------------------+--------------------+\n| @@version           | @@tmpdir            | @@sort_buffer_size |\n+---------------------+---------------------+--------------------+\n| 10.2.24-MariaDB-log | /mysqldata/mysqltmp |            2097152 |\n+---------------------+---------------------+--------------------+\n1 row in set (0.003 sec)\n\nMariaDB [ceincentive]\u003e SELECT TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH\n-\u003e FROM INFORMATION_SCHEMA.TABLES\n-\u003e WHERE TABLE_SCHEMA = ‘ceincentive’\n-\u003e   AND TABLE_NAME = ‘si_store_staff_points_datewise’;\n+------------+-------------+--------------+\n| TABLE_ROWS | DATA_LENGTH | INDEX_LENGTH |\n+------------+-------------+--------------+\n|    6149516 |  1582284800 |   4703862784 |\n+------------+-------------+--------------+\n1 row in set (0.005 sec)\n\nMariaDB [ceincentive]\u003e"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
