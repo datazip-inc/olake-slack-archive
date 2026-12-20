@@ -1,0 +1,556 @@
+[
+  {
+    "client_msg_id": "8c295d17-8600-4427-8a11-34709ea57cd3",
+    "type": "message",
+    "user": "U0BEF84EZ6V",
+    "text": "\u003c@U0BTUQGHDDF\u003e We’ve found the cause. Olake was planning the backfill chunks without following your primary key’s column order, so the DB couldn’t read the rows straight from the index and had to sort them on disk. We’re changing the chunking to follow the primary key order, which removes that sort. The fix will be released in patch, and we’ll let you know as soon as it’s available.",
+    "ts": "1797590149.523829",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "8FZNx",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " We’ve found the cause. Olake was planning the backfill chunks without following your primary key’s column order, so the DB couldn’t read the rows straight from the index and had to sort them on disk. We’re changing the chunking to follow the primary key order, which removes that sort. The fix will be released in patch, and we’ll let you know as soon as it’s available."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/ebae32d385af92fe09eb8d12879c6a25.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0013-72.png",
+      "first_name": "sahitya",
+      "real_name": "sahitya",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "sahitya",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "B29969A3-4386-428C-93EB-91600886CA37",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Okay",
+    "ts": "1797597208.754329",
+    "thread_ts": "1797569946.654369",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "HMYXF",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Okay"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "fe3c8d05-b395-4b4b-9469-8b8735f3f96d",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nWhat does this available_streams.json file store??\nIt has taken up 20 GB of storage.",
+    "ts": "1797662785.470079",
+    "thread_ts": "1797662785.470079",
+    "reply_count": 7,
+    "reply_users": [
+      "U0BCLRYDUQK",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797662836.620869"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797662845.863669"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797662868.242769"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1797662874.327349"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797662875.065489"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797666012.159969"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1797666098.200579"
+      }
+    ],
+    "latest_reply": "1797666098.200579",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "EM21a",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nWhat does this available_streams.json file store??\nIt has taken up 20 GB of storage."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "46A86C0B-151A-462B-B598-6CB72F3AE576",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BTUQGHDDF\u003e it stores your tables that have been selected for sync",
+    "ts": "1797662836.620869",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "kx1dQ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " it stores your tables that have been selected for sync"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "60ED24AF-AC91-4203-A67D-ED4AAE15B73E",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "It should not grow to this much size",
+    "ts": "1797662845.863669",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "gNuDQ",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "It should not grow to this much size"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "E39113A5-B9FF-4A13-8E2D-FE28FC057437",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Can you share first \u003ctel:500-1000|500-1000\u003e lines of that file?",
+    "ts": "1797662868.242769",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "gOS9e",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Can you share first "
+              },
+              {
+                "type": "link",
+                "url": "tel:500-1000",
+                "text": "500-1000"
+              },
+              {
+                "type": "text",
+                "text": " lines of that file?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cd559f5c-795d-4955-999d-c90f6ecd4628",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Sure",
+    "ts": "1797662874.327349",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "3dmZ7",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Sure"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "80123DC4-BC5A-458B-91A8-D2E32752BF73",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "And end lines as well",
+    "ts": "1797662875.065489",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "+Gat1",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "And end lines as well"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "774c355f-dfd4-42b5-900f-89ca94903905",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Also is this space of all the available_streams.json files combined in the worker or for a single file?",
+    "ts": "1797666012.159969",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "5YK2m",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Also is this space of all the available_streams.json files combined in the worker or for a single file?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c3e39cbf-f687-42df-85d5-457d43c3e33f",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "please run this in the `/data/olake-jobs` inside the `olake-workers` pod (Helm), and send us the output:\n```find . -name 'available_streams.json' -exec ls -l {} + | awk '{split($9,p,\"/\"); k=p[2]; if (length(k)==64) k=\"sync run\"; else sub(/-./,\"\",k); if (k==\"sync\") k=\"clear\"; n[k]++; s[k]+=$5; if ($5\u0026gt;m) m=$5} END {for (k in n) printf \"%-12s %6d copies %8.2f GB\\n\", k, n[k], s[k]/1e9; printf \"largest copy: %.1f MB\\n\", m/1e6}'```",
+    "ts": "1797666098.200579",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "zQjkz",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "please run this in the "
+              },
+              {
+                "type": "text",
+                "text": "/data/olake-jobs",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " inside the "
+              },
+              {
+                "type": "text",
+                "text": "olake-workers",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " pod (Helm), and send us the output:\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_preformatted",
+            "elements": [
+              {
+                "type": "text",
+                "text": "find . -name 'available_streams.json' -exec ls -l {} + | awk '{split($9,p,\"/\"); k=p[2]; if (length(k)==64) k=\"sync run\"; else sub(/-./,\"\",k); if (k==\"sync\") k=\"clear\"; n[k]++; s[k]+=$5; if ($5\u003em) m=$5} END {for (k in n) printf \"%-12s %6d copies %8.2f GB\\n\", k, n[k], s[k]/1e9; printf \"largest copy: %.1f MB\\n\", m/1e6}'"
+              }
+            ],
+            "border": 0
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
