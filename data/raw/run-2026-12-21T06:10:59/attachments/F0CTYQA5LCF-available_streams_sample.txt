@@ -1,0 +1,1003 @@
+FIRST 500 LINES
+{
+  "streams": [
+    {
+      "stream": {
+        "name": "Arch_data_Details",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "High_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "high_id"
+            },
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "Process_DT": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "process_dt"
+            },
+            "Table_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "table_name"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            }
+          }
+        },
+        "destination_table": "arch_data_details",
+        "selectable_columns": [
+          "High_id",
+          "Process_DT",
+          "Table_name",
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "strict_cdc",
+          "full_refresh",
+          "incremental",
+          "cdc"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_cursor_fields": [
+          "High_id",
+          "Process_DT",
+          "Table_name"
+        ],
+        "default_stream_properties": {
+          "append_mode": false,
+          "update_type": "eq",
+          "normalization": true
+        },
+        "source_defined_primary_key": []
+      }
+    },
+    {
+      "stream": {
+        "name": "Arch_downloadable_link_purchased",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "order_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "order_id"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "created_at": {
+              "type": [
+                "timestamp"
+              ],
+              "destination_column_name": "created_at"
+            },
+            "updated_at": {
+              "type": [
+                "timestamp"
+              ],
+              "destination_column_name": "updated_at"
+            },
+            "customer_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "customer_id"
+            },
+            "product_sku": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "product_sku"
+            },
+            "product_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "product_name"
+            },
+            "purchased_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "purchased_id"
+            },
+            "order_item_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "order_item_id"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "link_section_title": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_section_title"
+            },
+            "order_increment_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "order_increment_id"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            }
+          }
+        },
+        "destination_table": "arch_downloadable_link_purchased",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "created_at",
+          "customer_id",
+          "link_section_title",
+          "order_id",
+          "order_increment_id",
+          "order_item_id",
+          "product_name",
+          "product_sku",
+          "purchased_id",
+          "updated_at"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "strict_cdc",
+          "full_refresh",
+          "incremental",
+          "cdc"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_cursor_fields": [
+          "created_at",
+          "customer_id",
+          "link_section_title",
+          "order_id",
+          "order_increment_id",
+          "order_item_id",
+          "product_name",
+          "product_sku",
+          "purchased_id",
+          "updated_at"
+        ],
+        "default_stream_properties": {
+          "append_mode": false,
+          "update_type": "eq",
+          "normalization": true
+        },
+        "source_defined_primary_key": [
+          "purchased_id"
+        ]
+      }
+    },
+    {
+      "stream": {
+        "name": "Arch_downloadable_link_purchased_item",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "status": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "status"
+            },
+            "item_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "item_id"
+            },
+            "link_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "link_id"
+            },
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "link_url": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_url"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "link_file": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_file"
+            },
+            "link_hash": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_hash"
+            },
+            "link_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_type"
+            },
+            "created_at": {
+              "type": [
+                "timestamp"
+              ],
+              "destination_column_name": "created_at"
+            },
+            "link_title": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "link_title"
+            },
+            "product_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "product_id"
+            },
+            "updated_at": {
+              "type": [
+                "timestamp"
+              ],
+              "destination_column_name": "updated_at"
+            },
+            "is_shareable": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "is_shareable"
+            },
+            "purchased_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "purchased_id"
+            },
+            "order_item_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "order_item_id"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            },
+            "number_of_downloads_used": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "number_of_downloads_used"
+            },
+            "number_of_downloads_bought": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "number_of_downloads_bought"
+            }
+          }
+        },
+        "destination_table": "arch_downloadable_link_purchased_item",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "created_at",
+          "is_shareable",
+          "item_id",
+          "link_file",
+          "link_hash",
+          "link_id",
+          "link_title",
+          "link_type",
+          "link_url",
+          "number_of_downloads_bought",
+          "number_of_downloads_used",
+          "order_item_id",
+          "product_id",
+          "purchased_id",
+          "status",
+          "updated_at"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "incremental",
+          "cdc",
+          "strict_cdc",
+          "full_refresh"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+
+LAST 500 LINES
+      "stream": {
+        "name": "xmlconnect_history",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "code": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "code"
+            },
+            "name": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "name"
+            },
+            "title": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "title"
+            },
+            "params": {
+              "type": [
+                "binary",
+                "null"
+              ],
+              "destination_column_name": "params"
+            },
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "store_id": {
+              "type": [
+                "integer_small",
+                "null"
+              ],
+              "destination_column_name": "store_id"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "created_at": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "created_at"
+            },
+            "history_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "history_id"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "activation_key": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "activation_key"
+            },
+            "application_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "application_id"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            }
+          }
+        },
+        "destination_table": "xmlconnect_history",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "activation_key",
+          "application_id",
+          "code",
+          "created_at",
+          "history_id",
+          "name",
+          "params",
+          "store_id",
+          "title"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "full_refresh",
+          "incremental",
+          "cdc",
+          "strict_cdc"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_cursor_fields": [
+          "activation_key",
+          "application_id",
+          "code",
+          "created_at",
+          "history_id",
+          "name",
+          "params",
+          "store_id",
+          "title"
+        ],
+        "default_stream_properties": {
+          "append_mode": false,
+          "update_type": "eq",
+          "normalization": true
+        },
+        "source_defined_primary_key": [
+          "history_id"
+        ]
+      }
+    },
+    {
+      "stream": {
+        "name": "xmlconnect_notification_template",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "name": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "name"
+            },
+            "content": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "content"
+            },
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "created_at": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "created_at"
+            },
+            "push_title": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "push_title"
+            },
+            "modified_at": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "modified_at"
+            },
+            "template_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "template_id"
+            },
+            "message_title": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "message_title"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "application_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "application_id"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            }
+          }
+        },
+        "destination_table": "xmlconnect_notification_template",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "application_id",
+          "content",
+          "created_at",
+          "message_title",
+          "modified_at",
+          "name",
+          "push_title",
+          "template_id"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "strict_cdc",
+          "full_refresh",
+          "incremental",
+          "cdc"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_cursor_fields": [
+          "application_id",
+          "content",
+          "created_at",
+          "message_title",
+          "modified_at",
+          "name",
+          "push_title",
+          "template_id"
+        ],
+        "default_stream_properties": {
+          "append_mode": false,
+          "update_type": "eq",
+          "normalization": true
+        },
+        "source_defined_primary_key": [
+          "template_id"
+        ]
+      }
+    },
+    {
+      "stream": {
+        "name": "xmlconnect_queue",
+        "namespace": "3Sep",
+        "sync_mode": "cdc",
+        "type_schema": {
+          "properties": {
+            "type": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "type"
+            },
+            "status": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "status"
+            },
+            "content": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "content"
+            },
+            "_op_type": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_op_type"
+            },
+            "queue_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "queue_id"
+            },
+            "_olake_id": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_id"
+            },
+            "exec_time": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "exec_time"
+            },
+            "push_title": {
+              "type": [
+                "string"
+              ],
+              "destination_column_name": "push_title"
+            },
+            "create_time": {
+              "type": [
+                "null",
+                "timestamp"
+              ],
+              "destination_column_name": "create_time"
+            },
+            "template_id": {
+              "type": [
+                "integer_small"
+              ],
+              "destination_column_name": "template_id"
+            },
+            "message_title": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "destination_column_name": "message_title"
+            },
+            "_cdc_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_timestamp"
+            },
+            "_olake_timestamp": {
+              "type": [
+                "null",
+                "timestamp_micro"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_olake_timestamp"
+            },
+            "_cdc_binlog_file_pos": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_pos"
+            },
+            "_cdc_binlog_file_name": {
+              "type": [
+                "null",
+                "string"
+              ],
+              "olake_column": true,
+              "destination_column_name": "_cdc_binlog_file_name"
+            }
+          }
+        },
+        "destination_table": "xmlconnect_queue",
+        "selectable_columns": [
+          "_cdc_binlog_file_name",
+          "_cdc_binlog_file_pos",
+          "_cdc_timestamp",
+          "_olake_id",
+          "_olake_timestamp",
+          "_op_type",
+          "content",
+          "create_time",
+          "exec_time",
+          "message_title",
+          "push_title",
+          "queue_id",
+          "status",
+          "template_id",
+          "type"
+        ],
+        "destination_database": "3_sep:3sep",
+        "supported_sync_modes": [
+          "cdc",
+          "strict_cdc",
+          "full_refresh",
+          "incremental"
+        ],
+        "available_write_modes": [
+          "append",
+          "upsert"
+        ],
+        "available_update_types": [
+          "eq",
+          "pos",
+          "dv"
+        ],
+        "available_cursor_fields": [
+          "content",
+          "create_time",
+          "exec_time",
+          "message_title",
+          "push_title",
+          "queue_id",
+          "status",
+          "template_id",
+          "type"
+        ],
+        "default_stream_properties": {
+          "append_mode": false,
+          "update_type": "eq",
+          "normalization": true
+        },
+        "source_defined_primary_key": [
+          "queue_id"
+        ]
+      }
+    }
+  ]
+}
