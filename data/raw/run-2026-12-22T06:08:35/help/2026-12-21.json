@@ -1,0 +1,121 @@
+[
+  {
+    "client_msg_id": "e2b33afc-b5d2-4e6a-a199-6bba71f4f5f6",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "`LOG_RETENTION_PERIOD` is currently unset in our worker pod. We have a custom cleanup CronJob running every six hours that removes successful sync directories after four days.\nOnly 0.29 GB of `available_streams.json` files are older than four days, and none are older than 30 days. We also found no built-in log cleaner messages in the last 72 hours.\nWe require at least four days of logs. Is there a supported way to remove redundant configuration files after a successful sync while retaining the logs? This would significantly reduce our storage usage.",
+    "ts": "1797840349.900829",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "+1",
+        "count": 1,
+        "users": [
+          "U0BCLRYDUQK"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "cA/n7",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "LOG_RETENTION_PERIOD",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " is currently unset in our worker pod. We have a custom cleanup CronJob running every six hours that removes successful sync directories after four days.\nOnly 0.29 GB of "
+              },
+              {
+                "type": "text",
+                "text": "available_streams.json",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " files are older than four days, and none are older than 30 days. We also found no built-in log cleaner messages in the last 72 hours.\nWe require at least four days of logs. Is there a supported way to remove redundant configuration files after a successful sync while retaining the logs? This would significantly reduce our storage usage."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "8E00EF87-C0AF-4F2A-A8D6-C946DF588C4E",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Let me check",
+    "ts": "1797840418.055599",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "FGt2r",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Let me check"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
