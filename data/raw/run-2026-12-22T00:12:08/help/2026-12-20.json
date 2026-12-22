@@ -1,0 +1,193 @@
+[
+  {
+    "client_msg_id": "dd928870-481c-476d-8069-952bdd9aed9f",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "anant_sharan@data-analytics:~$ kubectl -n olake exec -i deploy/olake-workers -c olake-workers -- sh \u0026lt;\u0026lt;‘SH’\ncd /data/olake-jobs || exit 1\nfind . -name ‘available_streams.json’ -exec ls -l {} + | awk ‘{split($9,p,“/”); k=p[2]; if (length(k)==64) k=“sync run”; else sub(/-./,“”,k); if (k==“sync”) k=“clear”; n[k]++; s[k]+=$5; if ($5\u0026gt;m) m=$5} END {for (k in n) printf “%-12s %6d copies %8.2f GB\\n”, k, n[k], s[k]/1e9; printf “largest copy: %.1f MB\\n”, m/1e6}’\nSH\nsync23-93-1797765612      1 copies     0.00 GB\ndiscoveratalog-123-c5f7bac1d78aede0d13b1e8f5a60d8f6      1 copies     0.00 GB\ndiscoveratalog-123-3dca4dd394c283be6492a8e39d0e346a      1 copies     0.00 GB\ndiscoveratalog-123-f26f3c423ede8c0e87e0c32cf30cf15c      1 copies     0.00 GB\ndiscoveratalog-123-769a36457a30af9d0344e9585efb9308      1 copies     0.00 GB\ndiscoveratalog-123-3b516bd5584cb7256dcdc89ab0435eab      1 copies     0.00 GB\ndiscoveratalog-123-6fda0e57a3dd30a0e189af3b6c799741      1 copies     0.00 GB\nsync23-93-1797685597      1 copies     0.00 GB\nsync23-93-1797507220      1 copies     0.00 GB\nsync run      74786 copies    27.04 GB\ndiscoveratalog-123-0c0cccd16842c145112a64dea4ca0d21      1 copies     0.00 GB\ndiscoveratalog-123-3e72138cb8ec357c31c429b6474fc750      1 copies     0.00 GB\nsync23-93-1797826044      1 copies     0.00 GB\nsync23-82-1797393946      1 copies     0.00 GB\ndiscoveratalog-123-fb2b46ca1b5d4321366f6a02cbb68a34      1 copies     0.00 GB\nsync23-16-1797476172      1 copies     0.00 GB\ndiscoveratalog-123-8201dda9973669e87874de42d5e6b04d      1 copies     0.00 GB\ndiscoveratalog-123-7a46803d10df31c11c877335da6a3d22      1 copies     0.00 GB\ndiscoveratalog-123-7dc5391f94c07141a73b751858a69b41      1 copies     0.00 GB\ndiscoveratalog-123-f1a287899c8d2ff07d453fd1f182ac26      1 copies     0.00 GB\ndiscoveratalog-123-3e9d02e444e50775f961c6b9d3dbed1d      1 copies     0.00 GB\nsync23-91-1797415331      1 copies     0.00 GB\ndiscoveratalog-123-03db737744ef6ae54d0e6d7e425df629      1 copies     0.00 GB\ndiscoveratalog-123-1846952204b6c6fe1249bdd7816711bc      1 copies     0.00 GB\ndiscoveratalog-123-973e8e6b5f679f27864c5a3db902557e      1 copies     0.00 GB\ndiscoveratalog-123-cac3530f64606d5d3f91df3ee66c27e8      1 copies     0.00 GB\nsync23-93-1797572081      1 copies     0.00 GB\ndiscoveratalog-123-a78b324129e0d2748862644455f9cbc2      1 copies     0.00 GB\nsync23-82-1797397725      1 copies     0.00 GB\nsync23-91-1797414476      1 copies     0.00 GB\ndiscoveratalog-123-7b0be9775cb6668fa51e9810303b3327      1 copies     0.00 GB\ndiscoveratalog-123-8da8a2ed670c9cc1ee3a273077beef5d      1 copies     0.00 GB\ndiscoveratalog-123-7c05b7b61c390040abbde1ee4efedc09      1 copies     0.00 GB\ndiscoveratalog-123-cdd3b6609414da2e1b17ab328d10f0c5      1 copies     0.00 GB\ndiscoveratalog-123-e1ff67e8ec8c0c24e7025a6f4c0b4a00      1 copies     0.00 GB\ndiscoveratalog-123-f2ecb777dc6c26fc9fcc08146523aaac      1 copies     0.00 GB\ndiscoveratalog-123-fda92b46224785fc62475c2eb6aa6acb      1 copies     0.00 GB\ndiscoveratalog-123-1bb22ea180abe2812cd54763da6d3579      1 copies     0.00 GB\nlargest copy: 2.3 MB",
+    "ts": "1797829593.633889",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "files": [
+      {
+        "id": "F0CTYQA5LCF",
+        "created": 1797829005,
+        "timestamp": 1797829005,
+        "name": "available_streams_sample.txt",
+        "title": "available_streams_sample.txt",
+        "mimetype": "text/plain",
+        "image_exif_rotation": 0,
+        "filetype": "text",
+        "pretty_type": "Plain Text",
+        "user": "U0BTUQGHDDF",
+        "mode": "snippet",
+        "editable": true,
+        "is_external": false,
+        "external_type": "",
+        "size": 26918,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CTYQA5LCF/available_streams_sample.txt",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CTYQA5LCF/download/available_streams_sample.txt",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CTYQA5LCF/available_streams_sample.txt",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CTYQA5LCF-9f9186bedc",
+        "edit_link": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CTYQA5LCF/available_streams_sample.txt/edit",
+        "preview": "FIRST 500 LINES\n{\n  \"streams\": [\n    {\n      \"stream\": {",
+        "preview_highlight": "\u003cdiv class=\"CodeMirror cm-s-default CodeMirrorServer\"\u003e\n\u003cdiv class=\"CodeMirror-code\"\u003e\n\u003cdiv\u003e\u003cpre\u003eFIRST 500 LINES\u003c/pre\u003e\u003c/div\u003e\n\u003cdiv\u003e\u003cpre\u003e{\u003c/pre\u003e\u003c/div\u003e\n\u003cdiv\u003e\u003cpre\u003e  \u0026quot;streams\u0026quot;: [\u003c/pre\u003e\u003c/div\u003e\n\u003cdiv\u003e\u003cpre\u003e    {\u003c/pre\u003e\u003c/div\u003e\n\u003cdiv\u003e\u003cpre\u003e      \u0026quot;stream\u0026quot;: {\u003c/pre\u003e\u003c/div\u003e\n\u003c/div\u003e\n\u003c/div\u003e\n",
+        "lines": 1004,
+        "lines_more": 999,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Nhdl6",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "anant_sharan@data-analytics:~$ kubectl -n olake exec -i deploy/olake-workers -c olake-workers -- sh \u003c\u003c‘SH’\ncd /data/olake-jobs || exit 1\nfind . -name ‘available_streams.json’ -exec ls -l {} + | awk ‘{split($9,p,“/”); k=p[2]; if (length(k)==64) k=“sync run”; else sub(/-./,“”,k); if (k==“sync”) k=“clear”; n[k]++; s[k]+=$5; if ($5\u003em) m=$5} END {for (k in n) printf “%-12s %6d copies %8.2f GB\\n”, k, n[k], s[k]/1e9; printf “largest copy: %.1f MB\\n”, m/1e6}’\nSH\nsync23-93-1797765612      1 copies     0.00 GB\ndiscoveratalog-123-c5f7bac1d78aede0d13b1e8f5a60d8f6      1 copies     0.00 GB\ndiscoveratalog-123-3dca4dd394c283be6492a8e39d0e346a      1 copies     0.00 GB\ndiscoveratalog-123-f26f3c423ede8c0e87e0c32cf30cf15c      1 copies     0.00 GB\ndiscoveratalog-123-769a36457a30af9d0344e9585efb9308      1 copies     0.00 GB\ndiscoveratalog-123-3b516bd5584cb7256dcdc89ab0435eab      1 copies     0.00 GB\ndiscoveratalog-123-6fda0e57a3dd30a0e189af3b6c799741      1 copies     0.00 GB\nsync23-93-1797685597      1 copies     0.00 GB\nsync23-93-1797507220      1 copies     0.00 GB\nsync run      74786 copies    27.04 GB\ndiscoveratalog-123-0c0cccd16842c145112a64dea4ca0d21      1 copies     0.00 GB\ndiscoveratalog-123-3e72138cb8ec357c31c429b6474fc750      1 copies     0.00 GB\nsync23-93-1797826044      1 copies     0.00 GB\nsync23-82-1797393946      1 copies     0.00 GB\ndiscoveratalog-123-fb2b46ca1b5d4321366f6a02cbb68a34      1 copies     0.00 GB\nsync23-16-1797476172      1 copies     0.00 GB\ndiscoveratalog-123-8201dda9973669e87874de42d5e6b04d      1 copies     0.00 GB\ndiscoveratalog-123-7a46803d10df31c11c877335da6a3d22      1 copies     0.00 GB\ndiscoveratalog-123-7dc5391f94c07141a73b751858a69b41      1 copies     0.00 GB\ndiscoveratalog-123-f1a287899c8d2ff07d453fd1f182ac26      1 copies     0.00 GB\ndiscoveratalog-123-3e9d02e444e50775f961c6b9d3dbed1d      1 copies     0.00 GB\nsync23-91-1797415331      1 copies     0.00 GB\ndiscoveratalog-123-03db737744ef6ae54d0e6d7e425df629      1 copies     0.00 GB\ndiscoveratalog-123-1846952204b6c6fe1249bdd7816711bc      1 copies     0.00 GB\ndiscoveratalog-123-973e8e6b5f679f27864c5a3db902557e      1 copies     0.00 GB\ndiscoveratalog-123-cac3530f64606d5d3f91df3ee66c27e8      1 copies     0.00 GB\nsync23-93-1797572081      1 copies     0.00 GB\ndiscoveratalog-123-a78b324129e0d2748862644455f9cbc2      1 copies     0.00 GB\nsync23-82-1797397725      1 copies     0.00 GB\nsync23-91-1797414476      1 copies     0.00 GB\ndiscoveratalog-123-7b0be9775cb6668fa51e9810303b3327      1 copies     0.00 GB\ndiscoveratalog-123-8da8a2ed670c9cc1ee3a273077beef5d      1 copies     0.00 GB\ndiscoveratalog-123-7c05b7b61c390040abbde1ee4efedc09      1 copies     0.00 GB\ndiscoveratalog-123-cdd3b6609414da2e1b17ab328d10f0c5      1 copies     0.00 GB\ndiscoveratalog-123-e1ff67e8ec8c0c24e7025a6f4c0b4a00      1 copies     0.00 GB\ndiscoveratalog-123-f2ecb777dc6c26fc9fcc08146523aaac      1 copies     0.00 GB\ndiscoveratalog-123-fda92b46224785fc62475c2eb6aa6acb      1 copies     0.00 GB\ndiscoveratalog-123-1bb22ea180abe2812cd54763da6d3579      1 copies     0.00 GB\nlargest copy: 2.3 MB"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "204a02dd-32ae-439c-b5b3-81dea46008ed",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BTUQGHDDF\u003e this is due to the logs and files of each sync being saved which includes logs and config files\n\nTo reduce this you can reduce `LOG_RETENTION_PERIOD` in your helm deployment. The disk usage is expected to grow if you have huge number of syncs running.\n\nThe only issue is if the files that are older than your current `LOG_RETENTION_PERIOD` are not getting deleted can you check this once?",
+    "ts": "1797833842.127859",
+    "thread_ts": "1797662785.470079",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Vlt9N",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " this is due to the logs and files of each sync being saved which includes logs and config files\n\nTo reduce this you can reduce "
+              },
+              {
+                "type": "text",
+                "text": "LOG_RETENTION_PERIOD",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " in your helm deployment. The disk usage is expected to grow if you have huge number of syncs running.\n\nThe only issue is if the files that are older than your current "
+              },
+              {
+                "type": "text",
+                "text": "LOG_RETENTION_PERIOD",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " are not getting deleted can you check this once?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
