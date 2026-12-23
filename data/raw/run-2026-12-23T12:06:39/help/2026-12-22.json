@@ -1,0 +1,1847 @@
+[
+  {
+    "client_msg_id": "6adfe638-2412-4e65-82cd-8700cd18f7e4",
+    "type": "message",
+    "user": "U0CL0QSS929",
+    "text": "\u003c@U0BTUQGHDDF\u003e SELECT * FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (((`month` \u0026gt; ‘2024-09-01’) OR (`month` = ‘2024-09-01’ AND `date` \u0026gt; ‘2024-09-01’) OR (`month` = ‘2024-09-01’ AND `date` = ‘2024-09-01’ AND `store_code` \u0026gt; ‘’) OR (`month` = ‘2024-09-01’ AND `date` = ‘2024-09-01’ AND `store_code` = ‘’ AND `oracle_id` \u0026gt; ‘ST149618’) OR (`month` = ‘2024-09-01’ AND `date` = ‘2024-09-01’ AND `store_code` = ‘’ AND `oracle_id` = ‘ST149618’ AND `formation_status` \u0026gt; ‘compliant’) OR (`month` = ‘2024-09-01’ AND `date` = ‘2024-09-01’ AND `store_code` = ‘’ AND `oracle_id` = ‘ST149618’ AND `formation_status` = ‘compliant’ AND `transation_type` \u0026gt; ‘extra hours’) OR (`month` = ‘2024-09-01’ AND `date` = ‘2024-09-01’ AND `store_code` = ‘’ AND `oracle_id` = ‘ST149618’ AND `formation_status` = ‘compliant’ AND `transation_type` = ‘extra hours’ AND `role` \u0026gt;= ‘extra hours’))) AND (((`month` \u0026lt; ‘2025-07-01’) OR (`month` = ‘2025-07-01’ AND `date` \u0026lt; ‘2025-07-23’) OR (`month` = ‘2025-07-01’ AND `date` = ‘2025-07-23’ AND `store_code` \u0026lt; ‘LKST1051’) OR (`month` = ‘2025-07-01’ AND `date` = ‘2025-07-23’ AND `store_code` = ‘LKST1051’ AND `oracle_id` \u0026lt; ‘122552’) OR (`month` = ‘2025-07-01’ AND `date` = ‘2025-07-23’ AND `store_code` = ‘LKST1051’ AND `oracle_id` = ‘122552’ AND `formation_status` \u0026lt; ‘open_role’) OR (`month` = ‘2025-07-01’ AND `date` = ‘2025-07-23’ AND `store_code` = ‘LKST1051’ AND `oracle_id` = ‘122552’ AND `formation_status` = ‘open_role’ AND `transation_type` \u0026lt; ‘Verified_ET_Pre’) OR (`month` = ‘2025-07-01’ AND `date` = ‘2025-07-23’ AND `store_code` = ‘LKST1051’ AND `oracle_id` = ‘122552’ AND `formation_status` = ‘open_role’ AND `transation_type` = ‘Verified_ET_Pre’ AND `role` \u0026lt; ‘Usher’)))\n\n\nPlease discuss with OLAKE, caused disk issues.",
+    "ts": "1798009289.402509",
+    "thread_ts": "1798009289.402509",
+    "reply_count": 18,
+    "reply_users": [
+      "U082APQJZNC",
+      "U0BCLRYDUQK",
+      "U0BRSG8EMC6",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1798009335.293409"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798009439.257259"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798009472.433539"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1798009476.038119"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798009494.328499"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1798009540.783679"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1798009687.843939"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798009965.093669"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1798010106.897329"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798010529.845789"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1798010707.707199"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798010735.428359"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798011112.921709"
+      },
+      {
+        "user": "U0BCLRYDUQK",
+        "ts": "1798011123.047519"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1798011128.340299"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1798011175.567439"
+      },
+      {
+        "user": "U0BRSG8EMC6",
+        "ts": "1798011177.024729"
+      },
+      {
+        "user": "U082APQJZNC",
+        "ts": "1798013861.174209"
+      }
+    ],
+    "latest_reply": "1798013861.174209",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "v4hwR",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " SELECT * FROM "
+              },
+              {
+                "type": "text",
+                "text": "ceincentive",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "."
+              },
+              {
+                "type": "text",
+                "text": "si_store_staff_points_datewise",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " WHERE ((("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘2024-09-01’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘2024-09-01’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘ST149618’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘ST149618’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘compliant’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘ST149618’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘compliant’ AND "
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e ‘extra hours’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2024-09-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘ST149618’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘compliant’ AND "
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘extra hours’ AND "
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003e= ‘extra hours’))) AND ((("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘2025-07-01’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘2025-07-23’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-23’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘LKST1051’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-23’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘LKST1051’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘122552’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-23’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘LKST1051’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘122552’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘open_role’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-23’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘LKST1051’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘122552’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘open_role’ AND "
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘Verified_ET_Pre’) OR ("
+              },
+              {
+                "type": "text",
+                "text": "month",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-01’ AND "
+              },
+              {
+                "type": "text",
+                "text": "date",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘2025-07-23’ AND "
+              },
+              {
+                "type": "text",
+                "text": "store_code",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘LKST1051’ AND "
+              },
+              {
+                "type": "text",
+                "text": "oracle_id",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘122552’ AND "
+              },
+              {
+                "type": "text",
+                "text": "formation_status",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘open_role’ AND "
+              },
+              {
+                "type": "text",
+                "text": "transation_type",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " = ‘Verified_ET_Pre’ AND "
+              },
+              {
+                "type": "text",
+                "text": "role",
+                "style": {
+                  "code": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " \u003c ‘Usher’)))\n\n\nPlease discuss with OLAKE, caused disk issues."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-11-23/12714508405824_0b2081bb86002b0b2a4d_72.png",
+      "first_name": "Ajeet",
+      "real_name": "Ajeet Singh",
+      "display_name": "Ajeet Singh",
+      "team": "T0820LGJGRF",
+      "name": "ajeet.singh",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 4
+  },
+  {
+    "client_msg_id": "5b9b859a-ba0c-416c-afa1-a6b50ee7bb36",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U082APQJZNC\u003e Could you please check, this is becoming p0 issue",
+    "ts": "1798009335.293409",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ySdP5",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U082APQJZNC"
+              },
+              {
+                "type": "text",
+                "text": " Could you please check, this is becoming p0 issue"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "987f7c03-2de5-43c3-807e-4264d98adbca",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003chttps://getolake.slack.com/archives/C081MV728N7/p1797853153750709?thread_ts=1797569946.654369\u0026amp;cid=C081MV728N7|https://getolake.slack.com/archives/C081MV728N7/p1797853153750709?thread_ts=1797569946.654369\u0026amp;cid=C081MV728N7\u003e",
+    "ts": "1798009439.257259",
+    "thread_ts": "1798009289.402509",
+    "attachments": [
+      {
+        "fallback": "[December 21st, 2026 3:39 AM] mihir: \u003c@U0BTUQGHDDF\u003e this is patched in release `v1.3.1` please run and verify",
+        "id": 1,
+        "author_id": "U0BCLRYDUQK",
+        "author_name": "Mihir Narayan",
+        "author_subname": "Mihir Narayan",
+        "author_link": "https://getolake.slack.com/team/U0BCLRYDUQK",
+        "author_icon": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_48.png",
+        "text": "\u003c@U0BTUQGHDDF\u003e this is patched in release `v1.3.1` please run and verify",
+        "from_url": "https://getolake.slack.com/archives/C081MV728N7/p1797853153750709?thread_ts=1797569946.654369\u0026cid=C081MV728N7",
+        "original_url": "https://getolake.slack.com/archives/C081MV728N7/p1797853153750709?thread_ts=1797569946.654369\u0026cid=C081MV728N7",
+        "mrkdwn_in": [
+          "text"
+        ],
+        "blocks": [
+          {
+            "type": "rich_text",
+            "block_id": "hliTF",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "user",
+                    "user_id": "U0BTUQGHDDF"
+                  },
+                  {
+                    "type": "text",
+                    "text": " this is patched in release "
+                  },
+                  {
+                    "type": "text",
+                    "text": "v1.3.1",
+                    "style": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " please run and verify"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "footer": "Thread in Slack Conversation",
+        "ts": 1797853153.750709
+      }
+    ],
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "33Vy4",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "message_mention",
+                "message_ts": "1797853153.750709",
+                "channel_id": "C081MV728N7",
+                "author_id": "U0BCLRYDUQK",
+                "thread_ts": "1797569946.654369",
+                "text": "https:\/\/getolake.slack.com\/archives\/C081MV728N7\/p1797853153750709?thread_ts=1797569946.654369\u0026cid=C081MV728N7",
+                "url": "https:\/\/getolake.slack.com\/archives\/C081MV728N7\/p1797853153750709?thread_ts=1797569946.654369\u0026cid=C081MV728N7"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ad20edc5-3e99-4bb2-9a8f-ac39a0a17756",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BTUQGHDDF\u003e Can you verify if you have updated the source to this patch?",
+    "ts": "1798009472.433539",
+    "thread_ts": "1798009289.402509",
+    "edited": {
+      "user": "U0BCLRYDUQK",
+      "ts": "1798009512.000000"
+    },
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "d49Z8",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " Can you verify if you have updated the source to this patch?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "460b5318-28ae-4d7c-bf1d-f0fd87a74e16",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BTUQGHDDF\u003e please check with \u003c@U0BCLRYDUQK\u003e",
+    "ts": "1798009476.038119",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "8O3xN",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " please check with "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "c1a6f049-e3b3-4b58-991d-e3e177b057c8",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Fix was released 2 days back",
+    "ts": "1798009494.328499",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "DzDVb",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Fix was released 2 days back"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e2c42b1d-3730-4441-84a6-c6d781d414ec",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BCLRYDUQK\u003e but we are still facing the same issue\n\u003c@U0BTUQGHDDF\u003e could you please check with mihir",
+    "ts": "1798009540.783679",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "azdL5",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " but we are still facing the same issue\n"
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " could you please check with mihir"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "faf8f84a-7068-41ce-9b0f-deb8c418a931",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "I was using this version only,\nStarting pod sync-123-89-2026-12-23t06-28-27z with image olakego/source-mysql:v1.3.1\nAttaching the logs for your reference.",
+    "ts": "1798009687.843939",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "files": [
+      {
+        "id": "F0CV49B1PED",
+        "created": 1798009684,
+        "timestamp": 1798009684,
+        "name": "job-89-logs-2026-12-23-06-28-29.tar.gz",
+        "title": "job-89-logs-2026-12-23-06-28-29.tar.gz",
+        "mimetype": "application/x-gzip",
+        "image_exif_rotation": 0,
+        "filetype": "gzip",
+        "pretty_type": "Gzip",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 91336,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0CV49B1PED/job-89-logs-2026-12-23-06-28-29.tar.gz",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0CV49B1PED/download/job-89-logs-2026-12-23-06-28-29.tar.gz",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0CV49B1PED/job-89-logs-2026-12-23-06-28-29.tar.gz",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0CV49B1PED-4cbb434e5f",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "MEcQw",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I was using this version only,\nStarting pod sync-123-89-2026-12-23t06-28-27z with image olakego/source-mysql:v1.3.1\nAttaching the logs for your reference."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "cef7de83-89be-4344-a5af-3c06291c18b7",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Let me look into this \u003c@U0BTUQGHDDF\u003e\nJust to confirm Is there any active MySQL source in your environment that is below v1.3.1?",
+    "ts": "1798009965.093669",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "8AP5s",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Let me look into this "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": "\nJust to confirm Is there any active MySQL source in your environment that is below v1.3.1?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "FDD43B3D-161D-4624-8819-D59A5E4E8069",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Yes there is but not to this source.",
+    "ts": "1798010106.897329",
+    "thread_ts": "1798009289.402509",
+    "edited": {
+      "user": "U0BTUQGHDDF",
+      "ts": "1798010174.000000"
+    },
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "blsvr",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Yes there is but not to this source."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "4bff3268-5116-495e-a414-3a6ca049bbc5",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "I have tested the code locally and ideally this query should not hit your disk.\nCan you share some numbers on this query like in the message here: \u003chttps://getolake.slack.com/archives/C081MV728N7/p1797569946654369|https://getolake.slack.com/archives/C081MV728N7/p1797569946654369\u003e",
+    "ts": "1798010529.845789",
+    "thread_ts": "1798009289.402509",
+    "attachments": [
+      {
+        "fallback": "[December 17th, 2026 8:59 PM] anant.sharan: Hi Team,\nGot this message from my DBA, when an olake job was running to this DB.\nWhat is this query doing?\n```the below mentioned query is long running on the server causing high disk usage. Kindly look into this. Please find the current disk status below.\n\n/dev/nvme2n1 1.5T 1.4T 112G 93% /mysqldata\n\nID\t: 361182775\nUSER\t: gcpmigration\nHOST\t: 10.120.4.107:32992\nDB\t: ceincentive\nCOMMAND\t: Execute\nTIME\t: 1106\nSTATE\t: Creating sort index\nINFO\tSELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u0026gt; 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u0026gt; '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u0026gt; 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u0026gt; 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u0026gt; 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery```",
+        "id": 1,
+        "author_id": "U0BTUQGHDDF",
+        "author_name": "anant.sharan",
+        "author_subname": "anant.sharan",
+        "author_link": "https://getolake.slack.com/team/U0BTUQGHDDF",
+        "author_icon": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=48\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-48.png",
+        "text": "Hi Team,\nGot this message from my DBA, when an olake job was running to this DB.\nWhat is this query doing?\n```the below mentioned query is long running on the server causing high disk usage. Kindly look into this. Please find the current disk status below.\n\n/dev/nvme2n1 1.5T 1.4T 112G 93% /mysqldata\n\nID\t: 361182775\nUSER\t: gcpmigration\nHOST\t: 10.120.4.107:32992\nDB\t: ceincentive\nCOMMAND\t: Execute\nTIME\t: 1106\nSTATE\t: Creating sort index\nINFO\tSELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u0026gt; 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u0026gt; '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u0026gt; '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u0026gt; 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u0026gt; 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u0026gt; 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery```",
+        "from_url": "https://getolake.slack.com/archives/C081MV728N7/p1797569946654369",
+        "original_url": "https://getolake.slack.com/archives/C081MV728N7/p1797569946654369",
+        "mrkdwn_in": [
+          "text"
+        ],
+        "blocks": [
+          {
+            "type": "rich_text",
+            "block_id": "FBQGu",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Hi Team,\nGot this message from my DBA, when an olake job was running to this DB.\nWhat is this query doing?\n"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_preformatted",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "the below mentioned query is long running on the server causing high disk usage. Kindly look into this. Please find the current disk status below.\n\n/dev/nvme2n1 1.5T 1.4T 112G 93% /mysqldata\n\nID\t: 361182775\nUSER\t: gcpmigration\nHOST\t: 10.120.4.107:32992\nDB\t: ceincentive\nCOMMAND\t: Execute\nTIME\t: 1106\nSTATE\t: Creating sort index\nINFO\tSELECT CONCAT_WS(',', `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type`) AS key_str FROM (SELECT `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` FROM `ceincentive`.`si_store_staff_points_datewise` WHERE (`date` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` \u003e 'compliant') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` \u003e '2024-09-01') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` \u003e '100143') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` \u003e 'biller') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` \u003e 'LKST1763') OR (`date` = '2024-09-01' AND `formation_status` = 'compliant' AND `month` = '2024-09-01' AND `oracle_id` = '100143' AND `role` = 'biller' AND `store_code` = 'LKST1763' AND `transation_type` \u003e 'bogo') ORDER BY `date`, `formation_status`, `month`, `oracle_id`, `role`, `store_code`, `transation_type` LIMIT 1 OFFSET 20452226) AS subquery"
+                  }
+                ],
+                "border": 0
+              }
+            ]
+          }
+        ],
+        "footer": "Thread in Slack Conversation",
+        "ts": 1797569946.654369
+      }
+    ],
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "W/EE5",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "I have tested the code locally and ideally this query should not hit your disk.\nCan you share some numbers on this query like in the message here: "
+              },
+              {
+                "type": "message_mention",
+                "message_ts": "1797569946.654369",
+                "channel_id": "C081MV728N7",
+                "author_id": "U0BTUQGHDDF",
+                "thread_ts": "1797569946.654369",
+                "text": "https:\/\/getolake.slack.com\/archives\/C081MV728N7\/p1797569946654369",
+                "url": "https:\/\/getolake.slack.com\/archives\/C081MV728N7\/p1797569946654369"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "ffec01cd-155f-4308-82aa-6aaa4e1861e3",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0BTUQGHDDF\u003e \u003c@U0BCLRYDUQK\u003e please connect on this and try to resolve",
+    "ts": "1798010707.707199",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "955ob",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " please connect on this and try to resolve"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "76c8e41f-8870-4f03-9180-08f0b03f704f",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003chttps://meet.google.com/dno-jgqa-dtu?authuser=0|meet.google.com/dno-jgqa-dtu?authuser=0\u003e\nPlease join here",
+    "ts": "1798010735.428359",
+    "thread_ts": "1798009289.402509",
+    "attachments": [
+      {
+        "fallback": "Meet",
+        "id": 1,
+        "title": "Meet",
+        "title_link": "https://meet.google.com/dno-jgqa-dtu?authuser=0",
+        "text": "Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.",
+        "thumb_url": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-512dp/logo_meet_2026_color_1x_web_512dp.png",
+        "service_name": "meet.google.com",
+        "service_icon": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web-24dp/logo_meet_2026_color_1x_web_24dp.png",
+        "from_url": "https://meet.google.com/dno-jgqa-dtu?authuser=0",
+        "original_url": "https://meet.google.com/dno-jgqa-dtu?authuser=0",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ZzNj/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "link",
+                "url": "https://meet.google.com/dno-jgqa-dtu?authuser=0",
+                "text": "meet.google.com/dno-jgqa-dtu?authuser=0"
+              },
+              {
+                "type": "text",
+                "text": "\nPlease join here"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "412f77be-de1b-4df3-8f14-7a6ed609e8eb",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "Also from the logs, this query ran in 1.6sec\nI doubt it will cause disk hits as it should be using index else the query will be way long running",
+    "ts": "1798011112.921709",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "QqTYK",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Also from the logs, this query ran in 1.6sec\nI doubt it will cause disk hits as it should be using index else the query will be way long running"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "85c6dbd5-f60b-4964-ba6e-81416407939e",
+    "type": "message",
+    "user": "U0BCLRYDUQK",
+    "text": "\u003c@U0BTUQGHDDF\u003e can you join the call?",
+    "ts": "1798011123.047519",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "x+VKa",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " can you join the call?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-06-24/11435234301522_528c3a3a4d1dc14d66d6_72.png",
+      "first_name": "Mihir",
+      "real_name": "Mihir Narayan",
+      "display_name": "Mihir Narayan",
+      "team": "T0820LGJGRF",
+      "name": "mihir",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "55f7ba02-b7ba-45cb-9d52-6965d4fc5763",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi \u003c@U0BRSG8EMC6\u003e,\nThe old version ran for 3 minutes but it was killed.\nLater with new version the job ran for 18 minutes after that we got the alert from dataops.\nSo not sure, when the query ran.\nWe have retriggered the job again and waiting for any similar alerts.",
+    "ts": "1798011128.340299",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "h0zhp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BRSG8EMC6"
+              },
+              {
+                "type": "text",
+                "text": ",\nThe old version ran for 3 minutes but it was killed.\nLater with new version the job ran for 18 minutes after that we got the alert from dataops.\nSo not sure, when the query ran.\nWe have retriggered the job again and waiting for any similar alerts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "2ce9f24a-1a1d-40da-b7c6-b6434cf6c05c",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "\u003c@U0BCLRYDUQK\u003e Please let me in.",
+    "ts": "1798011175.567439",
+    "thread_ts": "1798009289.402509",
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "t9dIb",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BCLRYDUQK"
+              },
+              {
+                "type": "text",
+                "text": " Please let me in."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "f5029f16-1d69-4fea-af36-6e9d4757b41c",
+    "type": "message",
+    "user": "U0BRSG8EMC6",
+    "text": "\u003c@U0CL0QSS929\u003e Do you  have access check this please",
+    "ts": "1798011177.024729",
+    "thread_ts": "1798009289.402509",
+    "edited": {
+      "user": "U0BRSG8EMC6",
+      "ts": "1798011190.000000"
+    },
+    "parent_user_id": "U0CL0QSS929",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ptRXf",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0CL0QSS929"
+              },
+              {
+                "type": "text",
+                "text": " Do you  have access check this please"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/5b7a715ffab91c804da93efa1bebddd1.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "manish.mishra2",
+      "real_name": "manish.mishra2",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "manish.mishra2",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
