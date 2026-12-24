@@ -1,0 +1,1018 @@
+[
+  {
+    "client_msg_id": "41e7de60-09d9-45ad-b9f8-13c4bce5df8b",
+    "type": "message",
+    "user": "U09BK0WKBQR",
+    "text": ":rotating_light: OLake Go v1.3.0 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-go/releases/tag/v1.3.0|github.com/datazip-inc/olake-go/…/v1.3.0\u003e\n*What’s New*\n• chore(lint): move golangci-lint to v2 by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1079|#1079\u003e\n• chore: added-multi-table-support by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1495|#1495\u003e\n• chore: upgrade go version from 1.26.11-\u0026gt;1.26.12 by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1579|#1579\u003e\n• fix(stats): write stats.json once more when the sync ends by \u003c@U0BKJ1W8V0A\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1576|#1576\u003e\n• feat: sharded collection chunking by sampling by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1578|#1578\u003e\n• chore: ask before installing the OLake agent skills by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1583|#1583\u003e\n• chore: added-multi-row-support by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1588|#1588\u003e\n• feat: added-regex and normalization-check by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1596|#1596\u003e\n• chore: added-filter-support by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1600|#1600\u003e\n• test: add unit tests across drivers, destinations, state and protocol by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1564|#1564\u003e\n• test: added-support-for-clear-destination by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1602|#1602\u003e\n• fix: mysql temporal field consistency for syncs by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1607|#1607\u003e\n:books: *Documentation*\n• *MySQL Date and Time Types:* \u003chttps://olake.io/docs/connectors/mysql/#data-type-mapping|Guide\u003e\n• *Schema Evolution and Type Changes:* \u003chttps://olake.io/docs/features/schema/#supported-data-type-conversions|Guide\u003e\n",
+    "ts": "1798023644.883959",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "A4Dy8",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake Go v1.3.0 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/releases/tag/v1.3.0",
+                "text": "github.com/datazip-inc/olake-go/…/v1.3.0"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore(lint): move golangci-lint to v2 by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1079",
+                    "text": "#1079"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: added-multi-table-support by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1495",
+                    "text": "#1495"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: upgrade go version from 1.26.11-\u003e1.26.12 by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1579",
+                    "text": "#1579"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(stats): write stats.json once more when the sync ends by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BKJ1W8V0A"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1576",
+                    "text": "#1576"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: sharded collection chunking by sampling by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1578",
+                    "text": "#1578"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: ask before installing the OLake agent skills by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1583",
+                    "text": "#1583"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: added-multi-row-support by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1588",
+                    "text": "#1588"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: added-regex and normalization-check by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1596",
+                    "text": "#1596"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: added-filter-support by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1600",
+                    "text": "#1600"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "test: add unit tests across drivers, destinations, state and protocol by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1564",
+                    "text": "#1564"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "test: added-support-for-clear-destination by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1602",
+                    "text": "#1602"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix: mysql temporal field consistency for syncs by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1607",
+                    "text": "#1607"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "books",
+                "unicode": "1f4da"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Documentation",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "MySQL Date and Time Types:",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://olake.io/docs/connectors/mysql/#data-type-mapping",
+                    "text": "Guide"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Schema Evolution and Type Changes:",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://olake.io/docs/features/schema/#supported-data-type-conversions",
+                    "text": "Guide"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-08-20/9393030902353_a60c2150c1725a86dec8_72.png",
+      "first_name": "Nayan",
+      "real_name": "Nayan Joshi",
+      "display_name": "Nayan Joshi",
+      "team": "T0820LGJGRF",
+      "name": "nayan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "814b8203-4f58-4ec8-939d-1195acdd629c",
+    "type": "message",
+    "user": "U09BK0WKBQR",
+    "text": ":rotating_light: OLake Go v1.3.1 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-go/releases/tag/v1.3.1|github.com/datazip-inc/olake-go/…/v1.3.1\u003e\n*What’s New*\n• feat(telemetry): report the AI agent’s name as ai_agent_name by \u003c@U0BEF84EZ6V\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1609|#1609\u003e\n• feat: memory optimizations for olake sync by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1567|#1567\u003e\n• ci: count the coverage table by lines as Codecov does, without generated protobuf by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1572|#1572\u003e\n• docs: add agent-notes folder by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1591|#1591\u003e\n• feat(kafka): add optional static group membership for readers by \u003c@U0BKJ1W8V0A\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1464|#1464\u003e\n• fix(mysql): save chunk bounds on binary keys as hex by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1608|#1608\u003e\n• feat: flatten on push cdc and incremental by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1581|#1581\u003e\n• fix(s3): default normalization on for CSV and Parquet streams by @cotishq in \u003chttps://github.com/datazip-inc/olake-go/pull/1411|#1411\u003e\n• fix(cdc): handle primary key changes in PostgreSQL and MySQL by \u003c@U09K0D3H6JD\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1364|#1364\u003e\n• fix(mysql): chunk backfill in primary key index order by \u003c@U0BEF84EZ6V\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1612|#1612\u003e\n*Upgrade and rollback notes*\n• Upgrade, MySQL backfill on a binary key (\u003chttps://github.com/datazip-inc/olake-go/pull/1608|#1608\u003e): v0.12.2 to v1.3.0 saved chunk bounds on `binary` and `varbinary` keys as text at state versions 8 to 10, and v1.3.1 doesn’t support them. If a backfill on a binary key was interrupted on one of those releases, sync it again from the start after upgrading. Resuming it usually fails with a SQL syntax error. When the old text is valid hex, such as a digest stored as text in `binary(32)`, it loses and repeats rows without an error.\n• Rollback (\u003chttps://github.com/datazip-inc/olake-go/pull/1608|#1608\u003e, \u003chttps://github.com/datazip-inc/olake-go/pull/1612|#1612\u003e): an older release resuming a MySQL backfill that v1.3.1 started can select the wrong rows without an error. It reads hex bounds on a binary key as text, and on a key whose index order differs from its column names’ order, it reads the bounds in name order. Sync such a stream again from the start instead.\n:rotating_light: OLake UI v0.10.2 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-ui/releases/tag/v0.10.2|github.com/datazip-inc/olake-ui/…/v0.10.2\u003e\n*What’s New*\n• feat(telemetry): send the AI agent’s name as ai_agent_name by \u003c@U0BEF84EZ6V\u003e in \u003chttps://github.com/datazip-inc/olake-ui/pull/595|#595\u003e\n• ci: skip integration tests for markdown-only changes by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-ui/pull/589|#589\u003e\n• docs: add agent-notes folder by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-ui/pull/587|#587\u003e\n• feat: report failed runs to theolake team (slack) by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-ui/pull/579|#579\u003e\n• chore(deps): fix critical alerts in vite and grpc-gateway by \u003c@U0C9YKNHSF7\u003e in \u003chttps://github.com/datazip-inc/olake-ui/pull/605|#605\u003e\nThanks for the contribution!",
+    "ts": "1798024409.045819",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "wM9e4",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake Go v1.3.1 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/releases/tag/v1.3.1",
+                "text": "github.com/datazip-inc/olake-go/…/v1.3.1"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat(telemetry): report the AI agent’s name as ai_agent_name by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BEF84EZ6V"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1609",
+                    "text": "#1609"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: memory optimizations for olake sync by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1567",
+                    "text": "#1567"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "ci: count the coverage table by lines as Codecov does, without generated protobuf by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1572",
+                    "text": "#1572"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "docs: add agent-notes folder by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1591",
+                    "text": "#1591"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat(kafka): add optional static group membership for readers by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BKJ1W8V0A"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1464",
+                    "text": "#1464"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(mysql): save chunk bounds on binary keys as hex by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1608",
+                    "text": "#1608"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: flatten on push cdc and incremental by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1581",
+                    "text": "#1581"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(s3): default normalization on for CSV and Parquet streams by @cotishq in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1411",
+                    "text": "#1411"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(cdc): handle primary key changes in PostgreSQL and MySQL by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U09K0D3H6JD"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1364",
+                    "text": "#1364"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(mysql): chunk backfill in primary key index order by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BEF84EZ6V"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1612",
+                    "text": "#1612"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "Upgrade and rollback notes",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Upgrade, MySQL backfill on a binary key ("
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1608",
+                    "text": "#1608"
+                  },
+                  {
+                    "type": "text",
+                    "text": "): v0.12.2 to v1.3.0 saved chunk bounds on "
+                  },
+                  {
+                    "type": "text",
+                    "text": "binary",
+                    "style": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " and "
+                  },
+                  {
+                    "type": "text",
+                    "text": "varbinary",
+                    "style": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " keys as text at state versions 8 to 10, and v1.3.1 doesn’t support them. If a backfill on a binary key was interrupted on one of those releases, sync it again from the start after upgrading. Resuming it usually fails with a SQL syntax error. When the old text is valid hex, such as a digest stored as text in "
+                  },
+                  {
+                    "type": "text",
+                    "text": "binary(32)",
+                    "style": {
+                      "code": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": ", it loses and repeats rows without an error."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Rollback ("
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1608",
+                    "text": "#1608"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1612",
+                    "text": "#1612"
+                  },
+                  {
+                    "type": "text",
+                    "text": "): an older release resuming a MySQL backfill that v1.3.1 started can select the wrong rows without an error. It reads hex bounds on a binary key as text, and on a key whose index order differs from its column names’ order, it reads the bounds in name order. Sync such a stream again from the start instead."
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake UI v0.10.2 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-ui/releases/tag/v0.10.2",
+                "text": "github.com/datazip-inc/olake-ui/…/v0.10.2"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat(telemetry): send the AI agent’s name as ai_agent_name by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BEF84EZ6V"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-ui/pull/595",
+                    "text": "#595"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "ci: skip integration tests for markdown-only changes by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-ui/pull/589",
+                    "text": "#589"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "docs: add agent-notes folder by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-ui/pull/587",
+                    "text": "#587"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: report failed runs to theolake team (slack) by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-ui/pull/579",
+                    "text": "#579"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore(deps): fix critical alerts in vite and grpc-gateway by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0C9YKNHSF7"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-ui/pull/605",
+                    "text": "#605"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\nThanks for the contribution!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-08-20/9393030902353_a60c2150c1725a86dec8_72.png",
+      "first_name": "Nayan",
+      "real_name": "Nayan Joshi",
+      "display_name": "Nayan Joshi",
+      "team": "T0820LGJGRF",
+      "name": "nayan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
