@@ -1,0 +1,118 @@
+[
+  {
+    "client_msg_id": "b182da1e-a94c-4c16-9f4f-05bec1d7cc84",
+    "type": "message",
+    "user": "U0B2S6Y0656",
+    "text": "Hi Team, Does kafka source (MSK) handles rack aware data pull to avoid cross az data transfer cost?",
+    "ts": "1798475236.901609",
+    "thread_ts": "1798475236.901609",
+    "reply_count": 1,
+    "reply_users": [
+      "U0A9LUUNP43"
+    ],
+    "replies": [
+      {
+        "user": "U0A9LUUNP43",
+        "ts": "1798477851.936439"
+      }
+    ],
+    "latest_reply": "1798477851.936439",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "hYqCP",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team, Does kafka source (MSK) handles rack aware data pull to avoid cross az data transfer cost?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/23663c56925b7bb64db24e9570c129f6.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "Naren",
+      "real_name": "Naren",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "narendrakumar1048",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 1
+  },
+  {
+    "client_msg_id": "e68c8a63-2583-4ecf-bbcb-340d540f231b",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "\u003c@U0B2S6Y0656\u003e Currently, we don’t support rack-aware data fetching. Could you please let us know whether this is a blocker for your use case, or if the current functionality works for you?",
+    "ts": "1798477851.936439",
+    "thread_ts": "1798475236.901609",
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "gEjiI",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": " Currently, we don’t support rack-aware data fetching. Could you please let us know whether this is a blocker for your use case, or if the current functionality works for you?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
