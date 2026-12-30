@@ -1,0 +1,55 @@
+[
+  {
+    "client_msg_id": "1001bb23-4c02-4f16-8810-ff6b37c17df9",
+    "type": "message",
+    "user": "U0D0WTECSJG",
+    "text": "Hi everyone! I commented on olake-ui #545 to fix ingestion mode options using available_write_modes: \u003chttps://github.com/datazip-inc/olake-ui/issues/545|github.com/datazip-inc/olake-ui/issues/545\u003e\nCould a maintainer please assign it to me? Also, do merged PRs in olake-ui count toward Contributor Program points? Thanks!",
+    "ts": "1798534562.513119",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "cNRWz",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi everyone! I commented on olake-ui #545 to fix ingestion mode options using available_write_modes: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-ui/issues/545",
+                "text": "github.com/datazip-inc/olake-ui/issues/545"
+              },
+              {
+                "type": "text",
+                "text": "\nCould a maintainer please assign it to me? Also, do merged PRs in olake-ui count toward Contributor Program points? Thanks!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-12-28/13011846116743_e99ebe890413cb5f1a23_72.jpg",
+      "first_name": "Utkarsh",
+      "real_name": "Utkarsh Deore",
+      "display_name": "Utkarsh Deore",
+      "team": "T0820LGJGRF",
+      "name": "utkarshdeore85",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
