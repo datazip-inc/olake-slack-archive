@@ -1,0 +1,331 @@
+[
+  {
+    "client_msg_id": "2f17c415-fafa-4a8f-9e45-fa8403f14a85",
+    "type": "message",
+    "user": "U0D0WTECSJG",
+    "text": "Hi everyone! I’m Utkarsh (GitHub: UtkarshDeore7), and I’m excited to start contributing to OLake.\n\nI reviewed the codebase and commented on olake-ui #545 (offering only the ingestion modes allowed by available_write_modes on the Streams page):\n\u003chttps://github.com/datazip-inc/olake-ui/issues/545|github.com/datazip-inc/olake-ui/issues/545\u003e\n\nCould a maintainer please assign it to me? Also, quick question—do merged PRs in olake-ui count toward the OLake Contributor Program points alongside olake-go?\n\nLooking forward to contributing and learning from everyone!",
+    "ts": "1798534636.562229",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "upakO",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi everyone! I’m Utkarsh (GitHub: UtkarshDeore7), and I’m excited to start contributing to OLake.\n\nI reviewed the codebase and commented on olake-ui #545 (offering only the ingestion modes allowed by available_write_modes on the Streams page):\n"
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-ui/issues/545",
+                "text": "github.com/datazip-inc/olake-ui/issues/545"
+              },
+              {
+                "type": "text",
+                "text": "\n\nCould a maintainer please assign it to me? Also, quick question—do merged PRs in olake-ui count toward the OLake Contributor Program points alongside olake-go?\n\nLooking forward to contributing and learning from everyone!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-12-28/13011846116743_e99ebe890413cb5f1a23_72.jpg",
+      "first_name": "Utkarsh",
+      "real_name": "Utkarsh Deore",
+      "display_name": "Utkarsh Deore",
+      "team": "T0820LGJGRF",
+      "name": "utkarshdeore85",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d241e623-65a0-481f-877d-4c2d116c2674",
+    "type": "message",
+    "user": "U0B2S6Y0656",
+    "text": "Hi Team, is it intentional to keep olake as a replication engine without any custom user defined transformation feasibility. Any plan to add this in future?",
+    "ts": "1798564728.307519",
+    "thread_ts": "1798564728.307519",
+    "reply_count": 4,
+    "reply_users": [
+      "U081MTF4GHZ",
+      "U0A9LUUNP43",
+      "U0B2S6Y0656"
+    ],
+    "replies": [
+      {
+        "user": "U0A9LUUNP43",
+        "ts": "1798565104.897029"
+      },
+      {
+        "user": "U081MTF4GHZ",
+        "ts": "1798565610.972369"
+      },
+      {
+        "user": "U0B2S6Y0656",
+        "ts": "1798567394.499769"
+      },
+      {
+        "user": "U0B2S6Y0656",
+        "ts": "1798567430.499359"
+      }
+    ],
+    "latest_reply": "1798567430.499359",
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "oQ9vi",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team, is it intentional to keep olake as a replication engine without any custom user defined transformation feasibility. Any plan to add this in future?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/23663c56925b7bb64db24e9570c129f6.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "Naren",
+      "real_name": "Naren",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "narendrakumar1048",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 3
+  },
+  {
+    "client_msg_id": "2cf9836b-6f76-49f5-a552-415a153c1bea",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "\u003c@U0B2S6Y0656\u003e Yes, we are currently working on it and planning to release it by feb end .",
+    "ts": "1798565104.897029",
+    "thread_ts": "1798564728.307519",
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "jnsoY",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": " Yes, we are currently working on it and planning to release it by feb end ."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "DE8DD534-27D4-4BF0-84BF-8B45528CF23F",
+    "type": "message",
+    "user": "U081MTF4GHZ",
+    "text": "\u003c@U0B2S6Y0656\u003e could you elaborate a bit more on the specific user-defined transformations you’re looking for? It would help us better understand your requirements and the kind of transformation capabilities you’d like to see supported in the product.",
+    "ts": "1798565610.972369",
+    "thread_ts": "1798564728.307519",
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "IIDQT",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "could you elaborate a bit more on the specific user-defined transformations you’re looking for? It would help us better understand your requirements and the kind of transformation capabilities you’d like to see supported in the product."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-19/10156045326514_654c97334f1a0da12b77_72.png",
+      "first_name": "Merlyn",
+      "real_name": "Merlyn",
+      "display_name": "Merlyn",
+      "team": "T0820LGJGRF",
+      "name": "merlyn",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "d528e721-b513-42b8-a015-f6089791fa1e",
+    "type": "message",
+    "user": "U0B2S6Y0656",
+    "text": "majorly, basic row level transformation for data cleanup and lookup joins for data enrichments.",
+    "ts": "1798567394.499769",
+    "thread_ts": "1798564728.307519",
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "UGHEj",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "majorly, basic row level transformation for data cleanup and lookup joins for data enrichments."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/23663c56925b7bb64db24e9570c129f6.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "Naren",
+      "real_name": "Naren",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "narendrakumar1048",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "e166fdb0-d71d-44c8-a89f-12ef0290eb05",
+    "type": "message",
+    "user": "U0B2S6Y0656",
+    "text": "and scd2 writes into iceberg",
+    "ts": "1798567430.499359",
+    "thread_ts": "1798564728.307519",
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "5n0Hj",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "and scd2 writes into iceberg"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/23663c56925b7bb64db24e9570c129f6.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0020-72.png",
+      "first_name": "Naren",
+      "real_name": "Naren",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "narendrakumar1048",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
