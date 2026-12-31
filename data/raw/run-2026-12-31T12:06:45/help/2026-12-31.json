@@ -1,0 +1,152 @@
+[
+  {
+    "client_msg_id": "77299a5c-4707-48c3-a550-fde01ca8276b",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "Hey \u003c@U0B2S6Y0656\u003e, we’ve released *OLake Go v1.3.3* with the requested rack-aware data fetching feature for Kafka (MSK), which helps avoid cross-AZ data transfer costs.\n\nCould you please give it a try and let us know if it works as expected?\n\u003chttps://olake.io/docs/connectors/kafka/?config-type=olake-cli#read-from-the-closest-replica|olake.io/docs/connectors/kafka?config-type=olake-cli#…\u003e",
+    "ts": "1798711700.124459",
+    "thread_ts": "1798475236.901609",
+    "attachments": [
+      {
+        "fallback": "OLake: OLake Go Kafka Connector | Data Sync \u0026amp; Troubleshooting | OLake",
+        "id": 1,
+        "title": "OLake Go Kafka Connector | Data Sync \u0026amp; Troubleshooting | OLake",
+        "title_link": "https://olake.io/docs/connectors/kafka/?config-type=olake-cli#read-from-the-closest-replica",
+        "text": "Configure the OLake Go Kafka connector for real-time message sync from topics. Covers authentication, consumer groups, message structure, and troubleshooting.",
+        "image_url": "https://olake.io/img/logo/olake-og-card.png",
+        "image_bytes": 39569,
+        "image_height": 630,
+        "image_width": 1200,
+        "service_name": "OLake",
+        "from_url": "https://olake.io/docs/connectors/kafka/?config-type=olake-cli#read-from-the-closest-replica",
+        "original_url": "https://olake.io/docs/connectors/kafka/?config-type=olake-cli#read-from-the-closest-replica",
+        "blocks": null
+      }
+    ],
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "xT3Qe",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hey "
+              },
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": ", we’ve released "
+              },
+              {
+                "type": "text",
+                "text": "OLake Go v1.3.3",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": " with the requested rack-aware data fetching feature for Kafka (MSK), which helps avoid cross-AZ data transfer costs.\n\nCould you please give it a try and let us know if it works as expected?\n"
+              },
+              {
+                "type": "link",
+                "url": "https://olake.io/docs/connectors/kafka/?config-type=olake-cli#read-from-the-closest-replica",
+                "text": "olake.io/docs/connectors/kafka?config-type=olake-cli#…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "68bd9c37-a31d-4c7d-8d2c-a37c48dbd496",
+    "type": "message",
+    "user": "U081MTF4GHZ",
+    "text": "\u003c@U0B2S6Y0656\u003e Thanks! We’ll keep you posted once this feature is available in OLake. In the meantime, could you please create a GitHub issue for this request here \u003chttps://github.com/datazip-inc/olake-go/issues|github.com/datazip-inc/olake-go/issues\u003e? This will help you directly track its progress and stay updated on its status.",
+    "ts": "1798715166.707959",
+    "thread_ts": "1798564728.307519",
+    "edited": {
+      "user": "U081MTF4GHZ",
+      "ts": "1798715200.000000"
+    },
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "PWlay",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": " Thanks! We’ll keep you posted once this feature is available in OLake. In the meantime, could you please create a GitHub issue for this request here "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/issues",
+                "text": "github.com/datazip-inc/olake-go/issues"
+              },
+              {
+                "type": "text",
+                "text": "? This will help you directly track its progress and stay updated on its status."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-19/10156045326514_654c97334f1a0da12b77_72.png",
+      "first_name": "Merlyn",
+      "real_name": "Merlyn",
+      "display_name": "Merlyn",
+      "team": "T0820LGJGRF",
+      "name": "merlyn",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
