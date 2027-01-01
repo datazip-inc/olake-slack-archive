@@ -1,0 +1,65 @@
+[
+  {
+    "client_msg_id": "68bd9c37-a31d-4c7d-8d2c-a37c48dbd496",
+    "type": "message",
+    "user": "U081MTF4GHZ",
+    "text": "\u003c@U0B2S6Y0656\u003e Thanks! We’ll keep you posted once this feature is available in OLake. In the meantime, could you please create a GitHub issue for this request here \u003chttps://github.com/datazip-inc/olake-go/issues|github.com/datazip-inc/olake-go/issues\u003e? This will help you directly track its progress and stay updated on its status.",
+    "ts": "1798715166.707959",
+    "thread_ts": "1798564728.307519",
+    "edited": {
+      "user": "U081MTF4GHZ",
+      "ts": "1798715200.000000"
+    },
+    "parent_user_id": "U0B2S6Y0656",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "PWlay",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0B2S6Y0656"
+              },
+              {
+                "type": "text",
+                "text": " Thanks! We’ll keep you posted once this feature is available in OLake. In the meantime, could you please create a GitHub issue for this request here "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/issues",
+                "text": "github.com/datazip-inc/olake-go/issues"
+              },
+              {
+                "type": "text",
+                "text": "? This will help you directly track its progress and stay updated on its status."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-12-19/10156045326514_654c97334f1a0da12b77_72.png",
+      "first_name": "Merlyn",
+      "real_name": "Merlyn",
+      "display_name": "Merlyn",
+      "team": "T0820LGJGRF",
+      "name": "merlyn",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]

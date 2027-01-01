@@ -1,0 +1,194 @@
+[
+  {
+    "client_msg_id": "4fdffb96-14e9-41a2-930b-48a38b017b8c",
+    "type": "message",
+    "user": "U0CAD203NLC",
+    "text": "Happy (almost) New Year, everyone :)\n\nHere’s where you can meet us in the next 8 weeks:\n\n:hammer_and_wrench: Sat 9 Jan: Lakehouse Build Workshop, Mumbai, with Paytm: \u003chttps://luma.com/olake-mumbai|luma.com/olake-mumbai\u003e\n:ice_cube: Sat 16 Jan: Apache Iceberg Meetup, Hyderabad, at Microsoft: \u003chttps://luma.com/olake-iceberg-hyd|luma.com/olake-iceberg-hyd\u003e\n:computer: Thu 21 Jan, 9:30 PM IST / 8 AM PT: Introducing OLake SaaS, online: \u003chttps://luma.com/olakesaaswebinar|luma.com/olakesaaswebinar\u003e\n:hammer_and_wrench: Sat 27 Feb: Lakehouse Build Workshop, Delhi NCR, with Paytm: \u003chttps://luma.com/olake-delhi|luma.com/olake-delhi\u003e\n\nWant to speak in Hyderabad? The CFP closes Sun 3 Jan, and the form is on the event page.\nIn-person seats need approval, so tell us what you’re building when you register.\nWhich city should we come to next? Tell us in the thread !!",
+    "ts": "1798631563.497879",
+    "attachments": [
+      {
+        "fallback": "Lakehouse Build Workshop, Mumbai · Luma",
+        "id": 1,
+        "title": "Lakehouse Build Workshop, Mumbai · Luma",
+        "title_link": "https://luma.com/olake-mumbai",
+        "text": "How do you get data out of a production database and into open tables that any engine can query?\nGet your hands dirty with that problem at Saturday morning…",
+        "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=600,height=600/uploads/c7/e95dc758-f30e-4c35-8e02-b3e29c3d0756.png",
+        "image_bytes": 55722,
+        "image_height": 600,
+        "image_width": 600,
+        "service_name": "luma.com",
+        "service_icon": "https://luma.com/apple-touch-icon.png",
+        "from_url": "https://luma.com/olake-mumbai",
+        "original_url": "https://luma.com/olake-mumbai",
+        "blocks": null
+      },
+      {
+        "fallback": "Apache Iceberg Meetup HYD · Luma",
+        "id": 2,
+        "title": "Apache Iceberg Meetup HYD · Luma",
+        "title_link": "https://luma.com/olake-iceberg-hyd",
+        "text": "Getting data into an Iceberg table is one thing. Keeping it fresh, fast to query, and reliable as it grows is where the real work begins.\nJoin OLake and…",
+        "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=600,height=600/uploads/i6/67439b1d-8acb-4b8e-a0f1-b11db9cd3dfa.png",
+        "image_bytes": 45551,
+        "image_height": 600,
+        "image_width": 600,
+        "service_name": "luma.com",
+        "service_icon": "https://luma.com/apple-touch-icon.png",
+        "from_url": "https://luma.com/olake-iceberg-hyd",
+        "original_url": "https://luma.com/olake-iceberg-hyd",
+        "blocks": null
+      },
+      {
+        "fallback": "Introducing OLake SaaS: managed CDC to Iceberg, observability and AI skills · Luma",
+        "id": 3,
+        "title": "Introducing OLake SaaS: managed CDC to Iceberg, observability and AI skills · Luma",
+        "title_link": "https://luma.com/olakesaaswebinar",
+        "text": "OLake SaaS is here. Same open-source engine that replicates your databases, Kafka and S3 into Apache Iceberg, now fully managed. We run the infrastructure,…",
+        "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=600,height=600/uploads/t5/506aec11-1080-43c2-8b58-6f676f808aec.jpg",
+        "image_bytes": 36060,
+        "image_height": 600,
+        "image_width": 600,
+        "service_name": "luma.com",
+        "service_icon": "https://luma.com/apple-touch-icon.png",
+        "from_url": "https://luma.com/olakesaaswebinar",
+        "original_url": "https://luma.com/olakesaaswebinar",
+        "blocks": null
+      },
+      {
+        "fallback": "Lakehouse Build Workshop, Delhi NCR · Luma",
+        "id": 4,
+        "title": "Lakehouse Build Workshop, Delhi NCR · Luma",
+        "title_link": "https://luma.com/olake-delhi",
+        "text": "How do you get data out of a production database and into open tables that any engine can query?\nGet your hands dirty with that problem at this Saturday…",
+        "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=600,height=600/uploads/z9/918eaad8-39d4-4b60-846c-92fac11b51c1.png",
+        "image_bytes": 47805,
+        "image_height": 600,
+        "image_width": 600,
+        "service_name": "luma.com",
+        "service_icon": "https://luma.com/apple-touch-icon.png",
+        "from_url": "https://luma.com/olake-delhi",
+        "original_url": "https://luma.com/olake-delhi",
+        "blocks": null
+      }
+    ],
+    "team": "T0820LGJGRF",
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U082APQJZNC",
+          "U0820LSJZRP"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "TSvyp",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Happy (almost) New Year, everyone :)\n\nHere’s where you can meet us in the next 8 weeks:\n\n"
+              },
+              {
+                "type": "emoji",
+                "name": "hammer_and_wrench",
+                "unicode": "1f6e0-fe0f"
+              },
+              {
+                "type": "text",
+                "text": " Sat 9 Jan: Lakehouse Build Workshop, Mumbai, with Paytm: "
+              },
+              {
+                "type": "link",
+                "url": "https://luma.com/olake-mumbai",
+                "text": "luma.com/olake-mumbai"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "ice_cube",
+                "unicode": "1f9ca"
+              },
+              {
+                "type": "text",
+                "text": " Sat 16 Jan: Apache Iceberg Meetup, Hyderabad, at Microsoft: "
+              },
+              {
+                "type": "link",
+                "url": "https://luma.com/olake-iceberg-hyd",
+                "text": "luma.com/olake-iceberg-hyd"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "computer",
+                "unicode": "1f4bb"
+              },
+              {
+                "type": "text",
+                "text": " Thu 21 Jan, 9:30 PM IST / 8 AM PT: Introducing OLake SaaS, online: "
+              },
+              {
+                "type": "link",
+                "url": "https://luma.com/olakesaaswebinar",
+                "text": "luma.com/olakesaaswebinar"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "hammer_and_wrench",
+                "unicode": "1f6e0-fe0f"
+              },
+              {
+                "type": "text",
+                "text": " Sat 27 Feb: Lakehouse Build Workshop, Delhi NCR, with Paytm: "
+              },
+              {
+                "type": "link",
+                "url": "https://luma.com/olake-delhi",
+                "text": "luma.com/olake-delhi"
+              },
+              {
+                "type": "text",
+                "text": "\n\nWant to speak in Hyderabad? The CFP closes Sun 3 Jan, and the form is on the event page.\nIn-person seats need approval, so tell us what you’re building when you register.\nWhich city should we come to next? Tell us in the thread !!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-12-30/13040674067428_62e018925659cf2bc33b_72.jpg",
+      "first_name": "Shreshtha",
+      "real_name": "Shreshtha Gupta",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "shreshtha.gupta",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
