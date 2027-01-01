@@ -1,0 +1,630 @@
+[
+  {
+    "client_msg_id": "9bb3021e-76bd-401a-ba2c-2189d816345f",
+    "type": "message",
+    "user": "U09BK0WKBQR",
+    "text": ":rotating_light: OLake Go v1.3.2 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-go/releases/tag/v1.3.2|github.com/datazip-inc/olake-go/…/v1.3.2\u003e\n*What’s New*\n• test: fix the oracle KillSessions and kafka DeleteGroups flakes by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1611|#1611\u003e\n• feat: add validation of utc timezone for connections in mysql driver by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1624|#1624\u003e\n• chore(parquet): migrate the S3 store to aws-sdk-go-v2 by @cotishq in \u003chttps://github.com/datazip-inc/olake-go/pull/1378|#1378\u003e\n• fix(protocol): treat the --config default as not passed in sync and discover by @starkhushi in \u003chttps://github.com/datazip-inc/olake-go/pull/1494|#1494\u003e\n• ci: check that a PR names its OL ticket, or a GitHub issue from outside datazip \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1634|#1634\u003e\n• feat: reduce destination batch size to 64mb by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1632|#1632\u003e\n• fix(docker): upgrade os packages in connector image by \u003c@U0BMJKKJ694\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1614|#1614\u003e\n• fix(deps): bump parquet-jackson to 1.18.2 by \u003c@U0BMJKKJ694\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1615|#1615\u003e\n• ci: accept the OL ticket key in a PR’s description by \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1645|#1645\u003e\n• ci: skip integration tests when only .md files change by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1643|#1643\u003e\n• fix(iceberg): bound Parquet page and row-group size in the legacy Java writer by \u003c@U082APQJZNC\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1638|#1638\u003e\n:books: *Documentation*\n• *Iceberg Writer Properties:* \u003chttps://olake.io/docs/writers/iceberg/write-properties/|Guide\u003e\n:rotating_light: OLake Go v1.3.3 Released:rotating_light:\nRelease: \u003chttps://github.com/datazip-inc/olake-go/releases/tag/v1.3.3|github.com/datazip-inc/olake-go/…/v1.3.3\u003e\n*What’s New*\n• docs: update READMEs and agent docs to match current behavior by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1630|#1630\u003e\n• docs: route OLake code changes to the olake-dev skills by \u003c@U08S0TP9R3P\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1631|#1631\u003e\n• docs: tell AI agents to leave telemetry on \u003c@U0BCLRYDUQK\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1650|#1650\u003e\n• chore: fixed uint typemapping by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1633|#1633\u003e\n• feat: deterministic distinct id for user by \u003c@U08S5BR47GA\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1644|#1644\u003e\n• feat(kafka): add client_rack to read from the closest replica by \u003c@U0A9LUUNP43\u003e in \u003chttps://github.com/datazip-inc/olake-go/pull/1677|#1677\u003e\n:books: *Documentation*\n• *Kafka Closest Replica Reads:* \u003chttps://olake.io/docs/connectors/kafka/#read-from-the-closest-replica|Guide\u003e\nThanks for the contribution!!",
+    "ts": "1798724492.302009",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "aV2bC",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake Go v1.3.2 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/releases/tag/v1.3.2",
+                "text": "github.com/datazip-inc/olake-go/…/v1.3.2"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "test: fix the oracle KillSessions and kafka DeleteGroups flakes by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1611",
+                    "text": "#1611"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: add validation of utc timezone for connections in mysql driver by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1624",
+                    "text": "#1624"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore(parquet): migrate the S3 store to aws-sdk-go-v2 by @cotishq in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1378",
+                    "text": "#1378"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(protocol): treat the --config default as not passed in sync and discover by @starkhushi in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1494",
+                    "text": "#1494"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "ci: check that a PR names its OL ticket, or a GitHub issue from outside datazip "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1634",
+                    "text": "#1634"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: reduce destination batch size to 64mb by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1632",
+                    "text": "#1632"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(docker): upgrade os packages in connector image by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BMJKKJ694"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1614",
+                    "text": "#1614"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(deps): bump parquet-jackson to 1.18.2 by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BMJKKJ694"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1615",
+                    "text": "#1615"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "ci: accept the OL ticket key in a PR’s description by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1645",
+                    "text": "#1645"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "ci: skip integration tests when only .md files change by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1643",
+                    "text": "#1643"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "fix(iceberg): bound Parquet page and row-group size in the legacy Java writer by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U082APQJZNC"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1638",
+                    "text": "#1638"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "books",
+                "unicode": "1f4da"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Documentation",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Iceberg Writer Properties:",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://olake.io/docs/writers/iceberg/write-properties/",
+                    "text": "Guide"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": " OLake Go v1.3.3 Released"
+              },
+              {
+                "type": "emoji",
+                "name": "rotating_light",
+                "unicode": "1f6a8"
+              },
+              {
+                "type": "text",
+                "text": "\nRelease: "
+              },
+              {
+                "type": "link",
+                "url": "https://github.com/datazip-inc/olake-go/releases/tag/v1.3.3",
+                "text": "github.com/datazip-inc/olake-go/…/v1.3.3"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "What’s New",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "docs: update READMEs and agent docs to match current behavior by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1630",
+                    "text": "#1630"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "docs: route OLake code changes to the olake-dev skills by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S0TP9R3P"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1631",
+                    "text": "#1631"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "docs: tell AI agents to leave telemetry on "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0BCLRYDUQK"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1650",
+                    "text": "#1650"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "chore: fixed uint typemapping by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1633",
+                    "text": "#1633"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat: deterministic distinct id for user by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U08S5BR47GA"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1644",
+                    "text": "#1644"
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "feat(kafka): add client_rack to read from the closest replica by "
+                  },
+                  {
+                    "type": "user",
+                    "user_id": "U0A9LUUNP43"
+                  },
+                  {
+                    "type": "text",
+                    "text": " in "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://github.com/datazip-inc/olake-go/pull/1677",
+                    "text": "#1677"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "emoji",
+                "name": "books",
+                "unicode": "1f4da"
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Documentation",
+                "style": {
+                  "bold": true
+                }
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Kafka Closest Replica Reads:",
+                    "style": {
+                      "bold": true
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://olake.io/docs/connectors/kafka/#read-from-the-closest-replica",
+                    "text": "Guide"
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\nThanks for the contribution!!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2025-08-20/9393030902353_a60c2150c1725a86dec8_72.png",
+      "first_name": "Nayan",
+      "real_name": "Nayan Joshi",
+      "display_name": "Nayan Joshi",
+      "team": "T0820LGJGRF",
+      "name": "nayan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
