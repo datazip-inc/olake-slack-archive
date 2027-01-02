@@ -1,0 +1,767 @@
+[
+  {
+    "client_msg_id": "85f4602d-bd80-431a-84f9-dc70dda5beae",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "Hi Team,\nWhy is this job failing?\nLast 2,3 runs have failed and they fail after 1 hour.",
+    "ts": "1798640749.088609",
+    "thread_ts": "1798640749.088609",
+    "reply_count": 4,
+    "reply_users": [
+      "U0A9LUUNP43",
+      "U0BTUQGHDDF"
+    ],
+    "replies": [
+      {
+        "user": "U0A9LUUNP43",
+        "ts": "1798641984.167469"
+      },
+      {
+        "user": "U0A9LUUNP43",
+        "ts": "1798644467.266709"
+      },
+      {
+        "user": "U0BTUQGHDDF",
+        "ts": "1798644515.074519"
+      },
+      {
+        "user": "U0A9LUUNP43",
+        "ts": "1798644599.196139"
+      }
+    ],
+    "latest_reply": "1798644599.196139",
+    "files": [
+      {
+        "id": "F0D0YHK0DAR",
+        "created": 1798640727,
+        "timestamp": 1798640727,
+        "name": "job-87-logs-2026-12-30-13-01-54.tar.gz",
+        "title": "job-87-logs-2026-12-30-13-01-54.tar.gz",
+        "mimetype": "application/x-gzip",
+        "image_exif_rotation": 0,
+        "filetype": "gzip",
+        "pretty_type": "Gzip",
+        "user": "U0BTUQGHDDF",
+        "mode": "hosted",
+        "editable": false,
+        "is_external": false,
+        "external_type": "",
+        "size": 260274,
+        "url": "",
+        "url_download": "",
+        "url_private": "https://files.slack.com/files-pri/T0820LGJGRF-F0D0YHK0DAR/job-87-logs-2026-12-30-13-01-54.tar.gz",
+        "url_private_download": "https://files.slack.com/files-pri/T0820LGJGRF-F0D0YHK0DAR/download/job-87-logs-2026-12-30-13-01-54.tar.gz",
+        "original_h": 0,
+        "original_w": 0,
+        "thumb_64": "",
+        "thumb_80": "",
+        "thumb_160": "",
+        "thumb_360": "",
+        "thumb_360_gif": "",
+        "thumb_360_w": 0,
+        "thumb_360_h": 0,
+        "thumb_480": "",
+        "thumb_480_w": 0,
+        "thumb_480_h": 0,
+        "thumb_720": "",
+        "thumb_720_w": 0,
+        "thumb_720_h": 0,
+        "thumb_960": "",
+        "thumb_960_w": 0,
+        "thumb_960_h": 0,
+        "thumb_1024": "",
+        "thumb_1024_w": 0,
+        "thumb_1024_h": 0,
+        "permalink": "https://getolake.slack.com/files/U0BNPF3AGB0/F0D0YHK0DAR/job-87-logs-2026-12-30-13-01-54.tar.gz",
+        "permalink_public": "https://slack-files.com/T0820LGJGRF-F0D0YHK0DAR-1a3c974a32",
+        "edit_link": "",
+        "preview": "",
+        "preview_highlight": "",
+        "lines": 0,
+        "lines_more": 0,
+        "is_public": true,
+        "public_url_shared": false,
+        "channels": null,
+        "groups": null,
+        "ims": null,
+        "initial_comment": {},
+        "comments_count": 0,
+        "num_stars": 0,
+        "is_starred": false,
+        "shares": {
+          "public": null,
+          "private": null
+        },
+        "subject": "",
+        "to": null,
+        "from": null,
+        "cc": null,
+        "headers": {
+          "date": "",
+          "in_reply_to": "",
+          "reply_to": "",
+          "message_id": ""
+        },
+        "plain_text": "",
+        "preview_plain_text": ""
+      }
+    ],
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U0A9LUUNP43"
+        ]
+      }
+    ],
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "ux2c/",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hi Team,\nWhy is this job failing?\nLast 2,3 runs have failed and they fail after 1 hour."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    },
+    "reply_users_count": 2
+  },
+  {
+    "client_msg_id": "8ba2fde1-84d2-41d4-8387-4e8f227c2748",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "Hey \u003c@U0BTUQGHDDF\u003e we are currently looking into this bug and get back to you soon regarding it.",
+    "ts": "1798641984.167469",
+    "thread_ts": "1798640749.088609",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "Rl7lF",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hey "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": " we are currently looking into this bug and get back to you soon regarding it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "6e4ae8ca-74dd-4fe7-95c5-d3e2eb496cfc",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "Hey \u003c@U0BTUQGHDDF\u003e, we checked your sync logs. Here is what we found:\n\n• Chunking completed successfully. The two tables were split into 17 chunks in total.\n• OLake then started reading 2 chunks of tracking_orders in parallel.\n• While those 2 queries were still running and returning rows, their MySQL connections were closed at regular intervals. OLake retried internally , but the same thing happened on all 4 attempts, so the sync stopped with invalid connection.\nAll times are in UTC, 2026-12-30.\n\nChunk 1: ids 1 to 17354030 Chunk 2: ids 17354030 to 34708059 Each retry starts its chunk again from the beginning, so the rows sent do not add up across attempts.\n\nThe connections were closed at 20-minute intervals (refer to the Connection Cut column above), suggesting a scheduled process on the MySQL server side that terminates long-running queries.\n\nCould you please check if anything like this is configured on your end?\n\n1. A job that kills long-running queries or connections, such as pt-kill, a cron script or a MySQL event. It may run every 5, 10 or 20 minutes.\n, with interactive elements",
+    "ts": "1798644467.266709",
+    "thread_ts": "1798640749.088609",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "s8M9h",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Hey "
+              },
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ", we checked your sync logs. Here is what we found:\n\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "Chunking completed successfully. The two tables were split into 17 chunks in total."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "OLake then started reading 2 chunks of tracking_orders in parallel."
+                  }
+                ]
+              },
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "While those 2 queries were still running and returning rows, their MySQL connections were closed at regular intervals. OLake retried internally , but the same thing happened on all 4 attempts, so the sync stopped with invalid connection."
+                  }
+                ]
+              }
+            ],
+            "style": "bullet",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "\nAll times are in UTC, 2026-12-30.\n\nChunk 1: ids 1 to 17354030"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "block_id": "phaUf",
+        "rows": [
+          [
+            {
+              "type": "raw_text",
+              "text": "Attempt"
+            },
+            {
+              "type": "raw_text",
+              "text": "Query started"
+            },
+            {
+              "type": "raw_text",
+              "text": "Connection cut"
+            },
+            {
+              "type": "raw_text",
+              "text": "Ran for"
+            },
+            {
+              "type": "raw_text",
+              "text": "Rows sent"
+            },
+            {
+              "type": "raw_text",
+              "text": "Error in log"
+            },
+            {
+              "type": "raw_text",
+              "text": "What OLake did next"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "1"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:02:34"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:20:00"
+            },
+            {
+              "type": "raw_text",
+              "text": "17m 26s"
+            },
+            {
+              "type": "raw_text",
+              "text": "8,160,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 60 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "2"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:21:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:40:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "19m 00s"
+            },
+            {
+              "type": "raw_text",
+              "text": "8,620,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 120 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "3"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:42:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:00:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "18m 00s"
+            },
+            {
+              "type": "raw_text",
+              "text": "9,450,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 240 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "4"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:04:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:20:00"
+            },
+            {
+              "type": "raw_text",
+              "text": "15m 59s"
+            },
+            {
+              "type": "raw_text",
+              "text": "8,660,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Sync stopped"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "rich_text",
+        "block_id": "g3/ki",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Chunk 2: ids 17354030 to 34708059"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "block_id": "RoE0Y",
+        "rows": [
+          [
+            {
+              "type": "raw_text",
+              "text": "Attempt"
+            },
+            {
+              "type": "raw_text",
+              "text": "Query started"
+            },
+            {
+              "type": "raw_text",
+              "text": "Connection cut"
+            },
+            {
+              "type": "raw_text",
+              "text": "Ran for"
+            },
+            {
+              "type": "raw_text",
+              "text": "Rows sent"
+            },
+            {
+              "type": "raw_text",
+              "text": "Error in log"
+            },
+            {
+              "type": "raw_text",
+              "text": "What OLake did next"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "1"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:02:33"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:20:00"
+            },
+            {
+              "type": "raw_text",
+              "text": "17m 27s"
+            },
+            {
+              "type": "raw_text",
+              "text": "8,300,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 60 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "2"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:21:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:40:00"
+            },
+            {
+              "type": "raw_text",
+              "text": "18m 59s"
+            },
+            {
+              "type": "raw_text",
+              "text": "8,720,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 120 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "3"
+            },
+            {
+              "type": "raw_text",
+              "text": "13:42:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:00:01"
+            },
+            {
+              "type": "raw_text",
+              "text": "18m 00s"
+            },
+            {
+              "type": "raw_text",
+              "text": "10,440,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "invalid connection"
+            },
+            {
+              "type": "raw_text",
+              "text": "Retry after 240 s"
+            }
+          ],
+          [
+            {
+              "type": "raw_text",
+              "text": "4"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:04:02"
+            },
+            {
+              "type": "raw_text",
+              "text": "14:20:00 (last batch)"
+            },
+            {
+              "type": "raw_text",
+              "text": "15m 58s"
+            },
+            {
+              "type": "raw_text",
+              "text": "9,800,000"
+            },
+            {
+              "type": "raw_text",
+              "text": "No separate error logged"
+            },
+            {
+              "type": "raw_text",
+              "text": "Sync stopped"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "rich_text",
+        "block_id": "T1xJ6",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "Each retry starts its chunk again from the beginning, so the rows sent do not add up across attempts.\n\nThe connections were closed at 20-minute intervals (refer to the Connection Cut column above), suggesting a scheduled process on the MySQL server side that terminates long-running queries.\n\nCould you please check if anything like this is configured on your end?\n\n"
+              }
+            ]
+          },
+          {
+            "type": "rich_text_list",
+            "elements": [
+              {
+                "type": "rich_text_section",
+                "elements": [
+                  {
+                    "type": "text",
+                    "text": "A job that kills long-running queries or connections, such as pt-kill, a cron script or a MySQL event. It may run every 5, 10 or 20 minutes."
+                  }
+                ]
+              }
+            ],
+            "style": "ordered",
+            "indent": 0,
+            "border": 0,
+            "offset": 0
+          },
+          {
+            "type": "rich_text_section",
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "9d7a851c-0a6b-42c1-88e1-8e4bc510b5df",
+    "type": "message",
+    "user": "U0BTUQGHDDF",
+    "text": "okay",
+    "ts": "1798644515.074519",
+    "thread_ts": "1798640749.088609",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "cixRH",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "text",
+                "text": "okay"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://secure.gravatar.com/avatar/e25014ed78996d28ddac8c62aa41154a.jpg?s=72\u0026d=https%3A%2F%2Fa.slack-edge.com%2Fdf10d%2Fimg%2Favatars%2Fava_0022-72.png",
+      "first_name": "anant.sharan",
+      "real_name": "anant.sharan",
+      "display_name": "",
+      "team": "T0820LGJGRF",
+      "name": "anant.sharan",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  },
+  {
+    "client_msg_id": "3b07859d-6be9-4056-ad72-915317d70f4b",
+    "type": "message",
+    "user": "U0A9LUUNP43",
+    "text": "\u003c@U0BTUQGHDDF\u003e, please let us know if the issue is resolved or if it still persists.",
+    "ts": "1798644599.196139",
+    "thread_ts": "1798640749.088609",
+    "parent_user_id": "U0BTUQGHDDF",
+    "team": "T0820LGJGRF",
+    "replace_original": false,
+    "delete_original": false,
+    "metadata": {
+      "event_type": "",
+      "event_payload": null
+    },
+    "blocks": [
+      {
+        "type": "rich_text",
+        "block_id": "i2ZQb",
+        "elements": [
+          {
+            "type": "rich_text_section",
+            "elements": [
+              {
+                "type": "user",
+                "user_id": "U0BTUQGHDDF"
+              },
+              {
+                "type": "text",
+                "text": ", please let us know if the issue is resolved or if it still persists."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "user_team": "T0820LGJGRF",
+    "source_team": "T0820LGJGRF",
+    "user_profile": {
+      "avatar_hash": "",
+      "image_72": "https://avatars.slack-edge.com/2026-01-20/10317917323687_829830efa9992cab4234_72.png",
+      "first_name": "Saksham",
+      "real_name": "Saksham samarth",
+      "display_name": "Saksham samarth",
+      "team": "T0820LGJGRF",
+      "name": "saksham",
+      "is_restricted": false,
+      "is_ultra_restricted": false
+    }
+  }
+]
